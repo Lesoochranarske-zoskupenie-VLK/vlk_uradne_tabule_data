@@ -1,0 +1,7 @@
+[
+  {
+    "date": "2026-12-16 23:43:26",
+    "type": "error",
+    "text": "Zlyhalo spracovanie dokumentu 582420 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=32&odbor=10&sekcia=uradna-tabula&subor=582420): Error extracting text from PDF: litellm.APIConnectionError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+  }
+]

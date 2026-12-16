@@ -11,6 +11,11 @@
             "kategoria": "Dokumenty na stiahnutie",
             "dokumenty": [
               {
+                "datum": "2026-12-16",
+                "nazov": "Začatie povoľovacieho konania vo veci predĺženia súhlasu na prevádzkovanie zariadenia na zber odpadov (1,7 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=39&odbor=10&sekcia=uradna-tabula&subor=582427"
+              },
+              {
                 "datum": "2026-12-11",
                 "nazov": "Splašková kanalizácia a ČOV - I. etapa v obci Hrochoť - oznámenie o konaní verejnou vyhláškou o zmene termínu dokončenia stavby (179,7 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=39&odbor=10&sekcia=uradna-tabula&subor=582027"
@@ -1355,6 +1360,16 @@
             "kategoria": "Ochrana prírody a krajiny",
             "dokumenty": [
               {
+                "datum": "2026-12-16",
+                "nazov": "VV01-Med-2026-Upovedomenie o začatí konania - výrub drevín v k.ú. Valaská (412,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=40&odbor=10&sekcia=uradna-tabula&subor=582394"
+              },
+              {
+                "datum": "2026-12-16",
+                "nazov": "AT05_BRE_2026_Správa NP MP_zverejnenie (95,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=40&odbor=10&sekcia=uradna-tabula&subor=582393"
+              },
+              {
                 "datum": "2026-12-09",
                 "nazov": "VV02_BRE_2026_Podklady pred vydaním rozhodnutia Watson (589,6 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=40&odbor=10&sekcia=uradna-tabula&subor=581910"
@@ -1680,6 +1695,16 @@
         "nazov": "Krupina",
         "url": "/?okresne-urady-klientske-centra&urad=48",
         "dokumenty_zivotne_prostredie": [
+          {
+            "kategoria": "Upovedomenie o začatí konania vo veci vydania súhlasu na oplotenie pozemku",
+            "dokumenty": [
+              {
+                "datum": "2026-12-16",
+                "nazov": "3132982 - 26-001296 Zverejnenie Krupina Červená Hora (61,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=48&odbor=10&sekcia=uradna-tabula&subor=582456"
+              }
+            ]
+          },
           {
             "kategoria": "Upovedomenie o začatí konania vo veci vydania súhlasu na výrub drevín a krovín",
             "dokumenty": [
@@ -4389,6 +4414,16 @@
         "nazov": "Bratislava",
         "url": "/?okresne-urady-klientske-centra&urad=1",
         "dokumenty_zivotne_prostredie": [
+          {
+            "kategoria": "Oznámenie odboru životné prostredie:16.12.2026",
+            "dokumenty": [
+              {
+                "datum": "2026-12-16",
+                "nazov": "Zverejnenie verejnej vyhlášky (1,3 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=1&odbor=10&sekcia=uradna-tabula&subor=582408"
+              }
+            ]
+          },
           {
             "kategoria": "Oznámenie odboru životné prostredie:15.12.2026",
             "dokumenty": [
@@ -7896,11 +7931,6 @@
                 "datum": "2026-11-12",
                 "nazov": "Informácia o začatí konania o vydaní súhlasu na výrub drevín – 3 ks jaseňa štíhleho, k. ú. Pezinok, žiadateľ - fyzická osoba (90,3 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=3&odbor=10&sekcia=uradna-tabula&subor=580047"
-              },
-              {
-                "datum": "2026-11-04",
-                "nazov": "Informácia o začatí konania vo veci vydania súhlasu na organizovanie športového podujatia „Spartan Pezinok Super/Sprint/KIDS 2027“ dňa 23.01.2027, v k. ú. Pezinok, žiadateľovi: Adventuredsports s.r.o. (95,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=3&odbor=10&sekcia=uradna-tabula&subor=579319"
               }
             ]
           },
@@ -7959,6 +7989,11 @@
           {
             "kategoria": "Oznámenie odboru životné prostredie:",
             "dokumenty": [
+              {
+                "datum": "2026-12-16",
+                "nazov": "Hlboké jazero II_3132955 (527,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=4&odbor=10&sekcia=uradna-tabula&subor=582444"
+              },
               {
                 "datum": "2026-12-14",
                 "nazov": "Upovedomenie o oprave zrejmej nesprávnosti v písomnom vyhotovení záväzného stanoviska zo zisťovacieho konania zámeru navrhovanej činnosti „ Retail Park Senec“ (190,8 kB)",
@@ -10762,6 +10797,11 @@
             "kategoria": "Rozhodnutia",
             "dokumenty": [
               {
+                "datum": "2026-12-16",
+                "nazov": "Ťažba a spracovanie výhradného ložiska vápenca na parcele C-KN č. 701/3 k. ú. Hosťovce v dobývacom priestore Hosťovce (479,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=582432"
+              },
+              {
                 "datum": "2026-12-09",
                 "nazov": "Stajňa Nová Bodva (385,0 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=581925"
@@ -10770,21 +10810,6 @@
                 "datum": "2026-09-22",
                 "nazov": "Novostavba haly – PP Kechnec (právoplatné ZS) (490,1 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=576046"
-              },
-              {
-                "datum": "2026-08-07",
-                "nazov": "Vybudovanie závodu na výrobu kovových súčiastok leteckých motorov a priemyselných turbín a založenie technologického centra na vývoj súvisiacich komponentov (právoplatné ZS) (479,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=573108"
-              },
-              {
-                "datum": "2026-07-14",
-                "nazov": "Rozšírenie zariadenia na zhodnocovanie plastových odpadov činnosťou R3 (právoplatné) (341,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=571893"
-              },
-              {
-                "datum": "2026-05-22",
-                "nazov": "Rekreačné chaty - Košická Belá, SO 03 rozvodná vodovodná sieť  - rozhodnutie (338,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=568759"
               }
             ]
           },
@@ -12307,6 +12332,11 @@
             "kategoria": "Zverejnené dokumenty",
             "dokumenty": [
               {
+                "datum": "2026-12-16",
+                "nazov": "Informácia o začatí správneho konania vo veci  žiadosti  o vydanie súhlasu na výrub drevín v k.ú. Tlmače (140,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=23&odbor=10&sekcia=uradna-tabula&subor=582401"
+              },
+              {
                 "datum": "2026-12-10",
                 "nazov": "Verejná vyhláška - Rozhodnutie o stavebnom zámere - Želiezovce- ul. Nová- dobudovanie verejnej kanalizácie (404,3 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=23&odbor=10&sekcia=uradna-tabula&subor=582008"
@@ -12345,11 +12375,6 @@
                 "datum": "2026-12-03",
                 "nazov": "Verejná vyhláška - Oznámenie o začatí konania vo veci vydania RoSZ „Želiezovce – dvor Domu služieb – dobudovanie vodovodu a kanalizácie“  (188,0 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=23&odbor=10&sekcia=uradna-tabula&subor=581620"
-              },
-              {
-                "datum": "2026-10-23",
-                "nazov": "Oznámenie o výrube drevín v ochrannom pásme  110kV  elektrického vedenia V8745/8747 v k.ú. Dolný Pial (136,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=23&odbor=10&sekcia=uradna-tabula&subor=578614"
               }
             ]
           }
@@ -13236,6 +13261,21 @@
             "kategoria": "Zverejnené dokumenty",
             "dokumenty": [
               {
+                "datum": "2026-12-16",
+                "nazov": "Oznámenie o výrube drevín podľa ust. § 47 ods. 7 zákona č. 543/2002 Z.z. o ochrane prírody a krajiny v znení neskorších predpisov (110,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=24&odbor=10&sekcia=uradna-tabula&subor=582431"
+              },
+              {
+                "datum": "2026-12-16",
+                "nazov": "Oznámenie o výrube drevín podľa ust. § 47 ods. 7 zákona č. 543/2002 Z.z. o ochrane prírody a krajiny v znení neskorších predpisov (110,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=24&odbor=10&sekcia=uradna-tabula&subor=582430"
+              },
+              {
+                "datum": "2026-12-16",
+                "nazov": "Oznámenie o výrube drevín podľa ust. § 47 ods. 7 zákona č. 543/2002 Z.z. o ochrane prírody a krajiny v znení neskorších predpisov (110,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=24&odbor=10&sekcia=uradna-tabula&subor=582429"
+              },
+              {
                 "datum": "2026-12-15",
                 "nazov": "Právoplatné záväzné stanovisko zo zisťovacieho konania o zmene navrhovanej činnosti \"Zariadenie na zber a dočasné uloženie odpadov - OU-NZ-OSZP-2026-026064\" (618,1 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=24&odbor=10&sekcia=uradna-tabula&subor=582254"
@@ -13932,6 +13972,16 @@
           {
             "kategoria": "Zverejnené rozhodnutia",
             "dokumenty": [
+              {
+                "datum": "2026-12-16",
+                "nazov": "Rozhodnutie č. OU-BJ-OSZP-2024/000811-005 zo dňa 12.01.2024- oprava chyby v písomnom vyhotovení rozhodnutia - upovedomenie verejnou vyhláškou (124,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=53&odbor=10&sekcia=uradna-tabula&subor=582464"
+              },
+              {
+                "datum": "2026-12-16",
+                "nazov": "Návrh na vydanie rozhodnutia, ktorým sa povolí užívanie vodnej stavby ,,Bardejov- ul. Partizánska- rozšírenie kanalizácie“ (123,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=53&odbor=10&sekcia=uradna-tabula&subor=582398"
+              },
               {
                 "datum": "2026-12-15",
                 "nazov": "Podklad pre vydanie rozhodnutia doplnený po ústnom pojednávaní- oboznámenie - VEREJNÁ VYHLÁŠKA „Raslavice, ul. Sekčovská - rekonštrukcia vodovodného potrubia“, ID nepridelené, na pozemkoch podľa registra CKN parc. č. 813/1, 825, 619/1, 619/2 v katastrálno (172,5 kB)",
@@ -18741,11 +18791,6 @@
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=14&odbor=10&sekcia=uradna-tabula&subor=581489"
               },
               {
-                "datum": "2026-11-24",
-                "nazov": "Rozhodnutie vydanie vodoprávneho povolenia na vodné stavby-objekty:Predĺženie verejného vodovodu, Predĺženie verejnej kanalizácie v rámci stavby: Pekné bývanie pod Kamennou k.ú. Nové Mesto nad Váhom, OU-NM-OSZP-2026/17162-3 dňa 27.10.2026 PPR-Peter Pálka (1,6 MB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=14&odbor=10&sekcia=uradna-tabula&subor=580879"
-              },
-              {
                 "datum": "2026-11-20",
                 "nazov": "Verejná vyhláška - Oznámenie o začatí konania o stavebnom zámere a upustenie od ústneho pojednávania - č. j. OU-NM-OSZP-2026/015645-003 (1,5 MB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=14&odbor=10&sekcia=uradna-tabula&subor=580709"
@@ -19412,6 +19457,21 @@
         "url": "/?okresne-urady-klientske-centra&urad=15",
         "dokumenty_zivotne_prostredie": [
           {
+            "kategoria": "Posudzovanie vplyvov na životné prostredie",
+            "dokumenty": [
+              {
+                "datum": "2026-12-16",
+                "nazov": "Záväzné stanovisko zo zisťovacieho konania MEGAWASTE SLOVAKIA s.r.o. (345,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=15&odbor=10&sekcia=uradna-tabula&subor=582407"
+              },
+              {
+                "datum": "2026-11-13",
+                "nazov": "Informácia pre verejnosť podľa § 24 ods. 1 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie (140,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=15&odbor=10&sekcia=uradna-tabula&subor=580129"
+              }
+            ]
+          },
+          {
             "kategoria": "Ochrana prírody a krajiny",
             "dokumenty": [
               {
@@ -19533,16 +19593,6 @@
                 "datum": "2026-09-25",
                 "nazov": "SO 01 Rozšírenie verejného vodovodu“ – RAD2 ako súčasť stavby „IBV Záhumnie I“ - oznámenie o začatí konania o dodatočnom povolení vodnej stavby a kolaudačného konania (130,5 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=15&odbor=10&sekcia=uradna-tabula&subor=576354"
-              }
-            ]
-          },
-          {
-            "kategoria": "Posudzovanie vplyvov na životné prostredie",
-            "dokumenty": [
-              {
-                "datum": "2026-11-13",
-                "nazov": "Informácia pre verejnosť podľa § 24 ods. 1 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie (140,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=15&odbor=10&sekcia=uradna-tabula&subor=580129"
               }
             ]
           }
@@ -26259,6 +26309,11 @@
             "kategoria": "Verejná vyhláška",
             "dokumenty": [
               {
+                "datum": "2026-12-16",
+                "nazov": "Verejna vyhlaska Oznamenie o zacati konania a nariadeni ustneho pojednavania Zmena rozhodnutia o urceni ochranneho pasma VZ Skalica (178,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=11&odbor=10&sekcia=uradna-tabula&subor=582424"
+              },
+              {
                 "datum": "2026-12-15",
                 "nazov": "oznamenie o vyrube SPP Skalica (4,1 MB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=11&odbor=10&sekcia=uradna-tabula&subor=582245"
@@ -28616,22 +28671,22 @@
             ]
           },
           {
-            "kategoria": "Verejná vyhláška - Oznámenie o začatí konania o predĺžení platnosti stavebného povolenia a upustenie od ústneho pojednávania",
-            "dokumenty": [
-              {
-                "datum": "2026-06-01",
-                "nazov": "2026_000910_003 (486,1 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=35&odbor=10&sekcia=uradna-tabula&subor=569206"
-              }
-            ]
-          },
-          {
             "kategoria": "Oznámenie - verejná vyhláška",
             "dokumenty": [
               {
                 "datum": "2026-06-01",
                 "nazov": "2026_000118_009 (484,6 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=35&odbor=10&sekcia=uradna-tabula&subor=569205"
+              }
+            ]
+          },
+          {
+            "kategoria": "Verejná vyhláška - Oznámenie o začatí konania o predĺžení platnosti stavebného povolenia a upustenie od ústneho pojednávania",
+            "dokumenty": [
+              {
+                "datum": "2026-06-01",
+                "nazov": "2026_000910_003 (486,1 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=35&odbor=10&sekcia=uradna-tabula&subor=569206"
               }
             ]
           },
@@ -28671,22 +28726,22 @@
             ]
           },
           {
-            "kategoria": "Rozhodnutie o predĺžení stavebného povolenia na stavbu: „SKV Bytča - Hliník, ul. ČSM – rekonštrukcia vodovodu“",
-            "dokumenty": [
-              {
-                "datum": "2025-12-04",
-                "nazov": "2025_001388_004 (324,1 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=35&odbor=10&sekcia=uradna-tabula&subor=557404"
-              }
-            ]
-          },
-          {
             "kategoria": "Rozhodnutie o predĺžení stavebného povolenia na stavbu: „SKV Bytča – ul. Rázusová a Červeňanského - rekonštrukcia vodovodu“",
             "dokumenty": [
               {
                 "datum": "2025-12-04",
                 "nazov": "2025_001389_004 (323,3 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=35&odbor=10&sekcia=uradna-tabula&subor=557405"
+              }
+            ]
+          },
+          {
+            "kategoria": "Rozhodnutie o predĺžení stavebného povolenia na stavbu: „SKV Bytča - Hliník, ul. ČSM – rekonštrukcia vodovodu“",
+            "dokumenty": [
+              {
+                "datum": "2025-12-04",
+                "nazov": "2025_001388_004 (324,1 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=35&odbor=10&sekcia=uradna-tabula&subor=557404"
               }
             ]
           },
@@ -30008,6 +30063,11 @@
             "dokumenty": [
               {
                 "datum": "2026-12-16",
+                "nazov": "OU-LM-OSZP-2026/19569 (189,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=31&odbor=10&sekcia=uradna-tabula&subor=582395"
+              },
+              {
+                "datum": "2026-12-16",
                 "nazov": "OU-LM-OSZP-2026/19566 (189,8 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=31&odbor=10&sekcia=uradna-tabula&subor=582390"
               },
@@ -30486,6 +30546,16 @@
         "url": "/?okresne-urady-klientske-centra&urad=32",
         "dokumenty_zivotne_prostredie": [
           {
+            "kategoria": "Verejná vyhláška - Čistiareň dopadových vôd a kanalizácia Kláštor pod Znievom - Slovany – 1.časť a Splašková kanalizácia v obciach Kláštor pod Znievom a Slovany – II. stavba – 1.časť – oznámenie",
+            "dokumenty": [
+              {
+                "datum": "2026-12-16",
+                "nazov": "19763_2026 (132,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=32&odbor=10&sekcia=uradna-tabula&subor=582420"
+              }
+            ]
+          },
+          {
             "kategoria": "„Šútovo – kanalizácia, SO 02-Vedľajšie zberače Krpeľany - Ratkovo “ - Rozhodnutie",
             "dokumenty": [
               {
@@ -30956,8 +31026,23 @@
         "url": "/?okresne-urady-klientske-centra&urad=28",
         "dokumenty_zivotne_prostredie": [
           {
+            "kategoria": "OU-ZA-OSZP3-2026_101264-005 - Dlhé Pole rozhodnutie výrub drevín",
+            "dokumenty": [
+              {
+                "datum": "2026-12-16",
+                "nazov": "2026_101264_005 (633,1 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=582466"
+              }
+            ]
+          },
+          {
             "kategoria": "Verejná vyhláška",
             "dokumenty": [
+              {
+                "datum": "2026-12-16",
+                "nazov": "2026_109761_003 (825,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=582455"
+              },
               {
                 "datum": "2026-12-15",
                 "nazov": "2026_098722_005 (629,5 kB)",
@@ -31856,22 +31941,22 @@
             ]
           },
           {
-            "kategoria": "OU-ZA-OSZP3-2026/024115-005",
-            "dokumenty": [
-              {
-                "datum": "2026-04-01",
-                "nazov": "2026_024115_005_ros (338,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=564462"
-              }
-            ]
-          },
-          {
             "kategoria": "OU-ZA-OSZP3-2026/035211-002",
             "dokumenty": [
               {
                 "datum": "2026-04-01",
                 "nazov": "2026_035211_002_ros (172,5 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=564461"
+              }
+            ]
+          },
+          {
+            "kategoria": "OU-ZA-OSZP3-2026/024115-005",
+            "dokumenty": [
+              {
+                "datum": "2026-04-01",
+                "nazov": "2026_024115_005_ros (338,7 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=564462"
               }
             ]
           },
@@ -32141,22 +32226,22 @@
             ]
           },
           {
-            "kategoria": "Stavebné povolenie:  ,,IBV  - 4 RD, PRÍSTUP. KOMUNIKÁCIA + PRÍPOJKY IS“",
-            "dokumenty": [
-              {
-                "datum": "2026-01-16",
-                "nazov": "2026_008604_010 (364,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=559682"
-              }
-            ]
-          },
-          {
             "kategoria": "Dodatočné stavebné povolenie+odber",
             "dokumenty": [
               {
                 "datum": "2026-01-16",
                 "nazov": "2026_012837_007 (338,5 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=559681"
+              }
+            ]
+          },
+          {
+            "kategoria": "Stavebné povolenie:  ,,IBV  - 4 RD, PRÍSTUP. KOMUNIKÁCIA + PRÍPOJKY IS“",
+            "dokumenty": [
+              {
+                "datum": "2026-01-16",
+                "nazov": "2026_008604_010 (364,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=559682"
               }
             ]
           },

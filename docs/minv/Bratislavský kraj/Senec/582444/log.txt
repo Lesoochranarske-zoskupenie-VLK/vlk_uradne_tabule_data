@@ -1,0 +1,291 @@
+[2026-12-16 23:43:05] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Senec/582444'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Senec/582444/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Senec/582444/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5 ods. 1' zákona '525/2003 Z.z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov a'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 2 ods. 3' zákona '180/2013 Z.z. o organizácii miestnej štátnej správy a doplnení niektorých zákonov a špeciálny stavebný úrad vo veciach vodných stavieb podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61 písm. c)' zákona 'zák. č. 364/2004 Z.z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26 ods.1' zákona 'vodného zákona a'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 66 ods. 1' zákona '50/1976 Zb. o územnom plánovaní a stavebnom poriadku'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§120a' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§140b' zákona 'stavebného zákona, ktorým overuje dodržanie podmienok určených v územnom rozhodnutí, súhlasné stanovisko k napojeniu na kanalizáciu pod č.Vyst. 1671/2'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§43i ods. 3 písm. b)' zákona 'stavebného zákona na viditeľnom mieste pri vstupe identifikačnou tabuľou s uvedením potrebných údajov o stavbe a účastníkoch výstavby: a) názov stavby'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26 ods. 8' zákona 'vodného zákona, patrí ich vlastníkom náhrada podľa osobitného predpisu'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§26 ods. 9' zákona 'vodného zákona). 14. V prípade realizácie rozkopávok ciest, požiadať príslušný cestný správny orgán o zvláštne užívanie komunikácie. 15. Výstavbu časo'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 9 ods. 3' zákona 'v územiach s prvým a druhým stupňom ochrany sa vyžaduje záväzné stanovisko orgánu ochrany, ak sa rozhodnutie týka činnosti za hranicami zastavaného úz'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 47 ods. 1' zákona 'a zabezpečiť ich ochranu podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '2' zákona 'a zabezpečiť ich ochranu podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 22 ods. 1' zákona 'vyhlášky Č. 170/2021, ktorou sa vykonáva zákon, a to opatreniami V zmysle STN 83 7010 Ochrana prírody - ošetrovanie, udržiavanie a ochrana stromovej v'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5 ods. 1' zákona 'NR SR č. 525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov, v súlade so zákonom 180/2013 Z'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 104 ods. 1 písm.d)' zákona '79/2015 Z. z. o odpadoch a o zmene a doplnení niektorých zákonov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 108 ods. 1 písm. m)' zákona '79/2015 Z. z. o odpadoch a o zmene a doplnení niektorých zákonov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 84' zákona '25/2025 Z. z. Stavebného zákona a o zmene a doplnení niektorých zákonov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 99 ods. 1 písm. b)' zákona 'bod 2. zákona o odpadoch vydáva tunajší úrad k predmetnej žiadosti nasledovné vyjadrenie: NEMÁ NÁMIETKY k predloženej projektovej dokumentácii. Predpo'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 6' zákona '79/2015 Z. z. o odpadoch, 3. Pôvodcom odpadov vznikajúcich v dôsledku uskutočňovania stavebných prác je právnická osoba alebo fyzická osoba -podnikate'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 14' zákona '- držiteľa odpadu podľa zákona č. 79/2015 Z. z. o odpadoch. 5. Pôvodca odpadu je povinný jednotlivé odpady správne zaraďovať a zhromažďovať vytriedené'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 14 ods. 1 písm. f)' zákona 'o odpadoch, v súlade s ustanovením'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'g)' zákona 'o odpadoch, v súlade s ustanovením'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3' zákona 'vyhlášky MŽP SR č. 366/2015 Z. z. o evidenčnej povinnosti a ohlasovacej povinnosti. 7. Pôvodca odpadu má pred realizáciou demolačných prác a po realiz'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 77 ods. 3 písm. e)' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'f)' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 97 ods. 1) písm. s)' zákona 'o odpadoch. 10. Skladovanie výkopovej zeminy tak ako je uvedené v'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 19)' zákona 'o odpadoch je možné len na základe súhlasu príslušného orgánu štátnej správy odpadového hospodárstva v súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 97 ods. 1) písm. u)' zákona 'o odpadoch. 5 / 32 OU-SC-OSZP-2026/025910-0084188/2026 5 - v zmysle'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 19' zákona 'o odpadoch skladovanie výkopovej zeminy je dočasné uloženie odpadu - výkopovej zeminy mimo staveniska pred jej využitím na spätné zasypávame v mieste'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 99 ods. 1 písm. b)' zákona 'bod 5 zákona o odpadoch. Toto vyjadrenie sa v zmysle'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 99 ods. 2' zákona 'o odpadoch považuje za záväzné stanovisko pre účely povolenia podľa osobitných predpisov, nenahrádza povolenie, súhlas a nie je rozhodnutím podľa pred'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17 ods. 1' zákona '57/2013 Z. z., ktorým sa mení a dopĺňa zák. Č. 220/2004 Z. z. o ochrane a využívaní poľnohospodárskej pôdy a o zmene zákona č. 245/2003 Z. z. o integr'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '6' zákona '57/2013 Z. z., ktorým sa mení a dopĺňa zák. Č. 220/2004 Z. z. o ochrane a využívaní poľnohospodárskej pôdy a o zmene zákona č. 245/2003 Z. z. o integr'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17 ods. 6 písm. d)' zákona 'schvaľuje „Bilanciu skrývky humusového horizontu polnohospodárskej pôdy“ vyhotovenú: Ing. Adameová Beáta III. podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17 ods. 6 písm. e)' zákona 'ukladá 1. podmienky na zabezpečenie ochrany poľnohospodárskej pôdy: - vykonať skrývku humusového horizontu poľnohospodárskej pôdy odnímanej natrvalo a'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17 ods. 7' zákona 'právoplatné rozhodnutie je podkladom na vyznačenie zmeny druhu pozemku v katastri nehnuteľností na ostatnú plochu. V. podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17 ods. 8' zákona 'toto rozhodnutie je platné len na'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17 ods. 10' zákona 'toto rozhodnutie stratí platnosť, ak dó troch rokov od právoplatnosti rozhodnutia nebola pôda použitá na zámer uvedený v bode I. tohto rozhodnutia. Od'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 12 ods. 2' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 12' zákona '. Vzhľadom na uvedené skutočnosti rozhodol tunajší odbor tak, ako je uvedené vo výrokovej časti tohto rozhodnutia. Správny poplatok vo výške 50,- € bo'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26' zákona '364/2004 Z.z. o vodách je potrebné povolenie orgánu štátnej vodnej správy. 4. Podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 52' zákona '364/2004 Z.z. o vodách vodnými stavbami sú stavby, prípadne ich časti, ktoré umožňujú osobitné užívanie vôd, alebo iné nakladanie s vodami. 5. Pri náv'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 21' zákona 'vodného zákona potrebné povolenie príslušného orgánu štátnej vodnej správy, kde je potrebné predložiť hydrogeologický posudok, ktorý zhodnotí dostatoč'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 37' zákona 'vodného zákona. 7. Nakladanie s dažďovými vodami musí byť navrhnuté a následne zrealizované tak, aby nedochádzalo k ich odtekaniu na susedné pozemky a'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 19' zákona '442/2002 Z.z. f) Technické riešenie, návrh a realizácia vodovodnej prípojky vrátane VŠ musí byť v súlade s dokumentom „Technické podmienky pripojenia'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'ods. 2' zákona '442/2002 Z.z. f) Technické riešenie, návrh a realizácia vodovodnej prípojky vrátane VŠ musí byť v súlade s dokumentom „Technické podmienky pripojenia'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 19' zákona '442/2002 Z.z. f) Technické riešenie, návrh a realizácia kanalizačnej prípojky musí byť v súlade s platnými „Technickými podmienkami pripojenia a odpoj'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'ods. 2' zákona '442/2002 Z.z. f) Technické riešenie, návrh a realizácia kanalizačnej prípojky musí byť v súlade s platnými „Technickými podmienkami pripojenia a odpoj'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 22 ods. 1' zákona '442/2002 Z.z. o verejných vodovodoch a verejných kanalizáciách žiadateľ o pripojenie na verejný vodovod a na verejnú kanalizáciu sa môže pripojiť na v'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23 ods. 1' zákona '442/2002 Z.z. o verejných vodovodoch a verejných kanalizáciách žiadateľ o pripojenie na verejný vodovod a na verejnú kanalizáciu sa môže pripojiť na v'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17 ods. 2 písmena i)' zákona '442/2002 Z. z. o verejných vodovodoch a verejných kanalizáciách v znení neskorších predpisov a v súlade s platným cenníkom poplatkov BVS bude za vyjad'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 18 ods. 2 písmena i)' zákona '442/2002 Z. z. o verejných vodovodoch a verejných kanalizáciách v znení neskorších predpisov a v súlade s platným cenníkom poplatkov BVS bude za vyjad'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 odsek 1 písm. c' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 6 ods. 3 písm. g)' zákona 'zák. NR SR c. 355/2007 Z.z. o ochrane, podpore a rozvoji verejného zdravia a o zmene ä doplnení niektorých zákonov v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 13 odsek 3 písm. b' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§18' zákona 'Zák. č. 355/2007 Z.z.). Odôvodnenie: Toto záväzné stanovisko bolo vydané na základe žiadosti stavebníka BIO PLODINY DRUŽSTVO, so sídlom Zámocká 30, 81'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 284' zákona 'pripadne trestného Činu poškodzovania a ohrozovania prevádzky všeobecne prospešného zariadenia podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 285' zákona 'pripadne trestného Činu poškodzovania a ohrozovania prevádzky všeobecne prospešného zariadenia podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 286' zákona 'alebo'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 288' zákona '300/2005 Z.z. Trestný zákon, stavebník je povinný pri realizácií stavby dodržiavať ustanovenia Zákona o energetike, Stavebného zákona a iných všeobecn'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 79' zákona 'o energetike stavebník nesmie bez súhlasu prevádzkovateľa distribučnej siete v ochrannom pásme plynárenských zariadení vykonávať činnosti ako ani umie'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 80' zákona 'o energetike stavebník nesmie bez súhlasu prevádzkovateľa distribučnej siete v bezpečnostnom pásme plynárenských zariadení umiestňovať stavby, OSOBITN'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 140a ods.1' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'písm. c)' zákona '50/1976 Zb. o územnom plánovaní a stavebnom poriadku'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 140b' zákona 'Stavebného zákona pre účely konania o stavebnom povolení: Spoločnosť Západoslovenská distribučná súhlasí s vydaním stavebného povolenia na stavbu RZ H'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 43' zákona '251/2012 Z. z. o energetike a jeho noviel. 2. K prípojkám NN sa nevyjadrujeme. 3. Pred realizáciou: zemných prác je stavebník povinný požiadať spoločn'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§43' zákona '1/2 CDP 001530/2026 Kontakt: Doručovacia adresa:; Západoslovenská distribučná; a.s., P.0.B0X292,810 00 Bratislava i ) všetkých osôb vykonávajúcich čin'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§23' zákona '452/2021 Z. z.) a zároveň je potrebné dodržať ustanovenie'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§108' zákona '452/2021 Z. z. o ochrane proti rušeniu. 2. Vyjadrenie stráca platnosť uplynutím doby platnosti uvedenej vyššie vo vyjadrení, v prípade zmeny vyznačené'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§23' zákona '452/2021 Z. z. o elektronických komunikáciách v platnom znení. 16 / 32 OU-SC-OSZP-2026/025910-0084188/2026 16 6. Žiadateľ môže vyjadrenie použiť iba p'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 1' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov a zákona č. 180/2013 Z. z. o organizácii m'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov a zákona č. 180/2013 Z. z. o organizácii m'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 písm. l)' zákona '24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 38 ods. 4' zákona 'nasledovné záväzné stanovisko: žiadosť stavebníka, spoločnosti BIO PLODINY DRUŽSTVO, Zámocká 30, 811 01 Bratislava vo veci stavebného konania podľa zá'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 38 ods. 1' zákona 'je navrhovateľ povinný zabezpečiť súlad ním predkladaného návrhu na začatie povoľovacieho konania k navrhovanej činnosti alebo jej zmene so zákonom, s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§38 ods. 6' zákona 'musí rozhodnutie povoľujúceho orgánu obsahovať podmienky, ktoré určil príslušný orgán v rozhodnutí vydanom v zisťovacom konaní alebo záverečnom stanov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 38 ods. 12' zákona 'o posudzovaní povoľujúci orgán zašle rozhodnutie z povoľovacieho konania k navrhovanej činnosti do piatich dní odo dňa nadobudnutia jeho právoplatnost'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§3b' zákona '135/1961 Zb. o pozemných komunikáciách. Stanovisko od investora k podmienke resp. k jej realizovaniu Definovaná podmienka BOLA SPLNENÁ vo fáze projekt'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 15 ods.(3) písm. c)' zákona 'Vyhlášky 35/1984 Zb Vyhláška Federálneho ministerstva dopravy, ktorou sa vykonáva zákon o pozemných komunikáciách'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 12' zákona 'až'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§17' zákona 'o ochrane pôdy. V súlade s týmito ustanoveniami je možné poľnohospodársku pôdu použiť na stavebné a iné nepoľnohospodárske účely len v nevyhnutných pr'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 47 ods. 3' zákona '. Stanovisko od investora k podmienke resp. k jej realizovaniu V rozsahu predkladanej investícii nedôjde k výrubu vzrastlých drevín alebo krovín, avša'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 4' zákona ', v zmysle ktorého je každý pri vykonávaní činnosti, ktorou môže ohroziť, poškodiť lebo zničiť rastliny alebo živočíchy, alebo ich biotopy, povinný po'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'ods. 1' zákona ', v zmysle ktorého je každý pri vykonávaní činnosti, ktorou môže ohroziť, poškodiť lebo zničiť rastliny alebo živočíchy, alebo ich biotopy, povinný po'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a' zákona 'Vodného zákona. Stanovisko od investora k podmienke resp. k jej realizovaniu Stanovisko od investora k podmienke resp. k jej realizovaniu V prvom rade'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 28' zákona '364/2004 Z.z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§16a' zákona '364/2004 Z.z. V zmysle tohto ustanovenia vodného zákona sa posudzujú len stavby, v rámci ktorých dochádza k významnému osobitnému užívaniu vôd v zmysl'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 21' zákona 'vodného zákona resp. stavby, ktoré by mohli negatívne ovplyvniť aktuálny stav vôd v riešenom území. Prioritne sa jedná o vodné stavby'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 52' zákona 'vodného zákona), ktoré sú svojou povahou a charakterom pomerne veľké a môžu negatívne ovplyvňovať vodné pomery v území'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a' zákona 'vodného zákona/, v zmysle ktorej cit. „Každú novú trvalo udržateľnú rozvojovú činnosť Človeka, ktorá môže mať vplyv na útvary povrchových vôd alebo po'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§16 ods. 6 písm. b)' zákona 'vodného zákona v zmysle čl. 4'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'ods. 7' zákona 'smernice Európskeho parlamentu a Rady 2000/60/ES z 23. októbra 2000, ktorou sa ustanovuje rámec pôsobnosti pre opatrenia spoločenstva v oblasti vodnéh'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a' zákona 'vodného zákona. Teda v rámci riešenej investície nedôjde k vybudovaniu'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a' zákona 'vodného zákona). Podmienka vyplývajúca z predmetného rozhodnutia » z procesu EIA 24, Hydraulickým výpočtom preukázať dostatočnú kapacitu a účinnosť OR'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§24' zákona 'o posudzovaní vplyvov disponuje právami definovanými v súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 24 ods. 2' zákona 'tohto zákona. Stanovisko od investora k podmienke resp. k jej realizovaniu Dotknutá verejnosť uvedená v'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§24' zákona 'o posudzovaní vplyvov disponuje právami definovanými v súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 24 ods. 2' zákona 'tohto zákona. Stanovisko od investora k podmienke resp. k jej realizovaniu Podmienku berieme na vedomie, nakoľko sa podľa nášho názoru jedná len o kon'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 67' zákona 'stavebného zákona). Platnosť stavebného povolenia môže byť na žiadosť stavebníka predĺžená právoplatným rozhodnutím pred uplynutím platnosti tohto pov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'odst.2' zákona 'stavebného zákona). Platnosť stavebného povolenia môže byť na žiadosť stavebníka predĺžená právoplatným rozhodnutím pred uplynutím platnosti tohto pov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17' zákona 'Vyhlášky MŽP SR č. 453/2000 Z.z. ktorou sa vykonávajú niektoré ustanovenia stavebného zákona. Odôvodnenie Stavebník BIO PLODINY DRUŽSTVO, Zámocká 30'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§18' zákona 'Vyhlášky MŽP SR č. 453/2000 Z.z. ktorou sa vykonávajú niektoré ustanovenia stavebného zákona. Odôvodnenie Stavebník BIO PLODINY DRUŽSTVO, Zámocká 30'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 73 ods. 1' zákona 'vodného zákona, v spojení s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'ods. 6' zákona 'vodného zákona, v spojení s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§61 ods.1' zákona 'stavebného zákona a'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'ods. 2' zákona 'stavebného zákona a'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§120a' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§140b' zákona 'stavebného zákona, ktorým overuje dodržanie podmienok určených v územnom rozhodnutí, súhlasné stanovisko k napojeniu na kanalizáciu č. 32913/11/2018/V'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26' zákona 'vodného zákona a'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 66' zákona 'stavebného zákona, ktoré upravujú vydávanie stavebných povolení. Pri tom sa riadil'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 46' zákona '71/1976 Zb. o správnom konaní, pretože podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 47' zákona '71/1976 Zb. o správnom konaní, pretože podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 73 ods. 1' zákona 'vodného zákona sa na vodoprávne konanie vzťahujú všeobecné predpisy o správnom konaní. Pridržiaval sa tiež ustanovení'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 8' zákona 'až'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 10' zákona 'vyhlášky MŽP SR č.453/2000 Z.z., ktorou sa vykonávajú niektoré ustanovenia stavebného zákona. Tieto ustanovenia určujú obsah žiadosti o stavebné povol'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'písm. g)' zákona 'sadzobníka správnych poplatkov zákona č.145/1995 Z.z. o správnych poplatkoch v znení neskorších predpisov, dňa 19.11.2026 prevodom na účet - platobný'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 53' zákona 'zák.č. 71/1967 Zb. o správnom konaní, v znení neskorších predpisov možné podať odvolanie v lehote do 15 dní odo dňa jeho doručenia, na Okresný úrad Se'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 54 ods.1' zákona 'zák.č. 71/1967 Zb. o správnom konaní, v znení neskorších predpisov možné podať odvolanie v lehote do 15 dní odo dňa jeho doručenia, na Okresný úrad Se'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '2' zákona 'zák.č. 71/1967 Zb. o správnom konaní, v znení neskorších predpisov možné podať odvolanie v lehote do 15 dní odo dňa jeho doručenia, na Okresný úrad Se'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 73 ods. 4' zákona 'vodného zákona a'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'ods. 9' zákona 'vodného zákona a'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 69 ods.2' zákona 'stavebného zákona účastníkom konania z dôvodu veľkého počtu účastníkov konania vyvesením po dobu 15 dní na úradnej tabuli Okresného úradu Senec, odbor'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 73 ods. 9' zákona 'vodného zákona'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 69 ods.2' zákona 'stavebného zákona a podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26 ods. 2' zákona 'správneho zákona: - všetkým známym aj neznámym účastníkom konania - účastníkom konania ktorých vlastnícke práva k susedným pozemkom a stavbám môžu byť'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 73 ods. 4' zákona 'vodného zákona, podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'ods. 6' zákona 'vodného zákona, podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26 ods. 2' zákona 'správneho zákona, v súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61 ods. 4' zákona 'stavebného zákona, všetkým známym aj neznámym účastníkom konania, a účastníkom konania ktorých vlastnícke práva k susedným pozemkom a stavbám môžu byť'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 9 ods. 2 písm. a)' zákona '272/2016 Z. z. Zastúpená osoba: Ministerstvo vnútra Slovenskej republiky SK IČO 00151866 Spôsob autorizácie: kvalifikovaný elektronický podpis vyhotov'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Senec/582444/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2239, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 836, in post
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 818, in post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '402 Payment Required' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=***'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/main.py", line 2868, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2243, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/llm_analyzer.py", line 23, in analyze_text_document
+    response = litellm.completion(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/utils.py", line 1371, in wrapper
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/utils.py", line 1244, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/main.py", line 3767, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2273, in exception_type
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2242, in exception_type
+    raise APIConnectionError(
+litellm.exceptions.APIConnectionError: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+
+Zlyhalo spracovanie dokumentu 582444 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2239, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 836, in post
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 818, in post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '402 Payment Required' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=***'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/main.py", line 2868, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2243, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/llm_analyzer.py", line 23, in analyze_text_document
+    response = litellm.completion(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/utils.py", line 1371, in wrapper
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/utils.py", line 1244, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/main.py", line 3767, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2273, in exception_type
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2242, in exception_type
+    raise APIConnectionError(
+litellm.exceptions.APIConnectionError: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/document_processor.py", line 440, in process_document
+    analysis_result_str = analyze_text_document(analysis_input_text)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/llm_analyzer.py", line 54, in analyze_text_document
+    raise RuntimeError(f"Chyba počas LLM analýzy: {e}")
+RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+[ERROR]: Zlyhalo spracovanie dokumentu 582444 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
