@@ -1,0 +1,693 @@
+Kraj: Trenčiansky kraj
+Okres: Trenčín
+
+KÓPIA
+Číslo spisu
+Por.č.záznamu
+Číslo záznamu
+Dátum odoslania
+Forma originálu
+OU-TN-OSZP3-2026/047498
+006
+0156149/2026
+21.12.2026
+hodnoverná elektronická
+OKRESNÝ ÚRAD TRENČÍN
+ODBOR STAROSTLIVOSTI O ŽIVOTNÉ PROSTREDIE
+Oddelenie ochrany prírody a vybraných zložiek životného prostredia
+Hviezdoslavova 3, 911 01  Trenčín
+____________________________________________________________________________________
+Číslo spisu
+OU-TN-OSZP3-2026/047498-006
+Trenčín
+21. 12. 2026
+Rozhodnutie
+o stavebnom zámere
+VEREJNÁ VYHLÁŠKA
+Výrok
+Okresný úrad Trenčín, odbor starostlivosti o životné prostredie ako príslušný špeciálny stavebný úrad (ďalej len
+„stavebný úrad“) ako príslušný orgán štátnej správy starostlivosti o životné prostredie podľa § 5 ods. 1 zákona
+č. 525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v
+znení neskorších predpisov a ako špeciálny stavebný úrad vo veciach vodných stavieb podľa § 61 písm. c) zákona
+č. 364/2004 Z. z. o vodách a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení
+neskorších predpisov (vodný zákon) v znení neskorších predpisov (ďalej len „vodný zákon“) a špeciálny stavebný
+úrad podľa § 16 ods. 1 zákona č. 25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov (Stavebný
+zákon) v platnom znení (ďalej len „Stavebný zákon“), v súlade s ustanoveniami § 73 vodného zákona a § 46 zákona
+č. 71/1967 Zb. o správnom konaní (správny poriadok) v znení neskorších predpisov (ďalej len „správny poriadok“),
+vydáva stavebníkom: Pavol Urbanovský a Blažena Urbanovská, 913 22 Trenčianske Jastrabie č. 239
+rozhodnutie o stavebnom zámere
+ktorým podľa § 26 ods. 1 vodného zákona v súčinnosti s § 60 Stavebného zákona v spojení s § 14 vyhlášky č. 60/2025
+Z. z. o štruktúre a prevádzke informačného systému územného plánovania a výstavby, o obsahu podaní a obsahu a
+rozsahu dokumentácie stavby (ďalej len „vyhláška č. 60/2025 Z. z.“) povoľuje zhotovenie líniovej vodnej stavby:
+„IBV Trenčianske Jastrabie“, S01 Rozvod vody (Rozšírenie verejného vodovodu), S02 Prípojky vody.
+názov stavby: „IBV Trenčianske Jastrabie“,
+v členení:
+S01 Rozvod vody (rozšírenie verejného vodovodu)
+S02 Prípojky vody
+miesto stavby: obec Trenčianske Jastrabie
+stavebné pozemky: parc. C-KN č. 2128/11, 2128/14 a 3983/8 v k. ú. Trenčianske Jastrabie
+stavebník: Pavol Urbanovský a Blažena Urbanovská, 913 22 Trenčianske Jastrabie č. 239
+účel stavby: 231 Inžinierske siete
+KÓPIA
+Číslo spisu
+Por.č.záznamu
+Číslo záznamu
+Dátum odoslania
+Forma originálu
+OU-TN-OSZP3-2026/047498
+006
+0156149/2026
+21.12.2026
+hodnoverná elektronická
+typ stavby: líniová vodná stavba
+projektant: Ladislav Lištiak, osvedčenie SKSI: T2-083/2002, projektová a inžinierska činnosť, Šafárikova 1/19, 911
+08 Trenčín
+identifikačné údaje stavby: samostatná stavba
+identifikačný kód: 2312 Rozvod vody, 2322 Prípojky vody – Inžinierske stavby technického vybavenia územia
+Zoznam účastníkov konania:
+- obec Trenčianske Jastrabie
+- právnické a fyzické osoby, ktoré majú vlastnícke alebo iné práva k pozemkom alebo stavbám (okrem nájomcov
+bytov a nebytových priestorov) na pozemku parcely C-KN č. 2128/11, 2128/14 a 3983/8 v k. ú. Trenčianske Jastrabie.
+Podrobné údaje o stavbe:
+Pre zásobovanie novostavieb 11 rodinných domov v obci Trenčianske Jastrabie je nutné podľa požiadavky
+vodohospodárskej spoločnosti Trenčianske vodárne a kanalizácie a. s., Trenčín (ďalej len „TVK“) v danej lokalite
+obce na parc. C-KN č. 2128/11, 2128/14 a 3983/8 v k. ú. Trenčianske Jastrabie, rozšíriť jestvujúcu vodovodnú
+sieť do prístupovej komunikácie v zástavbe rodinných domov (v budúcnosti plánovanej ulici v obci). V mieste
+napojenia rozšírenia verejného vodovodu na jestvujúci vodovod bude osadené šupátko DN 100 so zemnou súpravou
+a poklopom. Ukončenie trasy predĺženého verejného vodovodu je na konci prístupovej komunikácie.
+S01 Rozvod vody (rozšírenie verejného vodovodu)
+Predĺženie (rozšírenie) vodovodnej siete je navrhnuté z potrubia PE 100 SDR 17 D 110 HDPE v dĺžke 170 m. Na
+trase je navrhnutý jeden hydrant DN 80, na konci úseku vodovodu.
+SO 02 Prípojky vody
+Z predĺženého verejného vodovodu sa zriadia prípojky (11 ks) pre jednotlivé novostavby rodinných domov. Prípojky
+sú navrhnuté z materiálu LDPE D 32. Spôsob napojenia je navrtávacím pásom s guľovým ventilom. Vodomernú
+šachtu a meraciu sústavu si zabezpečí investor samostatne v rámci samotného pripojenia novostavby na inžinierske
+siete.
+Údaje zo zisťovacieho konania:
+Pre navrhovanú činnosť nebolo vedené zisťovacie konanie podľa zákona č. 24/2006 Z. z. o posudzovaní vplyvov
+na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+Zoznam záväzných stanovísk a záväzných vyjadrení uplatnených v konaní:
+- Trenčianska vodárne a kanalizácie a. s., Trenčín, list č. VTIR-2026/1074-44 zo dňa 08.09.2026,
+- Obec Trenčianske Jastrabie, orgán územného plánovania, list č. OcÚTJ/S2026/172/R651 z 15.7.2026,
+- Národná agentúra pre sieťové a elektronické služby, Pribinova 25, P.O.BOX 5, 810 08 Bratislava,
+- Okresný úrad Trenčín, odbor starostlivosti o životné prostredie, oddelenie ochrany prírody a vybraných zložiek
+ŽP, orgán odpadového hospodárstva, č. OU-TN-OSŽP3-2026/051943-002 z 5.11.2026,
+- Okresné riaditeľstvo hasičského a záchranného zboru v Trenčíne, č. ORHZ-TN1-2026/001530-002 zo dňa
+3.11.2026,
+- Západoslovenská distribučná, a. s., Čulenova 6, 816 47 Bratislava č. CDP 005071/2025 z 29.4.2025
+- SPP - distribúcia, a. s., č. TD/NS/0382/2025/Ga zo dňa 21.5.2025
+- Krajský pamiatkový úrad Trenčín, k dolnej stanici 7282/20A, 911 01 Trenčín, č. Z-PUSR-017177/2025 zo dňa
+10.3.2025.
+Podmienky pre uskutočnenie stavby:
+1. Zhotovovať stavbu je možné až po overení projektu stavby podľa § 65 Stavebného zákona, za začatie sa
+podľa § 41 Stavebného zákona nepovažuje uskutočnenie prípravných prác, najmä ohradenie miesta stavby a
+2 / 11
+KÓPIA
+Číslo spisu
+Por.č.záznamu
+Číslo záznamu
+Dátum odoslania
+Forma originálu
+OU-TN-OSZP3-2026/047498
+006
+0156149/2026
+21.12.2026
+hodnoverná elektronická
+zriadenie staveniska, vybavenie staveniska potrebným zariadením a vybavením, zabezpečenie prístupu a príjazdu
+na stavenisko, zabezpečenie prívodu vody a elektrickej energie na stavenisko, odstránenie porastov z miesta stavby,
+vykonanie skrývky humusového horizontu poľnohospodárskej pôdy a odvoz odpadu z miesta stavby a označenie
+stavby.
+2. Za správnosť, úplnosť a realizovateľnosť stavby je zodpovedný projektant.
+3. Podľa § 26 ods. 2 Stavebného zákona stavebník musí zabezpečiť zhotovenie stavby oprávneným zhotoviteľom,
+ak sám nemá oprávnenie na zhotovenie stavieb.
+4. Stavebník je povinný v súlade s § 60 ods. 1 písm. h) Stavebného zákona oznámiť špeciálnemu stavebnému
+úradu do 15 dní od uzatvorenia zmluvy obchodné meno zhotoviteľa stavby a meno a priezvisko stavbyvedúceho,
+ak zhotoviteľ stavby bude určený až po overení projektu stavby.
+5. Podľa § 18 ods. 2 Stavebného zákona rozhodnutie o stavebnom zámere je záväzné aj pre právnych nástupcov
+stavebníka a ostatných účastníkov konania.
+6. Podľa § 27 ods. 2 Stavebného zákona rozsah stavebných prác potrebných na zhotovenie stavby vyplýva z
+overeného projektu stavby. Ak sa na určité stavebné práce alebo na spôsob použitia stavebného výrobku vzťahujú
+bezpečnostné, požiarnobezpečnostné, hygienické alebo technické predpisy, technické špecifikácie, návody výrobcov
+stavebných výrobkov alebo všeobecne zaužívané pracovné postupy alebo technologické postupy, stavebné práce sa
+musia uskutočniť v súlade s nimi.
+7. Podľa § 30 ods. 3 písm. a) Stavebného zákona stavebník je povinný oznámiť stavebnému úradu začatie
+uskutočňovania povolených stavebných prác a identifikačné údaje o osobe zhotoviteľa stavby.
+8. Podľa § 30 ods. 3 písm. b) Stavebného zákona stavebník je povinný pred začatím stavebných prác odovzdať
+zhotoviteľovi stavby overený projekt stavby, právoplatné rozhodnutie o stavebnom zámere a pozemky na zriadenie
+staveniska.
+9. Pred začatím stavby je povinnosť označiť stavbu so základnými údajmi o stavbe (názov stavby, termín zahájenia
+a ukončenia stavebných prác, názov orgánu, ktorý stavbu povolil, číslo a dátum povolenia stavebného zámeru, číslo
+a dátum overovacej doložky projektu stavby a zhotoviteľa stavby) a umiestniť ju na viditeľnom mieste pri vstupe
+na stavenisko a ponechať ju tam do kolaudácie stavby.
+10. Podľa § 42 ods. 1 Stavebného zákona zhotovovať novú stavbu alebo prístavbu a uskutočňovať terénne úpravy
+možno až po ich vytýčení geodetom v teréne.
+11. Podľa § 42 ods. 2 Stavebného zákona vytýčenie priestorovej polohy stavby musí zodpovedať podmienkam
+vyplývajúcim z právoplatného rozhodnutia o stavebnom zámere a vytyčovaciemu výkresu priestorovej polohy
+stavby.
+12. Podľa § 42 ods. 3 Stavebného zákona vytýčenie jednotlivých častí stavby sa uskutoční podľa vytyčovacích
+výkresov vypracovaných na základe overeného projektu stavby. O vytýčení stavby a o vyznačení polohy vytýčených
+bodov v teréne vyhotoví geodet protokol o vytýčení a vytýčenie zaznamená v stavebnom denníku. Doklad o vytýčení
+priestorovej polohy predloží stavebník špeciálnemu stavebnému úradu pri kolaudácii.
+13. Podľa § 43 ods. 2 a 3 Stavebného zákona ak sa na stavbe majú uskutočniť stavebné práce vedúce k odchýlke od
+overeného projektu stavby, môže stavebník na návrh stavbyvedúceho, projektanta alebo osoby poverenej výkonom
+stavebného dozoru pred ich uskutočnením zvolať mimoriadnu kontrolnú prehliadku stavby. Ak odchýlky od
+overeného projektu stavby nie sú v rozpore s rozhodnutím o stavebnom zámere a s podmienkami dotknutých
+orgánov a dotknutých právnických osôb uplatnenými v záväzných stanoviskách dotknutých orgánov a v záväzných
+vyjadreniach dotknutých právnických osôb, projektant ich vyznačí v projekte stavby, stavbyvedúci ich uvedie v
+zápisnici a zaznamená v stavebnom denníku. Ak odchýlky od overeného projektu stavby nemožno povoliť týmto
+postupom, určí stavebný úrad, že je potrebné overenie zmeny projektu stavby alebo nové konanie o stavebnom
+zámere.
+14. Podľa § 21 Stavebného zákona výstavbu možno uskutočniť len v súlade so záväznou časťou územnoplánovacej
+dokumentácie a záujmami chránenými osobitnými predpismi, ktoré vyjadrujú záväznými stanoviskami dotknuté
+orgány.
+15. Podľa § 32 ods. 1 Stavebného zákona zhotoviteľ stavby zodpovedá stavebníkovi, že zhotovená stavba je v súlade
+so základnými požiadavkami na stavby, so stavebno-technickými požiadavkami na výstavbu, s predpismi na úseku
+ochrany pred požiarmi, hygienickými a technickými predpismi a s overeným projektom stavby.
+16. Podľa § 32 ods. 2 písm. b) Stavebného zákona zhotoviteľ stavby je povinný zhotovovať stavbu v súlade s
+overeným projektom stavby a so zaužívanými pracovnými postupmi a technologickými postupmi.
+17. Podľa § 32 ods. 2 písm. g) Stavebného zákona zhotoviteľ stavby je povinný použiť na zabudovanie do stavby
+stavebné výrobky, ktoré sú podľa základných požiadaviek na stavby vhodné na zamýšľané použitie, a spôsobom
+určeným výrobcom.
+3 / 11
+KÓPIA
+Číslo spisu
+Por.č.záznamu
+Číslo záznamu
+Dátum odoslania
+Forma originálu
+OU-TN-OSZP3-2026/047498
+006
+0156149/2026
+21.12.2026
+hodnoverná elektronická
+18. Stavebník zodpovedá počas realizácie stavby za škody, ktoré spôsobí stavebnou činnosťou na cudzích
+nehnuteľnostiach a stavbách, pričom škody je povinný uhradiť v zmysle ustanovení zákona č. 40/1964 Zb.
+Občianskeho zákonníka.
+19. Pri realizácii prác na uskutočnenie stavby je potrebné dodržiavať predpisy týkajúce sa bezpečnosti práce a
+technických zariadení, najmä vyhlášku Ministerstva práce, sociálnych vecí a rodiny SR č. 147/2013 Z. z., ktorou
+sa ustanovujú podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri stavebných prácach s nimi súvisiacich a
+podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností a naradenie vlády SR č. 396/2006 Z.
+z. o minimálnych bezpečnostných a zdravotných požiadavkách na stavenisko. Treba dbať na ochranu zdravia osôb
+na stavenisku a v jeho okolí, ako aj na ochranu životného prostredia podľa osobitných predpisov. Stavenisko zriadiť
+a usporiadať tak, aby stavba bola uskutočňovaná v súlade s uvedenými osobitnými predpismi – stavenisko stavby
+nesmie ohrozovať a nadmerne zaťažovať okolie, osobitne hlukom, prachom a pod., ohrozovať bezpečnosť prevádzky
+na pozemných komunikáciách, znečisťovať komunikácie a okolité pozemky, ovzdušie a vody, obmedzovať prístup
+k priľahlým stavbám alebo pozemkom, k sieťam technického vybavenia územia a k požiarnemu zariadeniu, v
+súlade s § 6 ods. 3 písm. h) Stavebného zákona, kedy stavenisko musí byť zriadené a prevádzkované tak, aby bola
+zabezpečená bezpečnosť ľudí na stavenisku, ako aj ochrana životného prostredia podľa osobitných predpisov.
+20. Pri realizácii stavby je potrebné dodržiavať ustanovenia § 18 a § 19 Stavebného zákona upravujúce všeobecné
+zásady výstavby a stavebno-technické požiadavky na výstavbu, požiadavky ustanovení vyhlášky MŽP SR č.
+532/2002 Z. z., ktorou sa ustanovujú podrobnosti o všeobecných technických požiadavkách na výstavbu a o
+všeobecných technických požiadavkách na stavby užívané osobami s obmedzenou schopnosťou pohybu a orientácie,
+príslušných technických predpisov a príslušných STN.
+21. Podľa § 6 ods. 5 Stavebného zákona na stavenisku musí byť po celý čas výstavby projektová dokumentácia stavby
+overená stavebným úradom a stavebný denník vedený oprávnenou osobou, ktoré sú potrebné na uskutočňovanie
+stavby a na výkon štátneho stavebného dohľadu.
+22. Podľa § 10 ods. 2 Stavebného zákona stavebný denník je dokumentačným záznamom postupu stavebných prác
+od prevzatia staveniska do úplného dokončenia stavebných prác a odovzdania a prevzatia stavby. Stavebný denník
+sa vedie spravidla v elektronickej podobe; ak ide o súbor stavieb, stavebný denník sa vedie samostatne pre každú
+stavbu.
+23. Podľa § 71 ods. 7 Stavebného zákona vlastník stavby, vlastník pozemku a stavbyvedúci sú povinní umožniť
+osobám uvedeným v odsekoch 5 a 6 vstup na pozemok, na stavbu a na stavenisko a stavebnému inšpektorovi nazerať
+do dokumentácie stavby a utvoriť podmienky umožňujúce splnenie účelu vstupu.
+24. Podľa § 19 ods. 2 Stavebného zákona stavba musí byť navrhnutá a zhotovená zo stavebných výrobkov, ktoré
+sú podľa zákona č. 133/2013 Z. z. o stavebných výrobkoch a o zmene a doplnení niektorých zákonov a materiálov
+vhodných na zamýšľané použitie.
+25. Podľa § 19 ods. 3 Stavebného zákona orgány verejnej správy, stavebníci a osoby vykonávajúce vyhradené
+činnosti vo výstavbe sú povinné zohľadňovať stavebno-technické požiadavky na výstavbu pri navrhovaní,
+umiestňovaní, projektovaní, zhotovovaní, kolaudácii a prevádzke stavby.
+26. Podľa § 44 ods. 1 Stavebného zákona ak sa pri stavebných prácach nájde vec, ktorá môže mať pamiatkovú
+hodnotu, archeologický nález alebo osobitne chránená časť prírody, stavbyvedúci je povinný: bezodkladne
+zabezpečiť prerušenie stavebných prác, ktoré by mohli nález ohroziť; ohlásiť nález krajskému pamiatkovému
+úradu alebo orgánu ochrany prírody a krajiny a riadiť sa ich pokynmi; vykonať opatrenia na ochranu nálezu do
+jeho odborného posúdenia; zaznamenať do stavebného denníka čas a okolnosti nálezu, čas jeho ohlásenia a opis
+vykonaných opatrení a oznámiť nález a vykonané opatrenia orgánu štátneho stavebného dohľadu.
+27. V súlade s § 27 zákona č. 442/2002 Z. z. o verejných vodovodoch a verejných kanalizáciách a o zmene a doplnení
+zákona č. 276/2001 Z. z. o regulácii v sieťových odvetviach v platnom znení (ďalej len „zákon o VV a VK“) je
+každý povinný počínať si tak, aby svojou činnosťou nepoškodzoval verejný vodovod alebo verejnú kanalizáciu a
+ich zariadenia a nenarušil ich prevádzku a aby neoprávnene nezasahoval do výkonu vodohospodárskych činností
+súvisiacich s prevádzkovaním verejného vodovodu alebo verejnej kanalizácie; inak zodpovedá za škodu, ktorú tým
+spôsobil.
+28. Pri súbehu a križovaní podzemných vedení dodržať STN 73 6005 Priestorová úprava vedení technického
+vybavenia.
+29. Počas realizácie stavby zabezpečiť dopravné mechanizmy a stavebné stroje tak, aby nedošlo k únikom
+znečisťujúcich látok (pohonné hmoty a oleje) do podzemných a povrchových vôd, ich zmiešaniu s vodami z
+povrchového odtoku alebo ich ohrozeniu v súlade s ustanoveniami § 39 vodného zákona a vyhlášky č. 200/2018 Z.
+z., ktorou sa ustanovujú podrobnosti o zaobchádzaní so znečisťujúcimi látkami, o náležitostiach havarijného plánu
+a o postupe pri riešení mimoriadneho zhoršenia vôd.
+4 / 11
+KÓPIA
+Číslo spisu
+Por.č.záznamu
+Číslo záznamu
+Dátum odoslania
+Forma originálu
+OU-TN-OSZP3-2026/047498
+006
+0156149/2026
+21.12.2026
+hodnoverná elektronická
+30. Pri styku s podzemnými a nadzemnými vedeniami (aj pri ochranných pásmach) treba ich polohu objasniť a
+podmienky ich ochrany zabezpečiť prostredníctvom správcov týchto zariadení.
+31. Pred zahájením výkopových prác, zabezpečiť u správcov vytýčenie existujúcich podzemných vedení.
+32. Stavebník zabezpečí porealizačné zameranie skutočného vyhotovenia stavby oprávnenou osobou vykonávať
+geodetické a kartografické činnosti podľa osobitných predpisov.
+33. Podľa § 66 ods. 2 Stavebného zákona stavebník po ukončení stavby podá návrh na kolaudáciu stavby.
+34. Stavba bude dokončená najneskôr do dvoch rokov odo dňa vydania overovacej doložky projektu stavby. V
+prípade nedodržania lehoty výstavby je stavebník povinný požiadať pred uplynutím tohto termínu o jeho predĺženie
+(§ 62 Stavebného zákona).
+35. Stavebník je pri uskutočňovaní stavby povinný dodržať požiadavky dotknutých orgánov uplatnené v záväzných
+stanoviskách, ak nie sú určené správnymi rozhodnutiami a požiadavky uplatnené vo vyjadreniach dotknutých
+právnických osôb:
+A. Trenčianske vodárne a kanalizácie a. s. , č. VTIR-2026/107-44 zo dňa 08.09.2026:
+Vodovod
+- Navrhovanú vetvu verejného vodovodu žiadame realizovať z HDPE potrubia min. DN 100 spájaného
+elektrospojkami.
+- V mieste pripojenia navrhovanej vodovodnej vetvy na jestvujúcu vodovodnú vetvu žiadame osadiť 3 uzávery.
+- Vodovodné potrubie v celej dĺžke bude opatrené vyhľadávacím vodičom vedením do samostatných hydrantových
+poklopov na izolačnú dosku nad potrubie bude uložená fólia. Vodovodné prípojky a podzemné požiarne hydranty
+musia byť na vodovod napojený odbočením s uzáverom a zemnou súpravou.
+- Vrcholové body, armatúry, zmeny smerového vedenia budú označené v súlade s STN 75 5025. Na oblúkoch, pod
+poklopmi, pätovými kolenami, šupátkami, hydrantmi budú osadené zaisťovacie bloky, tieto je potrebné zakresliť
+do kladačského plánu. Všetky navrhované podzemné hydranty osadené na verejnom vodovode budú vo funkcii
+vzdušníkov a kalníkov.
+- Prerušenia v dodávke vody, ktoré vyplynú z realizácie navrhovaného vodovodu žiadame v časovom predstihu
+konzultovať s pracovníkmi našej spoločnosti.
+- Armatúry žiadame podoprieť primeranými betónovými blokmi.
+- Na vodovodnom potrubí žiadame dodržať minimálne krytie 1,5 metra.
+- Počas výstavby žiadame, aby trasa inž. sietí v správe našej spoločnosti zostala trvale prístupná - nesmú tam byť
+umiestnené skládky materiálov, žeriav a podobne.
+- Akékoľvek zásahy do vodovodných potrubí v správe našej spoločnosti, t. j. prepojenie navrhovaných vodovodných
+potrubí na jestvujúce potrubie verejného vodovodu musia vykonať iba pracovníci našej spoločnosti na základe
+objednávky. Pre navrhovanú stavbu verejného vodovodu bude určený technický dozor (p. Repa, kontakt:
+frantisek.repa@tvkas.sk, tel.: 0903/403 627). Technický dozor musí odsúhlasiť obsypy potrubia a zúčastniť sa
+tlakových skúšok. V opačnom prípade nevydáme súhlas ku kolaudácii stavby. Obsypy vodovodného potrubia
+žiadame realizovať z piesku do 30 cm nad potrubie.
+Vodovodné prípojky
+-V zmysle zákona č. 442/2002 Z. Z. o verejných vodovodoch a verejných kanalizáciách §22 ods. 1 a § 23 ods. 1.
+žiadateľ o pripojenie na verejný vodovod sa môže pripojiť na verejný vodovod len na základe zmluvy o dodávke
+vody uzatvorenej s vlastníkom, resp. prevádzkovateľom verejného vodovodu – túto zmluvu požadujeme uzatvoriť
+ešte pred realizáciou vodovodnej prípojky vrátanie dodania 2 exemplárov kompletnej zjednodušenej PD vodovodnej
+prípojky (od napojenia na verejný vodovod po objekt VŠ), kópie z katastrálnej mapy a listu vlastníctva.
+-Na vodovodnej prípojke žiadame vybudovať typovú vodomernú šachtu s navrhovanými rozmermi 1200x900x1800
+mm max. 1,0 m za oplotením na pozemku investora.
+-Objekt vodomernej šachty je potrebné rozmerovo prispôsobiť zabudovaným armatúram vodomernej zostavy a
+realizovať tak, aby bola chránená proti vnikaniu vody, plynov a nečistôt, musí byť odvodnená, vetrateľná a bezpečne
+prístupná.
+-Vstup do navrhovanej vodomernej šachty žiadame umiestniť tak, aby stena vstupného komína lícovala so stenou
+vodomernej šachty, t. j. vstupný komín vybudovať bez odskoku a stúpačky osadiť do vstupného komína.
+-Do vodomernej šachty požadujeme osadiť vodomer používaný v rámci našej spoločnosti, vrátane zaradenia armatúr
+– uzávery pred i za vodomerom, filter, spätná klapka, ukľudňovacie kusy.
+VŠ s fakturačným vodomerom na pozemku, kópiu katastrálnej mapy a list vlastníctva.
+5 / 11
+KÓPIA
+Číslo spisu
+Por.č.záznamu
+Číslo záznamu
+Dátum odoslania
+Forma originálu
+OU-TN-OSZP3-2026/047498
+006
+0156149/2026
+21.12.2026
+hodnoverná elektronická
+-Akékoľvek zásahy do vodovodných potrubí v správe TVK a.s. Trenčín, t. j. pripojenie novej vodovodnej prípojky
+ako aj montáž vodomernej zostavy a vodomeru musia vykonať iba pracovníci našej spoločnosti na základe
+objednávky. V opačnom prípade sa bude jednať o neoprávnený zásah do verejného vodovodu a nevydáme súhlas
+ku kolaudácii stavby.
+Všeobecné požiadavky pre budovanie verejných sietí v súlade s platnou legislatívou SR.
+-Akékoľvek zmeny technického riešenia počas realizácie sietí je nutné konzultovať s pracovníkmi TVK a. s. a
+dokumentovať v Stavebnom denníku stavby.
+-Upozorňujeme vás, že v zmysle zákona č. 442/2002 Z. z. o verejných vodovodoch a verejných kanalizáciách §27
+ods. 4 je stavebník povinný na svoje náklady bezodkladne prispôsobiť novej úrovni povrchu všetky zariadenia a
+príslušenstvo verejného vodovodu majúce vzťah k terénu, k pozemnej komunikácii alebo inej stavbe.
+-Počas výstavby žiadame prizývať našich zamestnancov k funkčným skúškam. Pokiaľ záznamy o vykonaných
+skúškach nebudú potvrdené pracovníkmi TVK a.s., naša spoločnosť nevydá súhlas ku kolaudácii stavby a nevstúpi
+do jednania s vlastníkom o prevzatí vybudovaných vodných stavieb do prevádzky.
+- V predmetnej lokalite sa nachádzajú inžinierske siete v našej správe. Tieto žiadame vopred vyčísliť na základe
+objednávky pracovníkmi našej spoločnosti (p. Kristián Barinka, tel. 0903/519 047, mail: kristian.barinka@tvkas.sk)
+a následne plne rešpektovať v zmysle STN 73 6005 Priestorová úprava vedení technického vybavenia a zákona
+č. 442/2002 Z. Z. o verejných vodovodoch a verejných kanalizáciách §19 ods. 2 a 5. Podľa citovaného zákona je
+ochranné pásmo vodovodného a kanalizačného potrubia do DN 500 1,8 m a nad DN 500 3,0 m od osi vodovodného
+potrubia. Zemné práce v ochrannom pásme vodovodného potrubia požadujeme vykonávať výhradne ručne bez
+použitia strojných mechanizmov. Správnosť spôsobu križovania navrhovaných prípojok ostatných inž. sietí s inž.
+sieťami v správe našej spoločnosti žiadame písomne odsúhlasiť pracovníkmi našej spoločnosti ešte pred ich
+zasypaním.
+- Ku kolaudácii predĺženia verejného vodovodu žiadame predložiť porealizačné zameranie v grafickej a digitálnej
+- forme prevedené oprávneným geodetom.
+- Žiadame zabezpečiť doplnenie jestvujúceho prevádzkového poriadku verejného vodovodu obce Trenčianske
+Jastrabie.
+Vyjadrenie k prevzatiu verejných vodných stavieb do prevádzky TVK, a. s.:
+- Pokiaľ bude v rámci kolaudačného konania vyhodnotené, že počas výstavby boli dodržané všetky vyššie uvedené
+podmienky a všeobecne právne predpisy a normy a vlastník vodných stavieb predloží budúcemu prevádzkovateľovi
+žiadosť o prevzatie vybudovaných stavieb do prevádzky a doloží podklady v zmysle Zoznamu povinných príloh
+k prevádzkovej zmluve, TVK a. s., prehlasuje, že vstúpi do rokovania o prevzatí do prevádzky vodných stavieb v
+súlade so zákonom NR SR č. 442/2002 Z. z. o verejných vodovodoch a verejných kanalizáciách v znení neskorších
+predpisov, § 17 a § 18 do svojej prevádzky.
+- Do usporiadania prevádzkových vzťahov s vlastníkom nových sietí TVK a. s., nepripojí prípojku na verejné
+siete, neosadí meradlo a neuzavrie zmluvu o dodávke vody a odvádzaní odpadových vôd s jednotlivými vlastníkmi
+pozemkov.
+Vydanie požiadaviek k návrhu a realizácii vodných stavieb ako aj k navrhovaným prípojkám uplatňujeme na základe
+zákona NR SR č. 442/2002 Z. z. o verejných vodovodoch a verejných kanalizáciách v znení neskorších predpisov,
+jednak ako vlastník v súlade s § 15, 16 a/alebo prevádzkovateľ v súlade s § 17, 18 verejných sietí, na ktoré sa
+navrhované vodné stavby pripájajú.
+B. SPP– distribúcia, a. s., Mlynské nivy 44/b, 825 11 Bratislava 26, č. TD/NS/0382/2025/Ga zo dňa 21.5.2025:
+VŠEOBECNÉ PODMIENKY
+- Pred realizáciou zemných prác a/alebo pred začatím vykonávania iných činnosti je stavebník povinný požiadať
+SPP-D o vytýčenie existujúcich plynárenských zariadení prostredníctvom online formuláru zverejneného na
+webovom sídle SPP-D www.spp-distribucia.sk (časť E-služby).
+- V záujme predchádzania poškodeniam plynárenských zariadení, ohrozeniu ich prevádzky alebo prevádzky
+distribučnej siete, SPP-D vykonáva vytyčovanie plynárenských zariadení do rozsahu 100 m bezplatne.
+- Stavebník je povinný oznámiť začatie prác v ochrannom pásme plynárenských zariadení prostredníctvom online
+formuláru zverejneného na webovom sídle SPP-D www.spp-distribucia.sk (časť E-služby) najneskôr 3 pracovné
+dni pred zahájením plánovaných prác. V prípade neoznámenia začatia prác upozorňujeme, že SPP-D môže podať
+podnet na Úrad pre reguláciu sieťových odvetví, ktorý je oprávnený za porušenie povinnosti v ochrannom a/alebo
+bezpečnostnom pásme plynárenského zariadenia uložiť podľa ustanovení Zákona o energetike pokutu vo výške 300,
+€ až 150 000,- €.
+6 / 11
+KÓPIA
+Číslo spisu
+Por.č.záznamu
+Číslo záznamu
+Dátum odoslania
+Forma originálu
+OU-TN-OSZP3-2026/047498
+006
+0156149/2026
+21.12.2026
+hodnoverná elektronická
+- Stavebník je povinný zabezpečiť prístupnosť plynárenských zariadení počas realizácie činnosti z dôvodu potreby
+prevádzkovania plynárenských zariadení, najmä výkonu kontroly prevádzky, údržby a výkonu odborných prehliadok
+a odborných skúšok opráv, rekonštrukcie (obnovy) plynárenských zariadení.
+- Stavebník je povinný umožniť zástupcovi SPP-D vstup na stavenisko a výkon kontroly realizácie činností v
+ochrannom pásme plynárenských zariadení,
+- Stavebník je povinný realizovať zemné práce vo vzdialenosti menšej ako 1 m na každú stranu obrysu nízkotlakého
+(ďalej ako "NTL") plynovodu a stredotlakého (ďalej ako "STL") plynovodu a vo vzdialenosti menšej ako 1,50 m
+od obrysu vysokotlakého (ďalej ako „VTL") plynovodu, až po predchádzajúcom vytýčení týchto plynárenských
+zariadení a to výhradne ručne, bez použitia strojových mechanizmov, so zvýšenou opatrnosťou, za dodržania STN
+73 3050, a to pokiaľ sa jedná o výkopové, ako aj bezvýkopové technológie.
+- Pred realizáciou akýchkoľvek prác vo vzdialenosti menšej ako 1,00 m na každú stranu od obrysu NTL
+plynovodu a STL plynovodu a vo vzdialenosti menšej ako 1,50 m od obrysu VTL plynovodu, iným spôsobom ako
+ručne, je stavebník povinný v mieste križovania s plynárenským zariadením (a ak ku križovaniu nedochádza, v
+mieste priblíženia k plynárenskému zariadeniu) obnažiť plynárenské zariadenie ručne kopanou kontrolnou sondou
+pre overenie priestorového uloženia plynárenského zariadenia a taktiež overenie priebehu trasy vŕtaného (resp.
+pretláčacieho) zariadenia, pričom technické parametre uvedenej sondy sú neodde1iteľnou prílohou tohto stanoviska.
+- V prípade, ak zemné práce vo vzdialenosti menšej ako 1,00 m na každú stranu od obrysu NTL plynovodu
+a STL plynovodu nie je možné realizovať výhradne ručne alebo bezvýkopovou metódou a ručne kopanými
+sondami, stavebník je povinný predložiť SPP-D realizačnú projektovú dokumentáciu a vopred požiadať o stanovenie
+podmienok na vykonávanie takýchto prác.
+- Vykonávanie zemných prác bezvýkopovou metódou bez ručne kopaných kontrolných sond vo vzdialenosti menšej
+ako 1,50 m od obrysu VTL plynovodu je zakázané.
+- Ak pri zemných prácach dôjde k odkrytiu plynárenského zariadenia, stavebník je povinný kontaktovať pred
+zasypaním výkopu zástupcu SPP-D (p. Baran Jozef, email: jozef.baran@spp-distribucia.sk) na vykonanie kontroly
+stavu obnaženého plynárenského zariadenia, podsypu a obsypu plynovodu a uloženia výstražnej fólie; výsledok
+kontroly bude zaznamenaný do stavebného denníka.
+- Prístup k akýmkoľvek technologickým zariadeniam SPP-D nie je povolený a manipulácia s nimi je prísne zakázaná,
+pokiaľ sa na tieto práce nevzťahuje vydané povolenie prevádzkovateľa.
+- Stavebník je povinný zabezpečiť odkryté plynovody, káble, ostatné inžinierske siete počas celej doby ich odkrytia
+proti poškodeniu.
+- Stavebník nesmie bez súhlasu SPP-D nad trasou plynovodu realizovať také terénne úpravy, ktoré by zmenili
+jeho doterajšie krytie a hĺbku uloženia, v prípade zmeny úrovne terénu požadujeme všetky zariadenia a poklopy
+plynárenských zariadení osadiť do novej úrovne terénu.
+- Každé poškodenie zariadenia SPP-D, vrátane poškodenia izolácie potrubia, musí byť ihneď ohlásené SPP-D na tel.
+č: : 0850 111 727, nedodržanie tejto povinnosti môže viest' k vážnemu ohrozeniu života, zdravia a majetku verejnosti.
+- Upozorňujeme, že SPP-D môže pri všetkých prípadoch porušenia plynárenských zariadení podať podnet na Úrad
+pre reguláciu sieťových odvetví, ktorý je oprávnený za porušenie povinnosti v ochrannom a/alebo bezpečnostnom
+pásme plynárenského zariadenia uložiť podľa ustanovení Zákona o energetike pokutu vo výške 300,€ až 150 000,-
+€, poškodením plynárenského zariadenia môže dôjsť aj k spáchaniu trestného činu všeobecného ohrozenia podľa §
+284 a § 285, prípadne trestného činu poškodzovania a ohrozovania prevádzky všeobecne prospešného zariadenia
+podľa § 286 alebo § 288 zákona č. 300/2005 Z. z., Trestný zákon.
+- Stavebník je povinný pri realizácii stavby dodržiavať ustanovenia zákona o energetike, Stavebného zákona a iných
+všeobecne záväzných právnych predpisov, ako aj podmienky uvedené v Zápise z vytýčenia plynárenských zariadení
+a taktiež ustanovenia technických pravidiel pre plyn (TPP) najmä STN EN 12007-1, STN EN 12007-2, STN EN
+12007-3, TPP 702 01, TPP 702 02.
+- Stavebník je povinný rešpektovať a zohľadniť existenciu plynárenských zariadení a/alebo ich ochranných a/alebo
+bezpečnostných pásiem.
+- Stavebník je povinný pri súbehu a križovaní navrhovaných vedení s existujúcimi plynárenskými zariadeniami
+dodržať minimálne odstupové vzdialenosti v zmysle STN 736005 a TPP 906 01.
+- V zmysle § 79 Zákona o energetike stavebník nesmie bez súhlasu prevádzkovateľa distribučnej siete v ochrannom
+pásme plynárenských zariadení vykonávať činnosti ako ani umiestňovať stavby, kontrolné šachty, trvalé porasty a
+pod.,
+- V zmysle § 80 Zákona o energetike stavebník nesmie bez súhlasu prevádzkovateľa distribučnej siete
+bezpečnostnom pásme plynárenských zariadení umiestňovať stavby.
+7 / 11
+KÓPIA
+Číslo spisu
+Por.č.záznamu
+Číslo záznamu
+Dátum odoslania
+Forma originálu
+OU-TN-OSZP3-2026/047498
+006
+0156149/2026
+21.12.2026
+hodnoverná elektronická
+C. Západoslovenská distribučná, a. s., Čulenova 6, 816 47 Bratislava č. CDP 005071/2025 z 29.4.2025
+-Stavebník je povinný rešpektovať všetky elektroenergetické zariadenia spoločnosti Západoslovenská distribučná,
+a. s., a ich ochranné pásma v zmysle ustanovení § 43 Ochranné pásma Zákona o energetike tak, aby nedošlo k
+poškodeniu alebo ohrozeniu prevádzky elektroenergetických zariadení spoločnosti Západoslovenská distribučná, a.
+s.
+-V prípade existujúcich podzemných elektroenergetických zariadení v majetku Západoslovenskej distribučnej, a.
+s., nachádzajúcich sa v záujmovom území stavby, je stavebník povinný pred realizáciou zemných prác požiadať
+o vytýčenie sietí VN, NN a to prostredníctvom elektronickej žiadosti, prístupnej v aplikácii e-Žiadosti (v časti
+Objednanie služieb distribúcie). Služba je spoplatnená v zmysle aktuálne platného Cenníka služieb distribúcie
+elektriny Západoslovenská distribučná, a. s.,
+-Zodpovedná osoba na stavbe je povinná vykonať poučenie (oboznámenie) všetkých osôb vykonávajúcich činnosť,
+alebo sa zdržujúcich sa na stavbe o prítomnosti zemných káblových vedení a o pravidlách bezpečnosti práce v
+blízkosti VN a NN vedení dané príslušnými normami STN.
+-Výkopové práce v ochrannom pásme podzemných káblových vedení budú vykonávané ručne so zvýšenou
+opatrnosťou.
+-Odkryté zariadenia spoločnosti Západoslovenská distribučná, a. s., budú opätovne uložené a zakryté spôsobom
+daným v príslušných normách STN pre kladenie silnoprúdových elektrických vedení STN 34 1050 (lôžko, výstražná
+fólia, atď.).
+-V prípade vykonávania činností v ochrannom pásme a potreby vypnutia vedenia z bezpečnostných dôvodov,
+stavebník požiada o vypnutie 30 dní pred plánovaným termínom prác, prostredníctvom vyplnenej objednávky
+(služba je spoplatnená v zmysle aktuálne platného Cenníka služieb distribúcie elektriny Západoslovenská
+distribučná, a. s.).
+-Súbeh a križovanie stavby a existujúcich podzemných káblových vedení bude vyhotovené v zmysle STN 73 6005.
+D. Okresný úrad Trenčín, odbor starostlivosti o životné prostredie, orgán štátnej správy odpadového hospodárstva,
+č. OU-TN-OSŽP3-2026/051943-002 z 5.11.2026:
+1. Za odpady vznikajúce pri realizácii stavby je zodpovedný pôvodca odpadu. Pôvodcom odpadu ak ide o odpady
+vznikajúce pri stavebných a demolačných prácach, vykonávaných v sídle alebo mieste podnikania, organizačnej
+zložke alebo v inom mieste pôsobenia právnickej osoby alebo fyzickej osoby – podnikateľa, je právnická osoba alebo
+fyzická osoba – podnikateľ, ktorej bolo vydané povolenie podľa stavebného zákona, pri vykonávaní obdobných prác
+pre fyzické osoby je pôvodcom odpadu ten, kto uvedené práce vykonáva.
+2. Pôvodca odpadu zodpovedá za nakladanie s odpadmi podľa tohto zákona a plní povinnosti podľa § 14 a § 77
+zákona o odpadoch.
+3. Stavebné odpady vznikajúce pri výstavbe, údržbe, rekonštrukcii alebo demolácii komunikácií je pôvodca odpadu
+povinný v zmysle § 77 ods. 4 zákona o odpadoch prednostne materiálovo zhodnotiť.
+4. Odpady, ktoré nie je možné opätovne použiť/recyklovať/zhodnotiť, držiteľ odpadov zneškodní na povolenej
+skládke odpadov, ktorej prevádzkovanie je povolené v súlade so zákonom o odpadoch.
+5. Vzniknuté odpady zhromažďovať v mieste ich vzniku na miestach na to určených, vo vhodných nádobách
+(kontajneroch), primeraných druhu a množstvu zhromažďovaného odpadu. Viesť evidenciu o skutočnom vzniku a
+nakladaní s odpadmi.
+6. V prípade dočasného uloženia výkopovej zeminy mimo miesta jej vzniku je potrebné mať udelený súhlas na
+skladovanie výkopovej zeminy pre pôvodcu odpadu podľa § 97 ods. 1 písm. u) zákona o odpadoch. Súhlas udeľuje
+okresný úrad v sídle kraja – OU Trenčín.
+7. Pôvodca odpadu, ktorý plánuje využiť výkopovú zeminu na spätné zasypávanie mimo miesta jej vzniku, je
+povinný požiadať príslušný orgán štátnej správy odpadového hospodárstva, ktorým je v tomto prípade okresný úrad
+v sídle kraja, o súhlas podľa § 97 ods. 1 písm. s) zákona o odpadoch.
+8 / 11
+KÓPIA
+Číslo spisu
+Por.č.záznamu
+Číslo záznamu
+Dátum odoslania
+Forma originálu
+OU-TN-OSZP3-2026/047498
+006
+0156149/2026
+21.12.2026
+hodnoverná elektronická
+8. Priebežne odvážať stavebný odpad vzniknutý pri realizácii stavby tak, aby sa v okolí stavby nevytváralo žiadne
+zhromažďovanie odpadov na voľných plochách.
+9. Zakazuje sa podľa § 13 písm. a), b) zákona o odpadoch uložiť, alebo ponechať odpad na inom mieste, ako na
+mieste na to určenom, zhodnotiť, alebo zneškodniť odpad inak, ako v súlade s týmto zákonom.
+10. Pri vykonávaní činnosti dodržiavať ustanovenia vyhlášky MŽP SR č. 344/2022 Z. z. o stavebných odpadoch
+a odpadoch z demolácií.
+11. Pôvodca odpadov je povinný po realizácii stavby podľa § 99 ods. 1 písm. b) bod č. 5 zákona o odpadoch požiadať
+o vyjadrenie ku kolaudačnému konaniu OU Trenčín. K žiadosti o vyjadrenie je potrebné predložiť právoplatné
+stavebné povolenie stavby; zmluvný vzťah o fyzickom nakladaní z odpadmi, ktoré vznikli pri realizácii stavby;
+evidenciu vzniku odpadov z realizácie predmetnej stavby a doklady o ich zhodnotení prípadne zneškodnení (kópie
+vážnych lístkov). V prípade potreby nesúladu v naprojektovaných odpadoch (množstvá, druhy odpadov) odôvodniť
+uvedený nesúlad - doklad bude potvrdený podpisom zodpovednej osoby (pôvodcom odpadov, projektantom,
+stavebným dozorom a pod.). Doklady o zhodnotení/zneškodnení odpadov z predmetnej stavby (kópie vážnych
+lístkov, faktúr a pod.), ktoré je pôvodca (držiteľ) odpadov povinný predložiť, budú obsahovať náležitosti (napr. názov
+stavby, zhotoviteľ stavby, pôvodca odovzdávaných odpadov, katalógové čísla odpadov a pod.), na základe ktorých
+OU Trenčín bude schopný posúdiť, že predložené doklady sa týkajú riešenej stavby.
+E. Krajský pamiatkový úrad Trenčín, č. Z-PUSR-017177/2025 zo dňa 10.3.2025:
+-Termín začatia zemných prác súvisiacich s predmetnou stavbou požadujeme písomne ohlásiť najmenej s týždenným
+predstihom KPÚ Trenčín s uvedením kontaktu na osobu zodpovednú za realizáciu stavby (zemných prác). Tlačivo
+oznámenia je k dispozícii na internetovej adrese: https://www.pamiatky.sk/potrebujem-vybaviť/ziadosti
+-Podľa § 40 ods. 2 a 3 pamiatkového zákona a § 127 zákona č. 50/1976 Zb. o územnom plánovaní a stavebnom
+poriadku v znení neskorších predpisov (ďalej „stavebný zákon“) v prípade zistenia, resp. narušenia archeologických
+nálezov počas stavby musí nálezca alebo osoba zodpovedná za vykonávanie prác oznámiť nález KPÚ Trenčín
+priamo alebo prostredníctvom obce. Oznámenie o náleze je povinný urobiť nálezca najneskôr na druhý pracovný
+deň po jeho nájdení. Nález sa musí ponechať bez zmeny až do obhliadky krajským pamiatkovým úradom alebo
+ním poverenou odborne spôsobilou osobou, najmenej však tri pracovné dni odo dňa oznámenia nálezu. Do
+obhliadky krajským pamiatkovým úradom je nálezca povinný vykonať všetky nevyhnutné opatrenia na záchranu
+nálezu, najmä zabezpečiť ho proti poškodeniu, znehodnoteniu, zničeniu a odcudzeniu. Archeologický nález môže
+vyzdvihnúť a premiestniť z pôvodného miesta a z nálezových súvislostí iba oprávnená osoba podľa prvej vety
+metódami archeologického výskumu. Ak archeologický nález vyzdvihne oprávnená osoba podľa prvej vety, je
+povinná krajskému pamiatkovému úradu predložiť najneskôr do desiatich dní od vyzdvihnutia nálezu správu o
+náhodnom archeologickom náleze; správa o náhodnom archeologickom náleze obsahuje informácie o lokalizácii
+nálezu, metodike odkryvu, rámcovom datovaní a fotodokumentáciu nálezovej situácie.
+- KPÚ Trenčín vykonáva pamiatkový dohľad formou obhliadky výkopov stavby v období od zahájenia zemných
+prác až po ich ukončenie.
+Nálezmi sú napr. ľudské kosti, keramické črepy, nádoby, staré tehlové alebo kamenné murivá, pozostatky drevených
+stavebných konštrukcií, jamy vyplnené hlinou prejavujúce sa ako kontrastné fľaky na podloží, prepálené vrstvy,
+nástroje, šperky, mince a podobne. Archeologickými nálezmi sú aj všetky nájdené hnuteľné veci pochádzajúce spred
+roku 1919 a vojnové predmety spred roku 1946 nájdené v zemi a na jej povrchu.
+Námietky účastníkov konania:
+V zákonom stanovenej lehote neboli uplatnené námietky účastníkov konania.
+Lehota platnosti rozhodnutia o stavebnom zámere:
+Podľa § 61 ods. 1 Stavebného zákona rozhodnutie o stavebnom zámere dva roky odo dňa, keď nadobudlo
+právoplatnosť, nestráca však platnosť, ak bola v týchto lehotách podaná žiadosť o overenie projektu stavby.
+Rozhodnutie o stavebnom zámere stráca platnosť dňom straty platnosti overovacej doložky. Podľa § 61 ods. 4
+stavebného zákona rozhodnutie o stavebnom zámere je záväzné aj pre právnych nástupcov účastníkov konania.
+Podľa § 62 ods. 3 stavebného zákona možno lehotu platnosti rozhodnutia o stavebnom zámere predĺžiť na žiadosť
+stavebníka podanú pred jej uplynutím najviac o dva roky.
+Správny poplatok:
+V zmysle zákona NR SR č. 145/1995 Z. z. o správnych poplatkoch v znení neskorších predpisov, sadzobníka
+správnych poplatkov, položka 59 písm. a), správny poplatok bol uhradený v hodnote 300 eur.
+9 / 11
+KÓPIA
+Číslo spisu
+Por.č.záznamu
+Číslo záznamu
+Dátum odoslania
+Forma originálu
+OU-TN-OSZP3-2026/047498
+006
+0156149/2026
+21.12.2026
+hodnoverná elektronická
+Odôvodnenie
+Stavebníci, Pavol Urbanovský a Blažena Urbanovská, 913 22 Trenčianske Jastrabie č. 239, podali dňa 18.9.2026 na
+Okresný úrad Trenčín, odbor starostlivosti o životné prostredie, žiadosť o vydanie rozhodnutia o stavebnom zámere
+líniovej vodnej stavby: „IBV Trenčianske Jastrabie“, S01 Rozvod vody (rozšírenie verejného vodovodu), SO 02
+Prípojky vody. Uvedeným dňom bolo začaté konanie o stavebnom zámere – vodoprávne konanie
+Stavba bude zrealizovaná na pozemkoch parc. C-KN č. 2128/11, 2128/14 a 3983/8 v k. ú. Trenčianske Jastrabie.
+OÚ Trenčín oznámil verejnou vyhláškou č. OU-TN-OSZP3-2026/047498-002 zo dňa 2. 10. 2026 v súlade s
+ustanovením § 51 ods. 1 Stavebného zákona a § 73 ods. 5 vodného zákona všetkým známym účastníkom konania a
+dotknutým orgánom a dotknutým právnickým osobám začatie konanie o stavebnom zámere líniovej vodnej stavby
+„IBV Trenčianske Jastrabie“, S01 Rozvod vody (rozšírenie verejného vodovodu), SO 02 Prípojky vody“. Pretože
+orgánu štátnej vodnej správy sú dobre známe pomery staveniska a žiadosť poskytovala dostatočný podklad pre
+posúdenie navrhovanej stavby, špeciálny stavebný úrad podľa § 53 ods. 2 Stavebného zákona a § 73 ods. 5 vodného
+zákona upustil od ústneho pojednávania. Špeciálny stavebný úrad upozornil účastníkov konania, dotknuté orgány
+a dotknuté právnické osoby, že svoje návrhy, pripomienky a námietky môžu podľa § 51 ods. 2 Stavebného zákona
+uplatniť na špeciálnom stavebnom úrade najneskôr do 7 odo dňa doručenia oznámenia a že na neskôr podané návrhy,
+pripomienky a námietky špeciálny stavebný úrad neprihliadne.
+V lehote určenej na uplatnenie svojich návrhov, pripomienok a námietok v oznámení o začatí konania o stavebnom
+zámere dotknuté orgány, dotknuté právnické osoby a účastníci konania neuplatnili námietky a pripomienky.
+Stavebník správnemu orgánu predložil nasledovné doklady:
+- Stavebný zámer a projekt stavby v dvoch vyhotoveniach,
+- Správa o prerokovaní stavebného zámeru,
+- Zmluva o uzavretí budúcej kúpnej zmluvy (vodnej stavby) medzi predávajúcim (investorom) a obcou Trenčianske
+Jastrabie.
+Stavebník stavebného orgánu predložil stanoviská od nasledovných orgánov:
+- Trenčianska vodárne a kanalizácie a. s.,
+- Obec Trenčianske Jastrabie, orgán územného plánovania,
+- Národná agentúra pre sieťové a elektronické služby,
+- Okresný úrad Trenčín, odbor starostlivosti o životné prostredie, oddelenie ochrany prírody a vybraných zložiek
+ŽP, orgán odpadového hospodárstva,
+- Okresné riaditeľstvo hasičského a záchranného zboru v Trenčíne,
+- Západoslovenská distribučná,
+- SPP - distribúcia, a. s.,
+- Krajský pamiatkový úrad Trenčín,
+Dňa 16.12.2026 obec Trenčianske Jastrabie doplnila správnemu orgánu schválenú Zmluvu o uzavretí budúcej kúpnej
+zmluvy (vodnej stavby) medzi predávajúcim (investorom) a obcou Trenčianske Jastrabie.
+Špeciálny stavebný úrad v priebehu konania zistil, že stavba nie je v rozpore s verejnými záujmami chránenými
+Stavebným zákonom a osobitnými predpismi, neboli zistené dôvody, ktoré by bránili povoleniu stavby, zhotovením
+ani budúcim užívaním stavby nie sú ohrozené verejné záujmy ani neprimerane obmedzené či ohrozené práva a
+oprávnené záujmy účastníkov konania, navrhované riešenie je žiadateľom technicky zdôvodnené.
+Rozhodnutie o stavebnom zámere nie je dokladom na samotnú realizáciu stavby. Stavebník je povinný pre realizáciu
+stavby požiadať stavebný úrad o overenie projektu stavby podľa § 65 Stavebného zákona.
+Na základe vyššie uvedeného stavebný úrad rozhodol tak, ako sa uvádza vo výrokovej časti tohto rozhodnutia. Toto
+rozhodnutie o stavebnom zámere bude doručované verejnou vyhláškou podľa § 26 Správneho poriadku v súlade s
+§ 61 Stavebného zákona.
+Poučenie
+Proti tomuto rozhodnutiu má účastník konania právo podať odvolanie v súlade s § 53 a § 54 Správneho poriadku
+v lehote do 15 dní odo dňa oznámenia rozhodnutia. Dňom oznámenia rozhodnutia verejnou vyhláškou je 15. deň
+odo dňa vyvesenia.
+10 / 11
+KÓPIA
+Číslo spisu
+Por.č.záznamu
+Číslo záznamu
+Dátum odoslania
+Forma originálu
+OU-TN-OSZP3-2026/047498
+006
+0156149/2026
+21.12.2026
+hodnoverná elektronická
+Odvolanie sa podáva na Okresný úrad Trenčín. Toto rozhodnutie je preskúmateľné súdom až po vyčerpaní riadnych
+opravných prostriedkov.
+Toto rozhodnutie má povahu verejnej vyhlášky podľa § 73 vodného zákona, § 61 Stavebného zákona a § 26
+správneho poriadku a musí byť vyvesené po dobu 15 dní na úradnej tabuli Okresného úradu Trenčín. Oznámenie sa
+súčasne zverejní na webovom sídle úradu a na úradnej tabuli obce Trenčianske Jastrabie.
+Vyvesené dňa:................................................. Zvesené dňa:........................................................
+Pečiatka, podpis:............................................. Pečiatka, podpis:..................................................
+Po uplynutí určenej lehoty na vyvesenie, žiadame túto vyhlášku zaslať späť na Okresný úrad Trenčín, odbor
+starostlivosti o životné prostredie, s vyznačením uvedených údajov.
+Identifikovaní účastníci konania, ktorým sa rozhodnutie doručuje verejnou vyhláškou:
+Pavol Urbanovský, 913 22 Trenčianske Jastrabie č. 239
+Blažena Urbanovská, 913 22 Trenčianske Jastrabie č. 239
+Obec Trenčianske Jastrabie, 913 22 Trenčianske Jastrabie 102
+právnické a fyzické osoby, ktoré majú vlastnícke alebo iné práva k pozemkom alebo stavbám (okrem nájomcov bytov
+a nebytových priestorov) na pozemku parcely C-KN č. 2128/11, 2128/14 a 3983/8 v k. ú. Trenčianske Jastrabie.
+Ladislav Lištiak, Šafárikova 1/19, 911 08 Trenčín - projektant
+Príloha
+projektová dokumentácia overená Okresným úradom po nadobudnutí právoplatnosti (pre stavebníka)
+Ing. Jana Hurajová
+vedúca odboru
+Informatívna poznámka - tento dokument bol vytvorený elektronicky orgánom verejnej moci
+IČO: 00151866 Sufix: 10126
+Doručuje sa
+Pavol Urbanovský, Trenčianske Jastrabie 239, 913 22  Trenčianske Jastrabie, Slovenská republika
+Blažena Urbanovská, Trenčianske Jastrabie 239, 913 22  Trenčianske Jastrabie, Slovenská republika
+Obec Trenčianske Jastrabie, Trenčianske Jastrabie 102, 913 22  Trenčianske Jastrabie, Slovenská republika
+Ladislav Lištiak, Šafárikova 2735/1, 911 08  Trenčín, Slovenská republika
+Na vedomie
+Trenčianske vodárne a kanalizácie, a.s. skratka obchodného mena: TVK a.s. Trenčín, Kožušnícka 4, 911 05 Trenčín 5
+SPP - distribúcia, a.s., Plátennícka 2, 821 09 Bratislava 2
+Západoslovenská distribučná, a.s., Čulenova 6, 816 47 Bratislava 1
+Slovak Telekom, a.s., Bajkalská 28, Bratislava
+Krajský pamiatkový úrad Trenčín, K dolnej stanici 7282/20A, Trenčín
+Regionálny úrad verejného zdravotníctva so sídlom v Trenčíne, Nemocničná 4, 911 01 Trenčín 1
+Okresné riaditeľstvo Hasičského a záchranného zboru v Trenčíne, Jesenského, 911 01 Trenčín 1
+Okresný úrad Trenčín, OSŽP, OH, Hviezdoslavova 140/3, Trenčín
+11 / 11
+KÓPIA
+Číslo spisu
+Por.č.záznamu
+Číslo záznamu
+Dátum odoslania
+Forma originálu
+OU-TN-OSZP3-2026/047498
+006
+0156149/2026
+21.12.2026
+hodnoverná elektronická
+Elektronické podpisy
+Registratúrne číslo záznamu:
+0156149/2026
+Vec: Verejná vyhláška
+Parafa
+Dátum/čas
+Meno
+Pozícia
+Org.útvar
+Funkcia
+Zastúpil
+Poznámka
+Schválené
+21.12.2026 
+11:02
+Ing. Jana Hurajová
+vedúci
+OU-TN-
+OSZP
+vedúca odboru Mgr. Katarína 
+Ulahelová

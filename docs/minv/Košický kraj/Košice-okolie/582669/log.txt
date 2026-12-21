@@ -1,0 +1,212 @@
+[2026-12-21 23:58:33] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice-okolie/582669'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice-okolie/582669/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice-okolie/582669/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61 písm. a)' zákona '364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26 ods. 1' zákona 'vodného zákona, -'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16' zákona '25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 60' zákona '25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 14' zákona 'vyhlášky č. 60/2025 Z. z. o štruktúre a prevádzke informačného systému územného plánovania a výstavby, o obsahu podaní a obsahu a rozsahu dokumentácie'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 46' zákona 'a nasl. zákona č. 71/1967 Zb. o správnom konaní'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 47' zákona 'a nasl. zákona č. 71/1967 Zb. o správnom konaní'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26 ods. 8' zákona 'vodného zákona v akom rozsahu možno uskutočniť a prevádzkovať stavbu vodovodného potrubia v rámci stavby „IBV Ždaňa, na Kamennom poli - SO 04.01 Rozší'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 20' zákona '442/2002 Z. z. o verejných vodovodoch a verejných kanalizáciách a o zmene a doplnení zákona č. 276/2001 Z. z. o regulácii v sieťových odvetviach opráv'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26 ods. 8' zákona 'vodného zákona vodná stavba a povinnosti s nimi súvisiace sú vecné bremená spojené s vlastníctvom pozemku; oprávnenia stavebníka na uskutočnenie vodne'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26 ods. 9' zákona 'vodného zákona vlastníkom náhrada podľa osobitného predpisu. V sporoch o náhradu rozhoduje súd. List vlastníctva č. 549 a č. 1311, k. ú. Ždaňa a kópia'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 6 ods. 3' zákona 'Stavebného zákona dodržať podmienky pre stavenisko. 6. Počas výstavby dodržať všetky do úvahy prichádzajúce bezpečnostné predpisy. 7. Po dokončení sta'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 44 ods. 1' zákona 'Stavebného zákona: bezodkladne zabezpečiť prerušenie stavebných prác, ktoré by mohli nález ohroziť; ohlásiť nález krajskému pamiatkovému úradu alebo o'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 66' zákona 'Stavebného zákona'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 2 ods. 1' zákona 'vyhlášky MŽP SR 450/2019 Z. z. 4 / 14 KÓPIA Číslo spisu Por.č.záznamu Číslo záznamu Dátum odoslania Forma originálu OU-KS-OSZP-2026/019192 005 0062552'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'ods. 2' zákona 'vyhlášky MŽP SR 450/2019 Z. z. 4 / 14 KÓPIA Číslo spisu Por.č.záznamu Číslo záznamu Dátum odoslania Forma originálu OU-KS-OSZP-2026/019192 005 0062552'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 13 písm. a)' zákona 'b) zákona o odpadoch je zakázané uložiť alebo ponechať odpad na inom mieste, ako na to určenom, zhodnotiť, alebo zneškodniť odpad inak, ako v súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 14 ods. 1 písm. e)' zákona 'o odpadoch odovzdať len osobne oprávnenej nakladať s odpadmi podľa tohto zákona a dodržiavať ustanovenia'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 77' zákona 'o odpadoch. • Ku kolaudácií stavby v zmysle'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 99 ods. 1 písm. b)' zákona 'bod 5 zákona o odpadoch je stavebník povinný predložiť doklad o spôsobe nakladania s druhmi odpadov vzniknutých v rámci realizácie danej stavby'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 8' zákona 'cestného zákona, o určenie dočasného dopravného značenia podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 5 písm. f)' zákona 'cestného zákona, o povolenie uzávierky dotknutej cesty podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 7' zákona 'cestného zákona'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 79' zákona 'o energetike stavebník nesmie bez súhlasu prevádzkovateľa distribučnej siete v ochrannom pásme plynárenských zariadení vykonávať činnosti a zhotoviť'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 80' zákona 'o energetike stavebník nesmie bez súhlasu prevádzkovateľa distribučnej siete v bezpečnostnom pásme plynárenských zariadení zhotoviť, zmeniť alebo'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 43 odseku 14' zákona '251/2012 Z. z. zakázané: a) zriaďovať stavby, konštrukcie a skládky, b) vysádzať a pestovať trvalé porasty s výškou presahujúcou 3 m, c) vysádzať a pe'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§23' zákona '452/2021 Z. z.) a zároveň je potrebné dodržať ustanovenie'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§108' zákona '452/2021 Z. z. o ochrane proti rušeniu. - Vyjadrenie stráca platnosť uplynutím doby platnosti uvedenej vyššie vo vyjadrení, v prípade zmeny vyznačenéh'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 21 ods. 11' zákona '452/2021 Z. z. o elektronických komunikáciách sa do projektu stavby musí zakresliť priebeh všetkých zariadení v mieste stavby. Za splnenie tejto povin'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§24' zákona '452/2021 Z. z. je potrebné uzavrieť dohodu o podmienkach prekládky telekomunikačných vedení s vlastníkom dotknutých SEK. Bez uzavretia dohody nie je m'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23' zákona '452/2021 Z. z. o elektronických komunikáciách v platnom znení. - V prípade, že žiadateľ bude so zemnými prácami alebo činnosťou z akýchkoľvek dôvodov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 19' zákona '442/2002 Z. z. žiadame rešpektovať pásmo ochrany vodovodného potrubia verejného vodovodu, ktoré sa vymedzuje zvislými plochami vedenými po oboch stran'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§18' zákona '135/1961 Zb. o pozemných komunikáciách'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 7' zákona '135/1961 Zb. o pozemných komunikáciách, súhlasí s určením použitia dočasného dopravného značenia počas doby realizácie práce v zmysle vypracovaného pr'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 8 ods. 1' zákona 'so zvláštnym užívaním cesty 111/3416 v súvislosti s realizáciou predmetnej stavby vo vymedzenom úseku v termíne realizácie prác. - Stavebník pred real'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61 ods. 1' zákona 'Stavebného zákona rozhodnutie o stavebnom zámere platí dva roky odo dňa, keď nadobudlo právoplatnosť, nestráca však platnosť, ak bola v tejto lehotách'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61 ods. 4' zákona 'stavebného zákona rozhodnutie o stavebnom zámere je záväzné aj pre právnych nástupcov účastníkov konania. Správny poplatok: Obec Ždaňa, zastúpená star'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 4' zákona '145/1995 Z. z. o správnych poplatkoch v znení neskorších predpisov oslobodené od platenia správnych poplatkov. Odôvodnenie Ing. Gabriela Benešová, Han'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 24' zákona '200/2022 Z. z. o územnom plánovaní ku stavebnému zámeru), - stanovisko Košického samosprávneho kraja č. 04836/2026/OSM-07774 zo dňa 27.02.2026 - stano'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 51' zákona 'Stavebného zákona a podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 73 ods. 4' zákona 'vodného zákona verejnou vyhláškou začatie vodoprávneho konania vo vyššie uvedenej veci a v súlade s ustan'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 53' zákona 'Stavebného zákona nariadil k prerokovaniu návrhu ústne pojednávanie, ktoré sa uskutočnilo dňa 27.10.2026 na OÚ Košice-okolie, OSŽP. Účastníci konania'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 51 ods. 2' zákona 'Stavebného zákona boli informovaní, že môžu svoje návrhy, pripomienky a námietky uplatniť najneskôr na ústnom pojednávaní; na neskôr podané návrhy, pr'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 21 ods. 5' zákona 'Stavebného zákona súhlasné záväzné stanovisko podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 24' zákona 'a nasl. zákona č. 200/2022 Z. z. o územnom plánovaní v znení neskorších predpisov, podľa ktorého návrhom umiestnenia tejto stavby sú splnené podmienky'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 65' zákona 'stavebného zákona. Overovacia doložka podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 65 ods. 6' zákona 'Stavebného zákona stráca platnosť, ak sa so stavebnými prácami nezačalo do dvoch rokov odo dňa jej vydania, ak správny orgán neurčil na začatie stavby'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61 ods. 3' zákona 'stavebného zákona a v súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 73 ods. 9' zákona 'vodného zákona oznamuje verejnou vyhláškou. 12 / 14 KÓPIA Číslo spisu Por.č.záznamu Číslo záznamu Dátum odoslania Forma originálu OU-KS-OSZP-2026/0191'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 4' zákona '145/1995 Z. z. o správnych poplatkoch v znení neskorších predpisov oslobodená od platenia správnych poplatkov. Poučenie Proti tomuto rozhodnutiu sa po'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 53' zákona 'a nasl. zákona č. 71/1967 Zb. o správnom konaní v znení neskorších predpisov možno odvolať do 15 dní odo dňa oznámenia'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice-okolie/582669/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2239, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 836, in post
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 818, in post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '402 Payment Required' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=***'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/main.py", line 2868, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2243, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/llm_analyzer.py", line 23, in analyze_text_document
+    response = litellm.completion(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/utils.py", line 1371, in wrapper
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/utils.py", line 1244, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/main.py", line 3767, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2273, in exception_type
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2242, in exception_type
+    raise APIConnectionError(
+litellm.exceptions.APIConnectionError: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+
+Zlyhalo spracovanie dokumentu 582669 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2239, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 836, in post
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 818, in post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '402 Payment Required' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=***'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/main.py", line 2868, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2243, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/llm_analyzer.py", line 23, in analyze_text_document
+    response = litellm.completion(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/utils.py", line 1371, in wrapper
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/utils.py", line 1244, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/main.py", line 3767, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2273, in exception_type
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2242, in exception_type
+    raise APIConnectionError(
+litellm.exceptions.APIConnectionError: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/document_processor.py", line 440, in process_document
+    analysis_result_str = analyze_text_document(analysis_input_text)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/llm_analyzer.py", line 54, in analyze_text_document
+    raise RuntimeError(f"Chyba počas LLM analýzy: {e}")
+RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+[ERROR]: Zlyhalo spracovanie dokumentu 582669 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
