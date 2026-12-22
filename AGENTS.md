@@ -4,6 +4,8 @@ The `data/` directory is a **git submodule** (separate repository) — changes h
 committed and pushed independently from the main repo. The main repo tracks the submodule
 pointer, updated automatically by CI.
 
+Remote: `git@github.com:Lesoochranarske-zoskupenie-VLK/vlk_uradne_tabule_data.git`
+
 ## Directory Layout
 
 ```
