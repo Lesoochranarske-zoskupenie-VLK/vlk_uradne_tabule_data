@@ -1,0 +1,255 @@
+[2026-12-23 22:25:35] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Lučenec/582804'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Lučenec/582804/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Lučenec/582804/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 1 ods. 1 písm. c)' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5 ods. 1' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 1 písm. e)' zákona '180/2013 Z.z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov ako správny orgán podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 4 ods. 1' zákona '180/2013 Z.z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov ako správny orgán podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 písm. l)' zákona 'v spojení s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 56 písm. b)' zákona '24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 3' zákona '24/2006 Z. z. v súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 12' zákona '24/2006 Z. z., že zmena navrhovanej činnosti „E-kompostáreň – modernizácia a ekologizácia kompostovania“ uvedená v predloženom oznámení o zmene navrho'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 2 písm. d)' zákona '24/2006 Z. z. sa pre zmenu navrhovanej činnosti „E-kompostáreň – modernizácia a ekologizácia kompostovania“ uvedenú v predloženom oznámení o zmene nav'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 17' zákona '24/2006 Z. z. sa pre zmenu navrhovanej činnosti „E-kompostáreň – modernizácia a ekologizácia kompostovania“ uvedenú v predloženom oznámení o zmene nav'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 39' zákona 'vodného zákona a vyhlášky č. 200/2018 Z.z. ktorou sa ustanovujú podrobnosti o zaobchádzaní so znečisťujúcimi látkami, o náležitostiach havarijného plá'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 39' zákona 'vodného zákona a vyhlášky č. 200/2018 Z. z. vypracovať a predložiť pred uvedením zmeny do prevádzky na schválenie orgánu štátnej vodnej správy'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17' zákona '220/2004 Z. z. o ochrane a využívaní poľnohospodárskej pôdy v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 15' zákona '220/2004 Z. z. o ochrane a využívaní poľnohospodárskej pôdy v znení neskorších predpisov a následne podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17' zákona 'citovaného zákona). 22. Zabezpečiť, aby pri preprave súvisiacej s prevádzkou zariadenia'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 1 písm. b)' zákona '24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 1 písm. b)' zákona 'a prílohy č. 8a k zákonu č. 24/2006 Z. z. Doručením úplného oznámenia o zmene začalo zisťovacie konanie podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29' zákona '24/2006 Z. z. Navrhovaná činnosť je zaradená podľa prílohy č. 8 k zákonu č. 24/2006 Z. z., • Kapitoly 11. Odpadové hospodárstvo, položka č. 6: Zhodnoc'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 18 ods. 2 písm. d)' zákona '24/2006 Z. z. musí byť predmetom zisťovacieho konania každá zmena navrhovanej činnosti uvedenej v prílohe č. 8 časti B, ak ide o činnosť už posúdenú'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 4' zákona '24/2006 Z.z. ako povoľujúcemu orgánu, resp. ako dotknutému orgánu, resp. ako rezortnému orgánu, resp. ako dotknutej obci, na ktorej území sa má navrho'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. a v súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 4' zákona '24/2006 Z. z. určil termín ústneho pojednávania na deň 11.12.2026 o 9:30 hod. v budove Okresného úradu Lučenec'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 4' zákona '24/2006 Z.z. bezodkladne zverejnila oznámenie o zmene navrhovanej činnosti spôsobom v mieste obvyklým na dobu najmenej 21 dní od jeho doručenia. Okres'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 7' zákona '24/2006 Z. z sa môžu pred vydaním záväzného stanoviska zo zisťovacieho konania vyjadriť k jeho podkladom, k spôsobu jeho zistenia, prípadne navrhnúť j'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 4' zákona '24/2006 Z. z. dňa 11.11.2026 zverejnil oznámenia o zmene navrhovanej činnosti v centrálnom informačnom systéme na adrese: https://www.enviroportal.sk/'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 24 ods. 1' zákona '24/2006 Z. z. zverejnením oznámenia o zmene a informácií o začatí zisťovacieho konania v centrálnom informačnom systéme'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 25 ods. 2' zákona '24/2006 Z. z. zverejnením oznámenia o zmene a informácií o začatí zisťovacieho konania v centrálnom informačnom systéme'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 4' zákona '24/2006 Z. z. doručené nasledovné stanoviská'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 20 ods. 3' zákona '569/2007 Z. z. o geologických prácach'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 15' zákona 'z. č. 220/2004 Z. z. o ochrane a využívaní poľnohospodárskej pôdy'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 15' zákona 'cit. zákona, kde budú stanovené ďalšie podmienky v zmysle cit. zákona. Vzhľadom na uvedené skutočnosti z hľadiska nami sledovaných záujmov nepožadujem'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23 ods. 4' zákona 'o posudzovaní vplyvov na životné prostredie vo vzťahu k nakladaniu s odpadmi nevyžaduje ďalšie posudzovanie o hodnotení vplyvov na životné prostredie'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3' zákona '-'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§10' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 34' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 35' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 1' zákona 'až'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'ods. 3' zákona 'až'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 9' zákona 'NR SR č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov dáva k navrhov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 39' zákona 'vodného zákona a vyhlášky MŽP SR č. 200/2018 Z. z.. 6. Na spevnených plochách – zmeny navrhovanej činnosti, ktoré budú slúžiť na dočasné'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 39 ods. 4' zákona 'vodného zákona je potrebné zostaviť plán preventívnych 10 / 35 OU-LC-OSZP-2026/015479-0064558/2026 10 opatrení na zamedzenie vzniku neovládateľného ún'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '6' zákona 'vodného zákona je potrebné zostaviť plán preventívnych 10 / 35 OU-LC-OSZP-2026/015479-0064558/2026 10 opatrení na zamedzenie vzniku neovládateľného ún'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 39' zákona 'vodného zákona a Vyhlášky č. 200/2018 Z. z., aby nemohlo dôjsť k úniku znečisťujúcich látok do povrchových alebo podzemných vôd alebo do prostredia s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17' zákona '220/2004 Z.z. o ochrane a využívaní poľnohospodárskej pôdy v znení neskorších predpisov.“ 9. Okresné riaditeľstvo hasičského a záchranného zboru v Luč'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 písm. p)' zákona '24/2006 Z.z., o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, po preštudovaní zmeny'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 27' zákona '355/2007 Z. z. a vyhlášky MZ SR č. 549/2007 Z. z., ktorou sa ustanovujú podrobnosti o prípustných hodnotách hluku, infrazvuku a vibrácií a o požiadavk'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. o zaslanie doručených písomných stanovísk pred ústnym pojednávaním. Príslušný orgán tejto žiadosti v zákonnej lehote vyhovel a listom č'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 7' zákona '24/2006 Z. z. uskutočnilo ústne pojednávanie, na ktorom boli prítomní: splnomocnený zástupca navrhovateľa a pracovník Okresného úradu Lučenec, odboru'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 15' zákona '220/2004 Z. z. pod č. j. OU-BB-OOP6-2026/046288-002 zo dňa 06.11.2026. Navrhovateľ plne rešpektuje stanovený legislatívny postup: pred vydaním stavebn'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17' zákona '220/2004 Z. z'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 15' zákona 'a následne o rozhodnutie o trvalom odňatí podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17' zákona 'citovaného zákona.“ 3. K stanovisku Okresného úradu Lučenec, odboru starostlivosti o životné prostredie, úseku odpadového hospodárstva'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3' zákona 'až'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 39' zákona 'vodného zákona a vyhlášky č. 200/2018 Z. z. Nepriepustnosť podzemných akumulačných nádrží na výluhy a kontaminované zrážkové vody'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 39' zákona 'vodného zákona. Pri križovaní a súbehu stavby s inžinierskymi sieťami bude dodržaná norma STN 73 6005. • Prevádzková disciplína na spevnených plochách'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 6 písm. g)' zákona '42/1994 Z. z. o civilnej ochrane obyvateľstva a vydal záväzné stanovisko, v ktorom konštatuje, že predložená dokumentácia nerieši záujmy civilnej ochr'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. avšak pred uskutočnením ústneho pojednávania a príslušný orgán ho v plnom rozsahu akceptoval a prerokoval na ústnom pojednávaní. Navrhov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 9' zákona '24/2006 Z. z.. Doplnené odborné podklady predložené navrhovateľom na ústnom pojednávaní predstavovali iba spresnenie skutkového stavu dotknutého územi'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. Príslušný orgán vyhodnotil skutočnosť, že pre Fázu 1'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 15' zákona '220/2004 Z. z.. z čoho vyplýva prijateľnosti rozšírenia existujúceho areálu. Povinnosť získať pred realizáciou Fázy 2'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 15' zákona '220/2004 Z. z. zapracoval príslušný orgán priamo opatrení uvedených vo výrokovej časti záväzného stanoviska. Dotknutý orgán nepožaduje, aby navrhovaná'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z.. Príslušný orgán vzal na vedomie, že úsek odpadového hospodárstva nevyžaduje ďalšie posudzovanie vplyvov na životné prostredie a neuplat'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. Príslušný orgán vzal na vedomie, že dotknutý orgán ochrany ovzdušia nemá k zmene navrhovanej činnosti námietky a nepožaduje jej posudzov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. avšak pred uskutočnením ústneho pojednávania a príslušný orgán ho v plnom rozsahu akceptoval a prerokoval na ústnom pojednávaní. Dotknut'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. avšak pred uskutočnením ústneho pojednávania. Príslušný orgán ho napriek oneskorenému doručeniu zobral na vedomie, ako aj skutočnosť, že'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. avšak pred uskutočnením ústneho pojednávania a príslušný orgán ho v plnom rozsahu akceptoval a prerokoval na ústnom pojednávaní. Prísluš'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. Príslušný orgán vzal na vedomie súhlasné stanovisko orgánu ochrany poľnohospodárskej pôdy z hľadiska ochrany poľnohospodárskej pôdy, ako'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 15' zákona 'citovaného zákona), pričom pred vydaním rozhodnutia o stavebnom zámere požiada príslušný orgán o trvalé odňatie poľnohospodárskej pôdy podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17' zákona 'zákon č. 220/2004 Z.z. a pred realizáciou fázy 2 najprv o súhlas podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 15' zákona 'zákon č. 220/2004 Z.z a následne o trvalé odňatie podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 17' zákona 'zákon č. 220/2004 Z.z.. Príslušný orgán vyhodnotil predložené stanovisko a požiadavku zapracoval do opatrení uvedených vo výroku záväzného stanoviska'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. Okresné riaditeľstvo Hasičského a záchranného zboru v Lučenci z hľadiska ochrany pred požiarmi nepredpokladá vznik negatívnych vplyvov n'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. Príslušný orgán berie na vedomie, že dotknutý orgán nepožaduje ďalšie posudzovanie zmeny navrhovanej činnosti podľa zákona č. 24/2006 Z'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 27' zákona '355/2007 Z. z. a vyhlášky MZ SR č. 549/2007 Z. z. ako aj zníženie hlukovej záťaže a optimalizáciu počtu prejazdov obcami Veľké Dravce a Nové Hony, vyh'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. avšak pred uskutočnením ústneho pojednávania a príslušný orgán ho v plnom rozsahu akceptoval a prerokoval na ústnom pojednávaní. Prísluš'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§29 ods. 14' zákona '24/2006 Z. z. 12. K stanovisku Ministerstva dopravy Slovenskej republiky, sekcie stratégie a plánovania'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. avšak pred uskutočnením ústneho pojednávania. 20 / 35 OU-LC-OSZP-2026/015479-0064558/2026 20 Príslušný orgán ho napriek doručeniu po upl'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. aj po uskutočnenom ústnom pojednávaní. Príslušný orgán berie stanovisko na vedomie. Dotknutý orgán súhlasí so zmenou navrhovanej činnost'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. aj po uskutočnenom ústnom pojednávaní. Príslušný orgán berie stanovisko na vedomie a uvádza dotknutý orgán nemá námietky ani pripomienky'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona '24/2006 Z. z. sa ich stanoviská zo zákona považujú za súhlasné. V priebehu zisťovacieho konania nebolo príslušnému orgánu doručené ani žiadne nevyžiad'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 6' zákona '24/2006 Z. z. Okresný úrad Lučenec, odbor starostlivosti o životné prostredie v rámci zisťovacieho konania posúdil predložené oznámenie o zmene, podkl'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29' zákona ', uvedené v prílohe č. 10 zákona č. 24/2006 Z.z.. Na základe predloženého oznámenia o zmene navrhovanej činnosti ide o pokračovanie a rozšírenie exist'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29a písm. a) až f)' zákona '24/2006 Z. z.: • Únosné zaťaženie územia: Pri dodržaní opatrení nedôjde k prekročeniu ekologickej ani hygienickej únosnosti územia v žiadnej zložke ži'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 25 ods. 2' zákona '24/2006 Z.z. doručovanie v zisťovacom konaní a v konaní o posudzovaní vplyvov dotknutému orgánu, rezortnému orgánu, povoľujúcemu orgánu, dotknutej obc'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 15' zákona '24/2006 Z.z. žiada dotknutú obec, na ktorej území sa má navrhovanej činnosti realizovať, aby o záväznom stanovisku zo zisťovacieho konania bezodkladne'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 38 ods. 6' zákona '24/2006 Z.z. rozhodnutie povoľujúceho orgánu musí obsahovať podmienky, ktoré určil Okresný úrad Lučenec, odbor starostlivosti o životné prostredie v z'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 16' zákona '24/2006 Z.z. ak v záväznom stanovisku zo zisťovacieho konania príslušný orgán rozhodol, že sa navrhovaná činnosť alebo jej zmena nebude posudzovať pod'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 19' zákona '24/2006 Z. z. má záväzné stanovisko zo zisťovacieho konania platnosť tri roky. Na návrh navrhovateľa môže príslušný orgán predĺžiť platnosť záväzného'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 30 ods. 1' zákona '24/2006 Z.z. proti záväznému stanovisku zo zisťovacieho konania môže podať odvolanie navrhovateľ, dotknutá verejnosť a dotknutá obec, na ktorej území'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 30 ods. 2' zákona '24/2006 Z.z. navrhovateľ a dotknutá obec, na ktorej území sa má navrhovaná činnosť alebo jej zmena realizovať, môžu podať odvolanie v lehote 15 dní od'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 20' zákona '24/2006 Z.z. dotknutá verejnosť uvedená v'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 písm. t)' zákona '24/2006 Z.z. sa môže žalobou podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 178 ods. 3' zákona '162/2015 Z. z. Správny súdny poriadok v znení neskorších predpisov domáhať zrušenia záväzného stanoviska zo zisťovacieho konania vydaného podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 16' zákona '24/2006 Z.z., ktorým sa určilo, že navrhovaná činnosť alebo jej zmena sa nebude posudzovať podľa tohto zákona, a napadnúť jeho vecnú alebo procesnú zá'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 9 ods. 2 písm. a)' zákona '272/2016 Z. z. Zastúpená osoba: Ministerstvo vnútra Slovenskej republiky SK IČO 00151866 Spôsob autorizácie: kvalifikovaný elektronický podpis vyhotov'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Lučenec/582804/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2239, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 836, in post
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 818, in post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '402 Payment Required' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=***'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/main.py", line 2868, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2243, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/llm_analyzer.py", line 23, in analyze_text_document
+    response = litellm.completion(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/utils.py", line 1371, in wrapper
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/utils.py", line 1244, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/main.py", line 3767, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2273, in exception_type
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2242, in exception_type
+    raise APIConnectionError(
+litellm.exceptions.APIConnectionError: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+
+Zlyhalo spracovanie dokumentu 582804 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2239, in completion
+    response = client.post(url=url, headers=headers, json=data, logging_obj=logging_obj)  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 836, in post
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/custom_httpx/http_handler.py", line 818, in post
+    response.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '402 Payment Required' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=***'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/main.py", line 2868, in completion
+    response = vertex_chat_completion.completion(  # type: ignore
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/llms/vertex_ai/gemini/vertex_and_google_ai_studio_gemini.py", line 2243, in completion
+    raise VertexAIError(
+litellm.llms.vertex_ai.common_utils.VertexAIError: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/llm_analyzer.py", line 23, in analyze_text_document
+    response = litellm.completion(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/utils.py", line 1371, in wrapper
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/utils.py", line 1244, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/main.py", line 3767, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2273, in exception_type
+    raise e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 2242, in exception_type
+    raise APIConnectionError(
+litellm.exceptions.APIConnectionError: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/document_processor.py", line 440, in process_document
+    analysis_result_str = analyze_text_document(analysis_input_text)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/llm_analyzer.py", line 54, in analyze_text_document
+    raise RuntimeError(f"Chyba počas LLM analýzy: {e}")
+RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
+[ERROR]: Zlyhalo spracovanie dokumentu 582804 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ",
+    "status": "RESOURCE_EXHAUSTED"
+  }
+}
+
