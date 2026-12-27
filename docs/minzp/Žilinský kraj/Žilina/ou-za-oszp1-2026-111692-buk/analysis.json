@@ -1,0 +1,53 @@
+{
+  "cislo_konania_spisu": "OU-ZA-OSZP1-2026/111692/Buk",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "5 pracovných dní od zverejnenia informácie (t. j. do 28.12.2026, vrátane)"
+  },
+  "ziadatel_navrhovatel": "Vojtech Keder",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Žilina",
+    "obec": "Liptovské Revúce",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Liptovské Revúce",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Žiadosť o povolenie výnimky zo zakázaných činností",
+  "kategorie_vlk": [
+    "VJAZD_VOZIDLA"
+  ],
+  "typ_zasahu": [
+    "vjazd motorového vozidla za účelom prevádzky turistickej útulne"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": null,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o elektronickej podobe výkonu verejnej moci",
+      "cislo": null,
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Žiadateľ Vojtech Keder žiada o výnimku zo zakázaných činností podľa zákona č. 543/2002 Z.z. na vjazd motorového vozidla za účelom prevádzky turistickej útulne v k.ú. Liptovské Revúce. Dokument je výzvou na potvrdenie záujmu byť zúčastnenou osobou v konaní, ktoré treba doručiť do 28.12.2026. Dokument neuvádza rozsah zásahu, parcely ani konkrétny stupeň ochrany územia."
+}

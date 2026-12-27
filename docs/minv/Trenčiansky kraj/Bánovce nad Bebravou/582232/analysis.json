@@ -1,0 +1,90 @@
+{
+  "cislo_konania_spisu": "OU-BN-OSZP-2026/014400-003",
+  "cislo_rozhodnutia": "OU-BN-OSZP-2026/014400-0037248/2026",
+  "datum_dokumentu": "2026-12-14",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "Proti rozhodnutiu je možné podať odvolanie v lehote 15 dní odo dňa oznámenia rozhodnutia na Okresný úrad Bánovce nad Bebravou, odbor starostlivosti o životné prostredie."
+  },
+  "ziadatel_navrhovatel": "Západoslovenská vodárenská spoločnosť, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Bánovce nad Bebravou",
+    "obec": "Uhrovec",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Uhrovec",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1713/1",
+              "1714",
+              "702/6",
+              "1711/3",
+              "1722/1",
+              "702/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Rozhodnutie – zmena podmienky povolenia (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rekonštrukcia verejného vodovodu",
+    "vodná stavba",
+    "predĺženie lehoty dokončenia stavby"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 61",
+        "§ 73 ods. 12",
+        "§ 73 ods. 4"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 120",
+        "§ 68"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18 ods. 2",
+        "§ 26 ods. 1",
+        "§ 53",
+        "§ 54 ods. 1",
+        "§ 54 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Bánovce nad Bebravou na žiadosť Západoslovenskej vodárenskej spoločnosti, a.s. zmenil podmienku povolenia vodnej stavby „Uhrovec - rekonštrukcia verejného vodovodu“ a predĺžil termín jej dokončenia z 31.12.2026 na 31.12.2027. Stavba sa realizuje na pozemkoch v k.ú. Uhrovec vo vlastníctve Trenčianskeho samosprávneho kraja a Obce Uhrovec. Dokument nespomína, či územie zasahuje do chráneného územia."
+}

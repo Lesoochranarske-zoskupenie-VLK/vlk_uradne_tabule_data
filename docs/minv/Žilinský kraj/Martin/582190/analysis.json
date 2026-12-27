@@ -1,0 +1,146 @@
+{
+  "cislo_konania_spisu": "OU-MT-OSZP-2026/016544-Va",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-14",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu je možné do 15 dní odo dňa jeho oznámenia ... podať odvolanie na Okresný úrad Martin, odbor starostlivosti o životné prostredie."
+  },
+  "ziadatel_navrhovatel": "NORTH GATE IV, s.r.o., Sládkovičova 6, 010 01 Žilina, IČO: 54 669 961",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Martin",
+    "obec": "Martin",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Martin",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3400/1",
+              "3400/70",
+              "3400/433",
+              "3400/364",
+              "3400/574",
+              "3400/710",
+              "3400/712",
+              "3400/714"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "NORTH GATE T42 „Veľká obrobňa\" – OSI „E-J/1-15\" SO 100 HELGEHEIM",
+    "nazov_lokality_norm": "Helgeheim"
+  },
+  "typ_dokumentu": "Rozhodnutie o zmene stavby pred dokončením",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "zmena stavby pred dokončením",
+    "jednotná kanalizácia",
+    "dažďová kanalizácia",
+    "odlučovače ropných látok (ORL)",
+    "ochladzovacie nádrže",
+    "retenčná nádrž",
+    "závlahový systém sadových úprav"
+  ],
+  "rozsah_zasahu": "Jednotná kanalizácia DN 250 (14,7 m) a DN 300 (126,9 m); dažďová kanalizácia približne 433 m (DN 150 až DN 300); ochladzovacie nádrže 45 m3 a 65 m3; retenčná nádrž 45 m3",
+  "typ_uzemia": [
+    "ochranné pásmo II. stupňa prírodných minerálnych zdrojov (FATRA)",
+    "ochranné pásmo plynovodu"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "vodný zákon (zákon o vodách)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61",
+        "§ 26 ods. 1"
+      ]
+    },
+    {
+      "nazov": "stavebný zákon (zákon o územnom plánovaní a stavebnom poriadku)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 120",
+        "§ 68",
+        "§ 61",
+        "§ 62",
+        "§ 58a",
+        "§ 140c"
+      ]
+    },
+    {
+      "nazov": "zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 53",
+        "§ 54"
+      ]
+    },
+    {
+      "nazov": "zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 38 ods. 6",
+        "§ 38 ods. 2",
+        "§ 24 ods. 2"
+      ]
+    },
+    {
+      "nazov": "zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": [
+        "§ 8"
+      ]
+    },
+    {
+      "nazov": "zákon o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách",
+      "cislo": "538/2005 Z. z.",
+      "paragrafy": [
+        "§ 26",
+        "§ 28",
+        "§ 40 ods. 2 písm. e)"
+      ]
+    },
+    {
+      "nazov": "vyhláška o prírodných minerálnych zdrojoch",
+      "cislo": "341/2010 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "vyhláška o technických požiadavkách na návrh, projektovú dokumentáciu a výstavbu verejných vodovodov a verejných kanalizácií",
+      "cislo": "684/2006 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "zákon o verejnom zdraví",
+      "cislo": "355/2007 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "správny poriadok (doručovanie verejnou vyhláškou)",
+      "cislo": null,
+      "paragrafy": [
+        "§ 26 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Martin povolil zmenu stavby pred dokončením „NORTH GATE T42 Veľká obrobňa“ v Martine (lokalita Helgeheim) pre spoločnosť NORTH GATE IV, s.r.o., ktorá zahŕňa úpravy jednotnej a dažďovej kanalizácie, odlučovačov ORL a retenčnej nádrže na pozemkoch v k.ú. Martin. Stavba sa nachádza v ochrannom pásme II. stupňa prírodných minerálnych zdrojov (FATRA) a v ochrannom pásme STL plynovodu. Proti rozhodnutiu je možné podať odvolanie do 15 dní od jeho oznámenia."
+}

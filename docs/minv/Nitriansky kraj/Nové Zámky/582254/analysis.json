@@ -1,0 +1,133 @@
+{
+  "cislo_konania_spisu": "OU-NZ-OSZP-2026/026064",
+  "cislo_rozhodnutia": "OU-NZ-OSZP-2026/026064-014",
+  "datum_dokumentu": "2026-11-25",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Dotknutá verejnosť môže podať odvolanie v lehote 15 dní odo dňa zverejnenia záväzného stanoviska zo zisťovacieho konania v centrálnom informačnom systéme."
+  },
+  "ziadatel_navrhovatel": "PolyStar, s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Nové Zámky",
+    "obec": "Šurany",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Šurany",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3455/7"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Továrenská ulica č. 1, Šurany",
+    "nazov_lokality_norm": "Továrenská, Šurany"
+  },
+  "typ_dokumentu": "Záväzné stanovisko zo zisťovacieho konania",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "zmena navrhovanej činnosti Zariadenie na zber a dočasné uloženie odpadov",
+    "navýšenie kapacity zberu a dočasného skladovania odpadov",
+    "rozšírenie zberu o nové druhy odpadov vrátane nebezpečných odpadov"
+  ],
+  "rozsah_zasahu": "Navýšenie ročnej kapacity z 3 000 na 9 500 t/rok; okamžitá kapacita do 500 t; skladová plocha 800 m2; rozšírenie o 7 katalógových čísel odpadov",
+  "typ_uzemia": [
+    "nechránené"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia/detail/zariadenie-na-zber-docasne-ulozenie-odpadov",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 2 písm. d)",
+        "§ 3 písm. l)",
+        "§ 3 písm. r)",
+        "§ 3 písm. t)",
+        "§ 18 ods. 2 písm. d)",
+        "§ 24 ods. 1",
+        "§ 29",
+        "§ 30 ods. 1",
+        "§ 30 ods. 2",
+        "§ 35 ods. 1",
+        "§ 38 ods. 1",
+        "§ 38 ods. 4",
+        "§ 38 ods. 6",
+        "§ 53 ods. 1 písm. c)",
+        "§ 56 písm. b)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o odpadoch",
+      "cislo": "79/2015 Z. z.",
+      "paragrafy": [
+        "§ 97 ods. 1 písm. d)",
+        "§ 113 ods. 4"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 12",
+        "§ 82 ods. 12"
+      ]
+    },
+    {
+      "nazov": "Zákon o stavebných úpravách (Stavebný zákon)",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 68"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane zdravia ľudí / Zákon o ochrane zamestnancov pred rizikami súvisiacimi s expozíciou chemickým faktorom",
+      "cislo": "355/2007 Z. z.",
+      "paragrafy": [
+        "§ 52 ods. 1 písm. e)"
+      ]
+    },
+    {
+      "nazov": "Nariadenie vlády SR o ochrane zamestnancov pred rizikami súvisiacimi s expozíciou chemickým faktorom pri práci",
+      "cislo": "355/2006 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška o prípustných hodnotách hluku, infrazvuku a vibrácií",
+      "cislo": "549/2007 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o integrovanej prevencii a kontrole znečisťovania životného prostredia",
+      "cislo": "128/2015 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Nové Zámky vydal záväzné stanovisko, podľa ktorého sa zmena navrhovanej činnosti „Zariadenie na zber a dočasné uloženie odpadov“ spoločnosti PolyStar, s.r.o. v Šuranoch (parc. C-KN 3455/7) nebude posudzovať podľa zákona o posudzovaní vplyvov na životné prostredie. Zmena zvyšuje ročnú kapacitu z 3 000 na 9 500 t, okamžitá kapacita ostáva do 500 t a rozširuje zber o 7 nových katalógových čísel vrátane nebezpečných batérií a elektrolytu. Dokumentácia uvádza, že územie nezasahuje do chránených území; Mesto Šurany proti zmene nesúhlasilo."
+}

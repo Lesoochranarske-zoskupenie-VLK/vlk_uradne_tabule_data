@@ -1,0 +1,86 @@
+{
+  "cislo_konania_spisu": "OU-SE-OSZP-2026/022826-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "najneskôr pri ústnom pojednávaní dňa 20.01.2027 o 09:00 hod."
+  },
+  "ziadatel_navrhovatel": "Bratislavská vodárenská spoločnosť, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Senica",
+    "obec": "Senica",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Senica",
+        "parcely": [
+          {
+            "typ": "E",
+            "cisla": [
+              "283"
+            ]
+          },
+          {
+            "typ": "C",
+            "cisla": [
+              "24289/21",
+              "24289/419",
+              "24289/418",
+              "24289/462",
+              "24289/811"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "IBV VINOHRADY",
+    "nazov_lokality_norm": "Vinohrady, Senica"
+  },
+  "typ_dokumentu": "Verejná vyhláška - Oznámenie o začatí správneho konania a nariadenie ústneho pojednávania",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "určenie pásma ochrany verejného vodovodu",
+    "určenie pásma ochrany verejnej kanalizácie",
+    "verejný vodovod",
+    "verejná kanalizácia"
+  ],
+  "rozsah_zasahu": "Verejný vodovod vetva „B“ TvLT DN200 dĺžka 1119,19 m; verejný vodovod vetva „K“ TvLT DN100 dĺžka 216,43 m; verejná kanalizácia vetva „K“ PP DN300 dĺžka 249,48 m; pásmo ochrany zvislými plochami 1,8 m od osi potrubia na oboch stranách",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o verejných vodovodoch a verejných kanalizáciách a o zmene a doplnení zákona č. 276/2001 Z. z. o regulácii v sieťových odvetviach",
+      "cislo": "442/2002 Z. z.",
+      "paragrafy": [
+        "§ 36 ods. 5 písm. c)",
+        "§ 19 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18",
+        "§ 26 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o elektronickej podobe výkonu pôsobnosti orgánov verejnej moci a o zmene a doplnení niektorých zákonov (zákon o e-Governmente)",
+      "cislo": "305/2013 Z.z.",
+      "paragrafy": [
+        "§ 34"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Senica oznamuje začatie správneho konania o určení pásma ochrany verejného vodovodu a verejnej kanalizácie pre stavbu inžinierskych sietí v lokalite IBV Vinohrady v Senici. Pásmo ochrany sa určuje obojstranne 1,8 m od osi potrubia na dĺžke približne 1 585 m (vodovod 1 335,62 m, kanalizácia 249,48 m) na pozemkoch v k. ú. Senica. Dokument neuvádza, či územie zasahuje do chráneného územia, a ústne pojednávanie je nariadené na 20.01.2027."
+}

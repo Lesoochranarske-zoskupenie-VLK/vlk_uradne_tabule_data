@@ -1,0 +1,113 @@
+{
+  "cislo_konania_spisu": "OU-ZA-OSZP3-2026/098131-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-11-09",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "najneskôr do 8 dní odo dňa doručenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "OZ Krištofíkovia, IČO: 54 995 469 (zastúpený Ing. Nataša Kovářová)",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Žilina",
+    "obec": "Terchová",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Terchová",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "17085",
+              "11695",
+              "11696/1",
+              "17086",
+              "12068",
+              "12070/2",
+              "12064",
+              "12065",
+              "12045/3",
+              "12045/1",
+              "12034",
+              "12035",
+              "17061",
+              "12023/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "osada Krištofíkovci",
+    "nazov_lokality_norm": "Krištofíkovci"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania o predĺžení platnosti stavebného povolenia a upustenie od ústneho pojednávania (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rozšírenie verejného vodovodu",
+    "predĺženie platnosti stavebného povolenia na vodnú stavbu"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18 ods. 2",
+        "§ 33 ods. 2",
+        "§ 26 ods. 1",
+        "§ 26 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 2",
+        "§ 4"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61",
+        "§ 73"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 84"
+      ]
+    },
+    {
+      "nazov": "Zákon o územnom plánovaní a stavebnom poriadku",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 61 ods. 1",
+        "§ 61 ods. 2",
+        "§ 61 ods. 3",
+        "§ 61 ods. 6"
+      ]
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Žilina oznamuje verejnou vyhláškou začatie konania o predĺžení platnosti stavebného povolenia na vodnú stavbu „Rozšírenie verejného vodovodu do osady Krištofíkovci“ v k.ú. Terchová, pôvodne vydaného rozhodnutím zo dňa 25.10.2024. Zásah predstavuje rozšírenie vodovodnej siete na viacerých parcelách (KN-C) bez uvedenia rozsahu plochy a bez zmienky o chránenom území. Známi účastníci a dotknuté orgány môžu podať námietky najneskôr do 8 dní odo dňa doručenia."
+}

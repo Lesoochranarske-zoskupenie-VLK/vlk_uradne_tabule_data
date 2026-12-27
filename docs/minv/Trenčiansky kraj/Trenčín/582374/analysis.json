@@ -1,0 +1,63 @@
+{
+  "cislo_konania_spisu": "OU-TN-OSZP1-2026/059985-2/SD",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-15",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Združenia s právnou subjektivitou sa môžu do 5 pracovných dní od zverejnenia tohto oznámenia písomne prihlásiť za zúčastnenú osobu na internetovej stránke www.minv.sk (časť Správne konania). Námietky je možné uplatniť písomne alebo ústne do zápisnice do 10 dní od doručenia tohto oznámenia."
+  },
+  "ziadatel_navrhovatel": "LiV – EPI, s. r. o.",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Trenčín",
+    "obec": "Vrbovce",
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": "Vrbovce-Kopánky",
+    "nazov_lokality_norm": "Kopánky, Vrbovce"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania",
+  "kategorie_vlk": [
+    "VJAZD_VOZIDLA",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "jazdenie a státie s motorovým vozidlom mimo cestnej komunikácie",
+    "zakabelizovanie vzdušného vedenia"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "2. stupeň"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 13 ods. 1 písm. a)"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. b)",
+        "§ 4 ods. 1"
+      ]
+    },
+    {
+      "nazov": "zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": [
+        "§ 8 ods. 1",
+        "§ 6 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Trenčín začal konanie o výnimke zo zákazu jazdy a státia s motorovým vozidlom mimo cesty na pozemkoch za hranicami zastavaného územia obce vo Vrbovciach-Kopánkach v súvislosti so zakabelizovaním vzdušného vedenia, ktoré podala spoločnosť LiV – EPI, s. r. o. Dokument sa týka zákazu podľa § 13 ods. 1 písm. a) zákona o ochrane prírody a krajiny, ktorý platí na území druhého stupňa ochrany. Rozsah zásahu nie je v dokumente uvedený."
+}

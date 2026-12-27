@@ -1,0 +1,260 @@
+{
+  "cislo_konania_spisu": "OU-KS-OSZP-2026/019192",
+  "cislo_rozhodnutia": "OU-KS-OSZP-2026/019192-005",
+  "datum_dokumentu": "2026-11-09",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu sa možno odvolať do 15 dní odo dňa oznámenia (doručenia) tohto rozhodnutia na Okresný úrad Košice-okolie, odbor starostlivosti o životné prostredie. Námietky účastníkov konania sa podľa dokumentu mali uplatniť najneskôr na ústnom pojednávaní dňa 27.10.2026."
+  },
+  "ziadatel_navrhovatel": "Obec Ždaňa, zastúpená starostom obce",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Košice-okolie",
+    "obec": "Ždaňa",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Ždaňa",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "498/4",
+              "498/12",
+              "1336/6",
+              "1336/11",
+              "1336/12",
+              "1336/21"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "IBV Ždaňa, Na kamennom poli",
+    "nazov_lokality_norm": "Na kamennom poli, Ždaňa"
+  },
+  "typ_dokumentu": "Rozhodnutie o stavebnom zámere (verejná vyhláška)",
+  "kategorie_vlk": [
+    "VYSTAVBA_V_PRIRODE",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rozšírenie verejnej kanalizácie",
+    "prípojky kanalizácie (38 ks pre rodinné domy)",
+    "tlaková kanalizácia a čerpacia stanica",
+    "výkopové práce",
+    "zásah do telesa cesty III/3416 (napojenie kanalizácie a vodovodu)",
+    "vodovodné potrubie mimo zastavaného územia",
+    "možný výrub stromov alebo krovia (len podmienene, samostatným konaním)"
+  ],
+  "rozsah_zasahu": "Kanalizácia: vetva A 397,4 m, vetva B 140,02 m, vetva C 27,4 m (spolu cca 565 m), 19 revíznych šachiet ø1,0 m; 38 prípojok pre rodinné domy; priemerné denné množstvo splaškových vôd 20,52 m3/deň.",
+  "typ_uzemia": [
+    "CHVÚ Košická kotlina (SKCHVU009)",
+    "ochranné pásmo plynárenských zariadení",
+    "ochranné pásmo VN vedenia",
+    "ochranné pásmo vodovodného potrubia",
+    "ochranné pásmo telekomunikačných sietí"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [
+    "vtáky európskeho významu",
+    "sťahovavé vtáky",
+    "invázne druhy rastlín"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": null,
+      "paragrafy": [
+        "§ 28 ods. 7"
+      ]
+    },
+    {
+      "nazov": "zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26 ods. 1",
+        "§ 26 ods. 8",
+        "§ 26 ods. 9",
+        "§ 61 písm. a)",
+        "§ 73 ods. 4",
+        "§ 73 ods. 9"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 6 ods. 3",
+        "§ 16",
+        "§ 21 ods. 5",
+        "§ 44 ods. 1",
+        "§ 51",
+        "§ 53",
+        "§ 60",
+        "§ 61",
+        "§ 65",
+        "§ 66"
+      ]
+    },
+    {
+      "nazov": "vyhláška o štruktúre a prevádzke informačného systému územného plánovania a výstavby",
+      "cislo": "60/2025 Z. z.",
+      "paragrafy": [
+        "§ 14"
+      ]
+    },
+    {
+      "nazov": "zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 26 ods. 2",
+        "§ 46",
+        "§ 47",
+        "§ 53"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "zákon o verejných vodovodoch a verejných kanalizáciách",
+      "cislo": "442/2002 Z. z.",
+      "paragrafy": [
+        "§ 19",
+        "§ 20"
+      ]
+    },
+    {
+      "nazov": "zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "zákon o územnom plánovaní",
+      "cislo": "200/2022 Z. z.",
+      "paragrafy": [
+        "§ 24"
+      ]
+    },
+    {
+      "nazov": "zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": [
+        "§ 4"
+      ]
+    },
+    {
+      "nazov": "zákon o stavebných výrobkoch",
+      "cislo": "133/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "zákon o energetike",
+      "cislo": null,
+      "paragrafy": [
+        "§ 79",
+        "§ 80"
+      ]
+    },
+    {
+      "nazov": "zákon o elektronických komunikáciách",
+      "cislo": "452/2021 Z. z.",
+      "paragrafy": [
+        "§ 21 ods. 11",
+        "§ 23",
+        "§ 24",
+        "§ 108"
+      ]
+    },
+    {
+      "nazov": "zákon o pozemných komunikáciách (cestný zákon)",
+      "cislo": "135/1961 Zb.",
+      "paragrafy": [
+        "§ 3 ods. 5 písm. f)",
+        "§ 3 ods. 7",
+        "§ 7",
+        "§ 8",
+        "§ 8 ods. 1",
+        "§ 18"
+      ]
+    },
+    {
+      "nazov": "zákon o odpadoch",
+      "cislo": null,
+      "paragrafy": [
+        "§ 13 písm. a) b)",
+        "§ 14 ods. 1 písm. e)",
+        "§ 77",
+        "§ 99 ods. 1 písm. b) bod 5"
+      ]
+    },
+    {
+      "nazov": "zákon o elektrizácii (ochranné pásmo elektrického vedenia)",
+      "cislo": "251/2012 Z. z.",
+      "paragrafy": [
+        "§ 43 ods. 14"
+      ]
+    },
+    {
+      "nazov": "vyhláška MŽP SR o invazívnych druhoch rastlín",
+      "cislo": "450/2019 Z. z.",
+      "paragrafy": [
+        "§ 2 ods. 1",
+        "§ 2 ods. 2"
+      ]
+    },
+    {
+      "nazov": "vyhláška MŽP SR o vyhlásení CHVÚ Košická kotlina",
+      "cislo": "22/2008 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Košice-okolie vydal verejnou vyhláškou rozhodnutie o stavebnom zámere pre verejnú kanalizáciu (cca 565 m, 19 šachiet) a 38 prípojok pre rodinné domy v k. ú. Ždaňa, časť stavby sa nachádza v zastavanom území a časť mimo neho. Stavba zasahuje do CHVÚ Košická kotlina, križuje cestu III/3416 a ochranné pásma sietí, výrub stromov je možný len podmienene a samostatným konaním.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Ždaňa, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "SKUEV0944",
+          "SITETITLE_": "Hornádske meandre"
+        },
+        {
+          "parcel_label": "Ždaňa, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "SKUEV4009",
+          "SITETITLE_": "Dolný tok Oľšavy"
+        },
+        {
+          "parcel_label": "Ždaňa, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "SKUEV4010",
+          "SITETITLE_": "Dolný tok Hornádu"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Ždaňa, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "SKCHVU009",
+          "SITETITLE_": "Košická kotlina"
+        },
+        {
+          "parcel_label": "Ždaňa, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "SKCHVU025",
+          "SITETITLE_": "Slanské vrchy"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

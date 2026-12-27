@@ -1,0 +1,91 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/645936/HYS",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "SPP – distribúcia, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Ružinov",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "15680/13",
+              "15680/4",
+              "15680/11",
+              "15681/7",
+              "15681/1"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Trnávka",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "15689/21"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o plánovanom výrube podľa § 47 ods. 7 zákona č. 543/2002 Z. z.",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "výrub 20 ks drevín",
+    "výrub 189,17 m2 krov (náletových drevín na kosenie)",
+    "výrub drevín v ochrannom pásme plynovodov a v priamej línii plynovodov"
+  ],
+  "rozsah_zasahu": "20 ks drevín a 189,17 m2 krov (náletových drevín)",
+  "typ_uzemia": [
+    "ochranné pásmo plynovodu"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 68 písm. g)",
+        "§ 68 písm. h)",
+        "§ 47 ods. 7",
+        "§ 47 ods. 8",
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": "251/2012 Z. z.",
+      "paragrafy": [
+        "§ 11 ods. 1 písm. b)"
+      ]
+    }
+  ],
+  "zhrnutie": "Spoločnosť SPP – distribúcia, a.s. (zastúpená Deaf group s.r.o.) oznámila plánovaný výrub 20 ks drevín a 189,17 m2 náletových drevín na trasách plynovodov v katastrálnych územiach Ružinov a Trnávka v Bratislave. Výrub sa má uskutočniť v ochrannom pásme a priamej línii plynovodov z dôvodu bezpečnosti prevádzky podľa zákona o energetike. Dokument uvádza ochranné pásmo plynovodu, nie je v ňom uvedené vyhlásené chránené územie ochrany prírody."
+}

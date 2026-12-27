@@ -1,0 +1,115 @@
+{
+  "cislo_konania_spisu": "OU-IL-OSZP-2026/001484-008",
+  "cislo_rozhodnutia": "OU-IL-OSZP-2026/001484-0011565/2026",
+  "datum_dokumentu": "2026-12-21",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Odvolanie v lehote 15 dní odo dňa oznámenia rozhodnutia (§ 53 a § 54 ods. 1 a 2 správneho poriadku)."
+  },
+  "ziadatel_navrhovatel": "Považská vodárenská spoločnosť, a. s.",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Ilava",
+    "obec": "Nová Dubnica",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Malý Kolačín",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "252/2",
+              "192/3",
+              "252/16",
+              "251/31",
+              "251/10",
+              "251/7",
+              "251/11",
+              "251/12",
+              "253/3"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "134/131",
+              "133/12",
+              "133/6"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "ulica Farská",
+    "nazov_lokality_norm": "Farská, Nová Dubnica"
+  },
+  "typ_dokumentu": "Kolaudačné osvedčenie (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rozšírenie verejného vodovodu",
+    "vodovodné potrubie HDPE",
+    "dotláčacia stanica ATS",
+    "NN prípojka",
+    "hydranty"
+  ],
+  "rozsah_zasahu": "vodovodné potrubie 187,57 m (SO.01) a 329,73 m (SO.02), spolu cca 517,3 m",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16",
+        "§ 51 ods. 3",
+        "§ 66 ods. 2",
+        "§ 66 ods. 7",
+        "§ 66 ods. 9",
+        "§ 67",
+        "§ 67 ods. 1",
+        "§ 67 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 53",
+        "§ 54 ods. 1",
+        "§ 54 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": [
+        "položka 59 písm. e)"
+      ]
+    }
+  ],
+  "zhrnutie": "Ide o kolaudačné osvedčenie na rozšírenie verejného vodovodu na ulici Farská v Novej Dubnici (časť Malý Kolačín) s dĺžkou potrubia spolu cca 517 m, vrátane dotláčacej stanice, NN prípojky a hydrantov. Dokument sa týka zástavby v obci a nespomína žiadne chránené územie ani jeho stupeň ochrany. Rozhodnutie je konečné, odvolanie je možné podať do 15 dní od oznámenia."
+}

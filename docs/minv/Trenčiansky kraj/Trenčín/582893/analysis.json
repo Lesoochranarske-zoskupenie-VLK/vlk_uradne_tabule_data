@@ -1,0 +1,121 @@
+{
+  "cislo_konania_spisu": "OU-TN-OSZP3-2026/054996",
+  "cislo_rozhodnutia": "OU-TN-OSZP3-2026/054996-003",
+  "datum_dokumentu": "2026-12-23",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu je možné podať odvolanie v lehote 15 dní odo dňa oznámenia rozhodnutia."
+  },
+  "ziadatel_navrhovatel": "Mníchovská alej s. r. o.",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Trenčín",
+    "obec": "Mníchova Lehota",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Mníchova Lehota",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "4000/1",
+              "4000/2",
+              "4001",
+              "4001/3",
+              "4002",
+              "4003",
+              "4004",
+              "4005",
+              "4006",
+              "4009",
+              "4119",
+              "3878",
+              "3879",
+              "3887"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Obytná zóna v obci Mníchova Lehota",
+    "nazov_lokality_norm": "Mníchova Lehota"
+  },
+  "typ_dokumentu": "Rozhodnutie – Povolenie zmeny stavby pred jej dokončením (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "predĺženie verejného vodovodu",
+    "predĺženie verejnej kanalizácie",
+    "dažďová kanalizácia",
+    "retenčná nádrž",
+    "požiarna nádrž",
+    "vsakovací objekt EKODREN DB60 – 250 ks",
+    "zmena zaústenia odvedených dažďových vôd na vsakovanie do podzemných vôd",
+    "zmena odlučovača ropných látok"
+  ],
+  "rozsah_zasahu": "250 ks vsakovacích objektov EKODREN DB60; dažďová kanalizácia so súčtom uvedených dĺžok stôk cca 396 m; retenčné nádrže 65 m³ a 20 m³",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1",
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "zákon o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26",
+        "§ 61",
+        "§ 73"
+      ]
+    },
+    {
+      "nazov": "zákon o územnom plánovaní a stavebnom poriadku (stavebný zákon)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 68",
+        "§ 69",
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 26",
+        "§ 53"
+      ]
+    },
+    {
+      "nazov": "zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Trenčín povolil zmenu vodnej stavby pred dokončením „Obytná zóna v obci Mníchova Lehota“ (predĺženie vodovodu a kanalizácie, dažďová kanalizácia), spočívajúcu v zmene stavebníka na Mníchovskú alej s. r. o., úprave dažďovej kanalizácie, retenčných nádrží a osadení 250 ks vsakovacích objektov. Stavba sa realizuje na pozemkoch v k. ú. Mníchova Lehota, dokument neuvádza, či zasahuje chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Mníchova Lehota, okres Trenčín, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "SKUEV0810",
+          "SITETITLE_": "Rúbanice"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

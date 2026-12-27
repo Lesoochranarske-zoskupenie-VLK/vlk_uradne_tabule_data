@@ -1,0 +1,118 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/593125-004",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Účastníci konania môžu svoje námietky uplatniť najneskôr v termíne do 8 dní od doručenia tohto oznámenia, inak sa na ne neprihliadne. Ústne pojednávanie spojené s miestnym zisťovaním sa uskutoční dňa 12.01. 2026 (utorok) o 10:00 hod."
+  },
+  "ziadatel_navrhovatel": "V.D.LAKE, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Petržalka",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2843/93",
+              "2843/30",
+              "2843/64",
+              "2843/10",
+              "2843/65",
+              "2843/311",
+              "2843/98"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "SO 11 JUŽNÁ PLÁŽ, jazero Veľký Draždiak",
+    "nazov_lokality_norm": "Veľký Draždiak"
+  },
+  "typ_dokumentu": "Oznámenie o začatí stavebného konania",
+  "kategorie_vlk": [
+    "VYSTAVBA_V_PRIRODE",
+    "VJAZD_VOZIDLA"
+  ],
+  "typ_zasahu": [
+    "stavba hlavného móla",
+    "stavba ochodze",
+    "pobytové schody",
+    "prezliekacie kabíny",
+    "WC a sprchy",
+    "detské ihrisko",
+    "komunikácia s parkovaním"
+  ],
+  "rozsah_zasahu": "súbor stavieb: hlavné mólo 37,05 × 4 m, ochodza šírky 2 m, detské ihrisko 180 m², parkovisko s 18 parkovacími miestami",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "vodné vtáctvo",
+    "skupina stromov s odhalenými koreňmi (pri ochodzi)"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18 ods. 3",
+        "§ 33 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61 písm. a)",
+        "§ 26 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon (zákon o územnom plánovaní a stavebnom poriadku)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 61 ods. 1",
+        "§ 61 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 84"
+      ]
+    },
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Oznámenie o začatí stavebného konania pre súbor stavieb „SO 11 JUŽNÁ PLÁŽ“ (hlavné mólo, ochodza, pobytové schody, prezliekacie kabíny, WC a sprchy, detské ihrisko, parkovisko s 18 miestami) investora V.D.LAKE, a.s. na pozemkoch v k.ú. Petržalka pri jazere Veľký Draždiak v Bratislave. Dokument neuvádza zásah do chránenej prírody ani výrub drevín, obsahuje len upozornenie na zákaz prikrmovania vodného vtáctva. Námietky účastníkov konania sa podávajú do 8 dní od doručenia, ústne pojednávanie na mieste je určené na 12.01.2026.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

@@ -12,3 +12,67 @@ Traceback (most recent call last):
     raise RuntimeError(f"Nepodporovaný typ súboru pre konverziu na text: {source_file_path}")
 RuntimeError: Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582292/orig.bin
 [ERROR]: Zlyhalo spracovanie dokumentu 582292 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582292/orig.bin
+[2026-12-27 19:41:16] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582292'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582292/orig.pdf
+Converting document to text...
+Info: Fitz extracted text is too short (0 chars). Falling back to LLM OCR.
+Info: Sending 4 page images to anthropic/claude-haiku-5-5 for OCR.
+LLM_cost: {"cost": 0.0035889999999999997}
+LLM_tokens: {"input": 11470, "output": 4884, "total": 16354, "cached": 0}
+Info: Received OCR text from LLM.
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582292/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 2' zákona '180/2013 Z.z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov ako príslušný orgán štátnej starostlivosti o životné prost'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 4' zákona '180/2013 Z.z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov ako príslušný orgán štátnej starostlivosti o životné prost'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5' zákona '525/2003 Z.z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov a ako príslušný orgán štátnej správy ochran'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 64 ods. 1 písm. d)' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 68' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 82 ods. 5' zákona ', osvedčený podľa osobitných predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 9 ods. 2 písm. a)' zákona '272/2016 Z. z. | | Zastúpená osoba: | Ministerstvo vnútra Slovenskej republiky, SK IČO 00151866 | | Spôsob autorizácie: | kvalifikovaný elektronický p'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582292/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0029001}
+LLM_tokens: {"input": 10751, "output": 3650, "total": 14401, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582292/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582292/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Žilinský kraj', 'okres': 'Žilina', 'obec': 'Terchová', 'katastralne_uzemia': [{'nazov': 'Terchová', 'parcely': [{'typ': 'C', 'cisla': ['6841/6', '6841/71']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+data: {'kraj': 'Žilinský kraj', 'okres': 'Žilina', 'obec': 'Terchová', 'katastralne_uzemia': [{'nazov': 'Terchová', 'parcely': [{'typ': 'C', 'cisla': ['6841/6', '6841/71']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+ku_name:Terchová obec:Terchová okres:Žilina kraj:Žilinský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: zilina norm_obec: terchova norm_ku: terchova
+_get_nationalCadastralZoningReferences() found_ids: {'863041'}
+nationalCadastralZoningReferences: ['863041']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.73 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['6841/6', '6841/71']}' v KU 'Terchová' sa nenašli dáta.
+Fallback to OBEC: Terchová
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: zilina norm_obec: terchova norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'817783', '863041'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.28 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.27 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582292 ---
+  download_and_text   :  18.21 s
+  laws_excerpts       :   0.01 s
+  llm_analysis        :  13.48 s
+  gis_processing      :   1.29 s
+  CELKOVÝ ČAS         :  32.99 s
+------------------------------------------
+Dokument 582292 bol úspešne spracovaný.

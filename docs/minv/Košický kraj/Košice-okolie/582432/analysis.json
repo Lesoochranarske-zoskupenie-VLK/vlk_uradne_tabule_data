@@ -1,0 +1,217 @@
+{
+  "cislo_konania_spisu": "OU-KS-OSZP-2026/022341",
+  "cislo_rozhodnutia": "OU-KS-OSZP-2026/022341-017",
+  "datum_dokumentu": "2026-12-15",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Odvolanie v lehote do 15 dní odo dňa doručenia tohto záväzného stanoviska zo zisťovacieho konania; pre dotknutú verejnosť sa za deň doručenia považuje prvý deň zverejnenia v centrálnom informačnom systéme."
+  },
+  "ziadatel_navrhovatel": "AMETYS, s.r.o. Košice",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Košice-okolie",
+    "obec": "Hosťovce",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Hosťovce",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "701/3",
+              "701/14",
+              "701/16"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": "lom Hosťovce",
+    "nazov_lokality_norm": "Hosťovce"
+  },
+  "typ_dokumentu": "Záväzné stanovisko zo zisťovacieho konania",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "ťažba a spracovanie výhradného ložiska vápenca",
+    "povrchová ťažba vápenca",
+    "drvenie a triedenie kameniva mobilnými technologickými linkami",
+    "trhacie práce a clonový odstrel",
+    "odstraňovanie invázne druhu agát biely",
+    "rekultivácia lomu"
+  ],
+  "rozsah_zasahu": "ťažba 499 000 t/rok na ploche 5,49 ha (parcela C-KN 701/3, k. ú. Hosťovce); dočasné drvenie a skladovanie aj na parcelách 701/14 a 701/16",
+  "typ_uzemia": [
+    "Chránené vtáčie územie (CHVÚ Slovenský kras, SKCHVU027)",
+    "Natura 2000",
+    "Územie európskeho významu (ÚEV Dlhý vrch, SKUEV0917)",
+    "biosférická rezervácia Slovenský kras",
+    "1. stupeň ochrany"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [
+    "výr skalný (Bubo bubo)",
+    "skaliar pestrý (Monticola saxatilis)",
+    "rumenica turnianska (Onosma viridis)",
+    "agát biely (invázny druh)",
+    "chránené a vzácne lesné biotopy",
+    "teplomilné submediteránne dubové lesy (LES03.1)"
+  ],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia/detail/tazba-spracovanie-vyhradneho-loziska-vapenca-na-parcele-c-kn-c-701-3-k",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie (zákon EIA)",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 2 písm. d)",
+        "§ 3 písm. t)",
+        "§ 18 ods. 1 písm. g)",
+        "§ 18 ods. 2 písm. b)",
+        "§ 24 ods. 1",
+        "§ 29 ods. 1 písm. a)",
+        "§ 29 ods. 3",
+        "§ 29 ods. 4",
+        "§ 29 ods. 5",
+        "§ 29 ods. 6",
+        "§ 29 ods. 7",
+        "§ 29 ods. 8",
+        "§ 29 ods. 11",
+        "§ 29 ods. 14",
+        "§ 29 ods. 15",
+        "§ 29 ods. 17",
+        "§ 30 ods. 1",
+        "§ 30 ods. 2",
+        "§ 38 ods. 6",
+        "§ 40",
+        "§ 56 písm. b)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 9 ods. 1 písm. j)",
+        "§ 28",
+        "§ 28 ods. 5",
+        "§ 28 ods. 6",
+        "§ 28 ods. 7",
+        "§ 28 ods. 8",
+        "§ 28 ods. 9",
+        "§ 28 ods. 11",
+        "§ 28b",
+        "§ 47 ods. 3",
+        "§ 54 ods. 20",
+        "§ 67 písm. f)"
+      ]
+    },
+    {
+      "nazov": "Banský zákon (zákon o ochrane a využití nerastného bohatstva)",
+      "cislo": "44/1988 Zb.",
+      "paragrafy": [
+        "§ 30 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane ovzdušia",
+      "cislo": "146/2023 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška o požiadavkách na stacionárne zdroje znečisťovania ovzdušia",
+      "cislo": "248/2023 Z. z.",
+      "paragrafy": [
+        "príloha č. 3 časť II."
+      ]
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": null,
+      "paragrafy": [
+        "§ 39"
+      ]
+    },
+    {
+      "nazov": "Vyhláška o ochrane vôd pred znečistením (vodné hospodárstvo)",
+      "cislo": "200/2018 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o odpadoch",
+      "cislo": "79/2015 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o odpadoch z ťažobného priemyslu",
+      "cislo": "514/2008 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o ochrane, podpore a rozvoji verejného zdravia",
+      "cislo": "355/2007 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška o hygienických požiadavkách na hluk a vibrácie (verejné zdravie)",
+      "cislo": "549/2007 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Košice-okolie vydal záväzné stanovisko, podľa ktorého sa zámer ťažby a spracovania výhradného ložiska vápenca (cca 499 000 t/rok, plocha 5,49 ha, parcela C-KN 701/3, k. ú. Hosťovce) nebude posudzovať podľa zákona EIA, a to s opatreniami na obmedzenie prašnosti, ochranu výra skalného a odstraňovanie agátu bieleho. Lom sa nachádza mimo zastavaného územia v Chránenom vtáčom území Slovenský kras (1. stupeň ochrany), v blízkosti ÚEV Dlhý vrch, pričom dotknutá verejnosť (Danucem Slovensko, a.s.) namietala kumulatívne vplyvy, dopravu a chýbajúce primerané hodnotenie podľa Natura 2000, ktoré úrad neakceptoval. Rozhodnutie je odvolateľné do 15 dní od doručenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Hosťovce, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "SKUEV0954",
+          "SITETITLE_": "Stredný tok Bodvy"
+        },
+        {
+          "parcel_label": "Hosťovce, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "SKUEV0917",
+          "SITETITLE_": "Dlhý vrch"
+        },
+        {
+          "parcel_label": "Hosťovce, okres Zlaté Moravce, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "SKUEV0874",
+          "SITETITLE_": "Člnok"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Hosťovce, okres Zlaté Moravce, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "197",
+          "SITETITLE_": "CHA Topoľčianska zubria zvernica"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Hosťovce, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "SKCHVU027",
+          "SITETITLE_": "Slovenský kras"
+        },
+        {
+          "parcel_label": "Hosťovce, okres Zlaté Moravce, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "SKCHVU031",
+          "SITETITLE_": "Tribeč"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

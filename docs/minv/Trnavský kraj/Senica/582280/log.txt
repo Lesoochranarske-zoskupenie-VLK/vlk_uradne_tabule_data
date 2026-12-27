@@ -12,3 +12,49 @@ Traceback (most recent call last):
     raise RuntimeError(f"Nepodporovaný typ súboru pre konverziu na text: {source_file_path}")
 RuntimeError: Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582280/orig.bin
 [ERROR]: Zlyhalo spracovanie dokumentu 582280 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582280/orig.bin
+[2026-12-27 19:28:14] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582280'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582280/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582280/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 81 ods. 2 písm. m)' zákona 'sa všeobecné predpisy o správnom konaní, zákon č. 71/1967  Zb. o  správnom konaní'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 47 ods. 8' zákona '.       Príloha :   Oznámenie                                                                                            Ing.  Katarína Nečasová'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582280/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0017377}
+LLM_tokens: {"input": 6827, "output": 2110, "total": 8937, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582280/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582280/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Trnavský kraj', 'okres': 'Senica', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'areál TNS Jablonica', 'nazov_lokality_norm': 'TNS Jablonica'}
+data: {'kraj': 'Trnavský kraj', 'okres': 'Senica', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'areál TNS Jablonica', 'nazov_lokality_norm': 'TNS Jablonica'}
+No geometries were found.
+nazov_lokality: TNS Jablonica
+get_geometry_of_a_geoname nazov_lokality: TNS Jablonica
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Jablonica, Senica, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Jablonica, Trnavský kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Jablonica, Slovensko
+response: <Response [200]>
+normalized: {'lat': 48.6093179, 'lon': 17.3985598, 'formatted_address': 'Nádražná, 906 32 Jablonica, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** 906 32 Jablonica, Slovakia
+response: <Response [200]>
+gdf_geoname: None
+geoname_query: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582280 ---
+  download_and_text   :   3.32 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :   7.89 s
+  gis_processing      :   1.47 s
+  CELKOVÝ ČAS         :  12.68 s
+------------------------------------------
+Dokument 582280 bol úspešne spracovaný.

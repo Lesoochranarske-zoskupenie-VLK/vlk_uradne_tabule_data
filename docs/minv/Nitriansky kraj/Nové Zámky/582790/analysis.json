@@ -1,0 +1,117 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Danube Data Center s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Nové Zámky",
+    "obec": "Štúrovo",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Štúrovo",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1399/284",
+              "1399/184",
+              "1399/281",
+              "1399/444",
+              "1399/280",
+              "1399/282",
+              "1399/283"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Informácia pre verejnosť k zámeru navrhovanej činnosti (oznámenie o začatí zisťovacieho konania)",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "vybudovanie dátového centra",
+    "hlavný objekt s tromi nadzemnými podlažiami",
+    "štvorpodlažný administratívny prístavok",
+    "obslužné komunikácie",
+    "motorgenerátory ako záložný zdroj elektrickej energie",
+    "palivové hospodárstvo",
+    "technologické rozvody palivového hospodárstva vedené v zemi",
+    "nová obojsmerná komunikácia"
+  ],
+  "rozsah_zasahu": "elektrický príkon centra 15,1 MW; hlavný objekt s tromi nadzemnými podlažiami a štvorpodlažný administratívny prístavok",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia-sea/informacny-system",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 18 ods. 2 písm. b)",
+        "§ 24 ods. 1",
+        "§ 29 ods. 1 písm. a)",
+        "§ 29 ods. 3",
+        "§ 29 ods. 6",
+        "§ 30 ods. 1",
+        "§ 30 ods. 2",
+        "§ 30 ods. 7",
+        "§ 29 ods. 20",
+        "§ 3 písm. t)",
+        "§ 38 ods. 3",
+        "§ 38 ods. 4",
+        "§ 53 ods. 1 písm. c)",
+        "§ 56 písm. b)",
+        "§ 64 ods. 1 písm. f)"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 3 ods. 1 písm. e)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o ochrane ovzdušia",
+      "cislo": "146/2023 Z. z.",
+      "paragrafy": [
+        "§ 27 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z. z.",
+      "paragrafy": [
+        "§ 178 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Nové Zámky oznamuje zisťovacie konanie k zámeru spoločnosti Danube Data Center s.r.o. na výstavbu dátového centra s elektrickým príkonom 15,1 MW, vrátane hlavného objektu, administratívneho prístavku, záložných motorgenerátorov a palivového hospodárstva. Lokalita sa nachádza v k.ú. Štúrovo na pozemkoch podľa CKN a v dokumente nie je uvedený žiadny lesný výrub ani zásah do chráneného územia."
+}

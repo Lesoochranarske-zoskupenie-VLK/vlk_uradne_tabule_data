@@ -12,3 +12,35 @@ Traceback (most recent call last):
     raise RuntimeError(f"Nepodporovaný typ súboru pre konverziu na text: {source_file_path}")
 RuntimeError: Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Prešovský kraj/Stará Ľubovňa/582352/orig.bin
 [ERROR]: Zlyhalo spracovanie dokumentu 582352 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Prešovský kraj/Stará Ľubovňa/582352/orig.bin
+[2026-12-27 19:20:19] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Prešovský kraj/Stará Ľubovňa/582352'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Prešovský kraj/Stará Ľubovňa/582352/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Prešovský kraj/Stará Ľubovňa/582352/text.txt...
+Getting law excerpts...
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Prešovský kraj/Stará Ľubovňa/582352/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0015902999999999998}
+LLM_tokens: {"input": 6663, "output": 1848, "total": 8511, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Prešovský kraj/Stará Ľubovňa/582352/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Prešovský kraj/Stará Ľubovňa/582352/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Prešovský kraj', 'okres': 'Stará Ľubovňa', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+data: {'kraj': 'Prešovský kraj', 'okres': 'Stará Ľubovňa', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+No geometries were found.
+nazov_lokality: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582352 ---
+  download_and_text   :   1.34 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :   7.87 s
+  gis_processing      :   0.00 s
+  CELKOVÝ ČAS         :   9.21 s
+------------------------------------------
+Dokument 582352 bol úspešne spracovaný.

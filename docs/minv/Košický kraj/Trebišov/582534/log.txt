@@ -166,3 +166,38 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:11:46] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/582534'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/582534/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/582534/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0022965999999999998}
+LLM_tokens: {"input": 9216, "output": 2750, "total": 11966, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/582534/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/582534/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Košický kraj', 'okres': 'Trebišov', 'obec': 'Egreš', 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': True, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+data: {'kraj': 'Košický kraj', 'okres': 'Trebišov', 'obec': 'Egreš', 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': True, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+Fallback to OBEC: Egreš
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: trebisov norm_obec: egres norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'814172'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.32 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582534 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  10.54 s
+  gis_processing      :   0.33 s
+  CELKOVÝ ČAS         :  10.87 s
+------------------------------------------
+Dokument 582534 bol úspešne spracovaný.

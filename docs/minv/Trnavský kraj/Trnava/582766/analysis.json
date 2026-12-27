@@ -1,0 +1,60 @@
+{
+  "cislo_konania_spisu": "OU-TT-OSZP3-2026/133890-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do: 05. 01. 2027 (lehota na doručenie potvrdenia záujmu byť zúčastnenou osobou)"
+  },
+  "ziadatel_navrhovatel": "Obec Dobrá Voda v zastúpení starostom",
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Trnava",
+    "obec": "Dobrá Voda",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Dobrá Voda",
+        "parcely": [
+          {
+            "typ": null,
+            "cisla": [
+              "1865/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie o začatí správneho konania",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "výsadba drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "Chránená krajinná oblasť Malé Karpaty",
+    "2. stupeň"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 82 ods. 3",
+        "§ 13 ods. 2 písm. a)"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Trnava začal od 18. 12. 2026 správne konanie o vydanie súhlasu na umiestnenie výsadby drevín na pozemku parc. č. 1865/2 v k. ú. Dobrá Voda, žiadateľom je Obec Dobrá Voda. Zásah sa nachádza v Chránenej krajinnej oblasti Malé Karpaty, na ktorej platí 2. stupeň ochrany. Záujem byť zúčastnenou osobou je možné potvrdiť do 05. 01. 2027."
+}

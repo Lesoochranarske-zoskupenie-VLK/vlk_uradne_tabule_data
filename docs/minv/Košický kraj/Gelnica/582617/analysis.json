@@ -1,0 +1,61 @@
+{
+  "cislo_konania_spisu": "OÚ-GL-OSZP-2026/001441",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 5 dní od zverejnenia tohto oznámenia (potvrdenie záujmu byť účastníkom písomnou alebo elektronickou formou)"
+  },
+  "ziadatel_navrhovatel": "Michal Pronský",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Gelnica",
+    "obec": "Nálepkovo",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Nálepkovo",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "8059"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie podľa § 82 ods. 7 zákona č. 543/2002 Z. z. o ochrane prírody a krajiny",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín",
+    "výrub drevín rastúcich mimo lesa"
+  ],
+  "rozsah_zasahu": "14 ks drevín (9 ks smrek obyčajný s obvodmi kmeňov 93–199 cm, 3 ks jedľa s obvodmi 110, 193 a 257 cm, 1 ks vŕba s obvodom 143 cm); dôvod: veterná kalamita (vývraty)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 82 ods. 6",
+        "§ 82 ods. 3",
+        "§ 47 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Gelnica oznámil začatie konania o žiadosti Michala Pronského o súhlas s výrubom 14 ks drevín rastúcich mimo lesa na parcele CKN 8059 (trvalý trávny porast) v k. ú. Nálepkovo, mimo zastavaného územia obce, z dôvodu veternej kalamity. Dokument neuvádza, že by výrub zasahoval chránené územie. Záujem byť účastníkom konania treba potvrdiť do 5 dní od zverejnenia oznámenia."
+}

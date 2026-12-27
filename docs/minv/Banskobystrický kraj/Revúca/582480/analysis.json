@@ -1,0 +1,63 @@
+{
+  "cislo_konania_spisu": "OU-RA-OSZP-2026/001332",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-17",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Štátna ochrana prírody Slovenskej republiky",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Revúca",
+    "obec": "Muráň",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Muráň",
+        "parcely": [
+          {
+            "typ": "E",
+            "cisla": [
+              "1052/2",
+              "1053/2",
+              "1057/2",
+              "1024/100",
+              "975/4",
+              "975/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Zverejnenie informácie o začatí správneho konania",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "umiestnenie informačných tabúľ"
+  ],
+  "rozsah_zasahu": "5 informačných tabúľ",
+  "typ_uzemia": [
+    "3. stupeň ochrany"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 14 ods. 2 písm. b)"
+      ]
+    }
+  ],
+  "zhrnutie": "Štátna ochrana prírody SR žiada o súhlas orgánu ochrany prírody podľa § 14 ods. 2 písm. b) zákona 543/2002 Z. z. na umiestnenie 5 informačných tabúľ na parcelách v k. ú. Muráň v okrese Revúca. Územie spadá do 3. stupňa ochrany. Dokument je zverejnením informácie o začatí konania, v ktorom sa verejnosť ešte môže zapojiť."
+}

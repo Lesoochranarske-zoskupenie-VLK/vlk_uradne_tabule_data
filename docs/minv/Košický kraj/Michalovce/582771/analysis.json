@@ -1,0 +1,234 @@
+{
+  "cislo_konania_spisu": "SVP 1144/2026/8",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-10",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "SVP, š. p., Povodie Bodrogu, odštepný závod",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Michalovce",
+    "obec": "Beša, Čičarovce",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Beša",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "830/4",
+              "830/3"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Čičarovce",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "4605/4"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "ochranná hrádza vodného toku Latorica",
+    "nazov_lokality_norm": "Latorica"
+  },
+  "typ_dokumentu": "Oznámenie o výrube",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín",
+    "výrub krovitého porastu",
+    "údržba päty ochrannej hrádze"
+  ],
+  "rozsah_zasahu": "710 ks drevín (360 ks topoľ, 350 ks vŕba) a 37 000 m² krovitých porastov",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": null,
+  "dotknute_zivocichy_rastliny": [
+    "brehové porasty"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 48 ods. 5 písm. c)",
+        "§ 49 ods. 1 písm. b)"
+      ]
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "SVP, š. p., Povodie Bodrogu, oznamuje plánovaný výrub 710 ks drevín (topole a vŕby) a 37 000 m² krovitých porastov na päte ochrannej hrádze vodného toku Latorica v k. ú. Beša a Čičarovce. Výrub sa má uskutočniť v období od 04.01.2027 do 31.12.2028 počas vegetačného pokoja a slúži na údržbu hrádze. Dokument neuvádza, či územie zasahuje do chráneného územia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NAZOV_UEV": "Latorica",
+          "KOD_UEV": "SKUEV0006"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NATIONALSI": "SKUEV0006",
+          "SITETITLE_": "Latorica"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NATIONALSI": "594",
+          "SITETITLE_": "NPR Botiansky luh"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NATIONALSI": "595",
+          "SITETITLE_": "NPR Latorický luh"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NATIONALSI": "723",
+          "SITETITLE_": "PR Zatínsky luh"
+        },
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NATIONALSI": null,
+          "SITETITLE_": "PR Oborínsky luh"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Latorica, Leles, okres Trebišov, Košický kraj, Slovensko",
+          "NATIONALSI": "SKCHVU015",
+          "SITETITLE_": "Medzibodrožie"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

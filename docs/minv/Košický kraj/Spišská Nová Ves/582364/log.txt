@@ -103,3 +103,83 @@ RuntimeError: Error extracting text from PDF: litellm.APIConnectionError: Gemini
   }
 }
 
+[2026-12-27 19:11:26] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Spišská Nová Ves/582364'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Spišská Nová Ves/582364/orig.pdf
+Converting document to text...
+Info: Fitz extracted text is too short (0 chars). Falling back to LLM OCR.
+Info: Sending 1 page images to anthropic/claude-haiku-5-5 for OCR.
+LLM_cost: {"cost": 0.0008521}
+LLM_tokens: {"input": 2956, "output": 1113, "total": 4069, "cached": 0}
+Info: Received OCR text from LLM.
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Spišská Nová Ves/582364/text.txt...
+Getting law excerpts...
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Spišská Nová Ves/582364/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0021977}
+LLM_tokens: {"input": 7282, "output": 2939, "total": 10221, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Spišská Nová Ves/582364/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Spišská Nová Ves/582364/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Košický kraj', 'okres': 'Spišská Nová Ves', 'obec': 'Slovinky', 'katastralne_uzemia': [{'nazov': 'Vyšné Slovinky', 'parcely': []}, {'nazov': 'Nižné Slovinky', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Slovinský potok, Poráčsky potok', 'nazov_lokality_norm': 'Slovinský, Poráčsky'}
+data: {'kraj': 'Košický kraj', 'okres': 'Spišská Nová Ves', 'obec': 'Slovinky', 'katastralne_uzemia': [{'nazov': 'Vyšné Slovinky', 'parcely': []}, {'nazov': 'Nižné Slovinky', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Slovinský potok, Poráčsky potok', 'nazov_lokality_norm': 'Slovinský, Poráčsky'}
+ku_name:Vyšné Slovinky obec:Slovinky okres:Spišská Nová Ves kraj:Košický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: spisska nova ves norm_obec: slovinky norm_ku: vysne slovinky
+_get_nationalCadastralZoningReferences() found_ids: {'856681'}
+nationalCadastralZoningReferences: ['856681']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.27 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Nižné Slovinky obec:Slovinky okres:Spišská Nová Ves kraj:Košický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: spisska nova ves norm_obec: slovinky norm_ku: nizne slovinky
+_get_nationalCadastralZoningReferences() found_ids: {'856665'}
+nationalCadastralZoningReferences: ['856665']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.25 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+Fallback to OBEC: Slovinky
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: spisska nova ves norm_obec: slovinky norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'856665', '856681'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.26 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.26 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Slovinský, Poráčsky
+get_geometry_of_a_geoname nazov_lokality: Slovinský, Poráčsky
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Poráčsky, Slovinky, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Poráčsky, Spišská Nová Ves, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Poráčsky, Košický kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Poráčsky, Slovensko
+response: <Response [200]>
+normalized: {'lat': 48.8787146, 'lon': 20.8439326, 'formatted_address': '053 40 Slovinky, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** 40 Slovinky, Slovakia
+response: <Response [200]>
+gdf_geoname: None
+geoname_query: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582364 ---
+  download_and_text   :   6.00 s
+  laws_excerpts       :   0.01 s
+  llm_analysis        :  10.94 s
+  gis_processing      :   2.95 s
+  CELKOVÝ ČAS         :  19.90 s
+------------------------------------------
+Dokument 582364 bol úspešne spracovaný.

@@ -1,0 +1,152 @@
+{
+  "cislo_konania_spisu": "OU-BB-OSZP3-2026/052829",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-16",
+  "datum_zverejnenia": "2026-12-16",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "B-Aqua InfraSystems a.s.",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Banská Bystrica",
+    "obec": "Slovenská Ľupča",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Slovenská Ľupča",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1936/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "hala PUNS (časť B) a vybetónovaná plocha pred halou PUNS, Slovenská Ľupča 566",
+    "nazov_lokality_norm": "Slovenská Ľupča"
+  },
+  "typ_dokumentu": "Zverejnenie informácií - Rozhodnutie o predĺžení súhlasu na prevádzkovanie zariadenia na zber odpadov",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "zber nebezpečných a ostatných odpadov",
+    "predĺženie súhlasu na prevádzkovanie zariadenia na zber odpadov"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia",
+  "zakony": [
+    {
+      "nazov": "Zákon o odpadoch",
+      "cislo": "79/2015 Z. z.",
+      "paragrafy": [
+        "§ 97 ods. 17",
+        "§ 97 ods. 1 písm. d)"
+      ]
+    },
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 38 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Spoločnosť B-Aqua InfraSystems a.s. žiada o predĺženie platnosti súhlasu na prevádzkovanie zariadenia na zber nebezpečných a ostatných odpadov v hale PUNS a na priľahlej vybetónovanej ploche v Slovenskej Ľupči o ďalších 5 rokov, do 31.03.2032, za nezmenených podmienok. Dokument neobsahuje výrub, ťažbu ani iný zásah do prírody a nezmieňuje chránené územie. Ide o žiadosť v prebiehajúcom konaní, v ktorom ešte nebolo vydané rozhodnutie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NAZOV_UEV": "Príboj",
+          "KOD_UEV": "SKUEV0062"
+        },
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NAZOV_UEV": "Príboj",
+          "KOD_UEV": "SKUEV0062"
+        },
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NAZOV_UEV": "Príboj",
+          "KOD_UEV": "SKUEV0062"
+        },
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NAZOV_UEV": "Šupín",
+          "KOD_UEV": "SKUEV0246"
+        },
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NAZOV_UEV": "Šupín",
+          "KOD_UEV": "SKUEV0246"
+        },
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NAZOV_UEV": "Šupín",
+          "KOD_UEV": "SKUEV0246"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NATIONALSI": "SKUEV0303",
+          "SITETITLE_": "Alúvium Hrona"
+        },
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NATIONALSI": "SKUEV0062",
+          "SITETITLE_": "Príboj"
+        },
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NATIONALSI": "SKUEV0246",
+          "SITETITLE_": "Šupín"
+        },
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NATIONALSI": "SKUEV0149",
+          "SITETITLE_": "Mackov bok"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NATIONALSI": "389",
+          "SITETITLE_": "NPR Príboj"
+        },
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NATIONALSI": "1053",
+          "SITETITLE_": "PR Šupín"
+        },
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NATIONALSI": "338",
+          "SITETITLE_": "PR Mackov bok"
+        },
+        {
+          "parcel_label": "Slovenská Ľupča, okres Banská Bystrica, Banskobystrický kraj, 976 13, Slovensko",
+          "NATIONALSI": "336",
+          "SITETITLE_": "PP Ľupčiansky skalný hríb"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

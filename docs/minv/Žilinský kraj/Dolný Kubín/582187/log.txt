@@ -12,3 +12,49 @@ Traceback (most recent call last):
     raise RuntimeError(f"Nepodporovaný typ súboru pre konverziu na text: {source_file_path}")
 RuntimeError: Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Dolný Kubín/582187/orig.bin
 [ERROR]: Zlyhalo spracovanie dokumentu 582187 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Dolný Kubín/582187/orig.bin
+[2026-12-27 19:30:43] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Dolný Kubín/582187'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Dolný Kubín/582187/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Dolný Kubín/582187/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 6 ods. 1' zákona '24/2006 Z. z. o posudzovaní vplyvov                na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších  predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5' zákona 'o posudzovaní vplyvov oznámenie  o strategickom dokumente „Územný plán obce Osádka“. Podanie zo dňa 07.12.2026 bolo doplnené dňa  11.12.2026 a dňa 14'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 6' zákona 'o posudzovaní vplyvov informuje verejnosť, že  oznámenie o strategickom dokumente „Územný plán obce Osádka“ je sprístupnené v centrálnom  informačnom'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 6 ods. 6' zákona 'o posudzovaní vplyvov najneskôr do 15 dní od zverejnenia oznámenia  dotknutou obcou na adresu:    Okresný úrad Dolný Kubín   odbor starostlivosti o ži'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 6 ods. 5' zákona 'o posudzovaní vplyvov informuje do troch pracovných  dní odo dňa doručenia oznámenia Okresným úradom Dolný Kubín verejnosť spôsobom v mieste  obvyklým'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 63' zákona 'o posudzovaní vplyvov je možné v prípade potreby vykonať konzultácie počas  celého procesu posudzovania vplyvov k uvedenému strategického dokumentu na'.
+No law excerpts found.
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0016262}
+LLM_tokens: {"input": 6557, "output": 1941, "total": 8498, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Dolný Kubín/582187/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Dolný Kubín/582187/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Žilinský kraj', 'okres': 'Dolný Kubín', 'obec': 'Osádka', 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+data: {'kraj': 'Žilinský kraj', 'okres': 'Dolný Kubín', 'obec': 'Osádka', 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+Fallback to OBEC: Osádka
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: dolny kubin norm_obec: osadka norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'844438'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582187 ---
+  download_and_text   :   1.21 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :   7.65 s
+  gis_processing      :   0.03 s
+  CELKOVÝ ČAS         :   8.90 s
+------------------------------------------
+Dokument 582187 bol úspešne spracovaný.

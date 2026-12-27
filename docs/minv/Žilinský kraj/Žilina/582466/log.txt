@@ -172,3 +172,47 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:39:14] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582466'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582466/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582466/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0038291}
+LLM_tokens: {"input": 14866, "output": 4685, "total": 19551, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582466/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582466/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Žilinský kraj', 'okres': 'Žilina', 'obec': 'Dlhé Pole', 'katastralne_uzemia': [{'nazov': 'Dlhé Pole', 'parcely': [{'typ': 'C', 'cisla': ['3529/1', '3519']}]}], 'lokalita_zastavane_uzemie': False, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+data: {'kraj': 'Žilinský kraj', 'okres': 'Žilina', 'obec': 'Dlhé Pole', 'katastralne_uzemia': [{'nazov': 'Dlhé Pole', 'parcely': [{'typ': 'C', 'cisla': ['3529/1', '3519']}]}], 'lokalita_zastavane_uzemie': False, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+ku_name:Dlhé Pole obec:Dlhé Pole okres:Žilina kraj:Žilinský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: zilina norm_obec: dlhe pole norm_ku: dlhe pole
+_get_nationalCadastralZoningReferences() found_ids: {'811041'}
+nationalCadastralZoningReferences: ['811041']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.02 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['3529/1', '3519']}' v KU 'Dlhé Pole' sa nenašli dáta.
+Fallback to OBEC: Dlhé Pole
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: zilina norm_obec: dlhe pole norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'811041'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582466 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  17.01 s
+  gis_processing      :   0.05 s
+  CELKOVÝ ČAS         :  17.07 s
+------------------------------------------
+Dokument 582466 bol úspešne spracovaný.

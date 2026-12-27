@@ -1,0 +1,98 @@
+{
+  "cislo_konania_spisu": "OU-MT-OSZP-2026/025382",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-23",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Slovenský vodohospodársky podnik, š. p., Povodie horného Váhu, OZ Ružomberok",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Martin",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Bystrička",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "tok Bystrička v rkm 1,900",
+    "nazov_lokality_norm": "Bystrička"
+  },
+  "typ_dokumentu": "Oznámenie o výrube drevín z dôvodov podľa osobitných predpisov",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín z dôvodov podľa osobitných predpisov"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 8"
+      ]
+    }
+  ],
+  "zhrnutie": "Slovenský vodohospodársky podnik, OZ Ružomberok oznámil výrub drevín na toku Bystrička v rkm 1,900 v katastrálnom území Bystrička z dôvodov podľa osobitných predpisov, pričom rozsah výrubu nie je v dokumente uvedený. Dokument je informatívny, zverejnený 23. 12. 2026 s ukončením zverejňovania 4. 1. 2027, a do konania sa nie je možné prihlásiť. Dokument neuvádza, či sa výrub týka chráneného územia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Bystrička, okres Martin, Žilinský kraj, 038 04, Slovensko",
+          "NAZOV_UEV": "Lúčanská Fatra",
+          "KOD_UEV": "SKUEV0930"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Bystrička, okres Martin, Žilinský kraj, 038 04, Slovensko",
+          "NATIONALSI": "SKUEV0382",
+          "SITETITLE_": "Turiec a Blatnický potok"
+        },
+        {
+          "parcel_label": "Bystrička, okres Martin, Žilinský kraj, 038 04, Slovensko",
+          "NATIONALSI": "SKUEV0930",
+          "SITETITLE_": "Lúčanská Fatra"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Bystrička, okres Martin, Žilinský kraj, 038 04, Slovensko",
+          "NATIONALSI": "458",
+          "SITETITLE_": "OP NPR Turiec"
+        },
+        {
+          "parcel_label": "Bystrička, okres Martin, Žilinský kraj, 038 04, Slovensko",
+          "NATIONALSI": "458",
+          "SITETITLE_": "NPR Turiec"
+        },
+        {
+          "parcel_label": "Bystrička, okres Martin, Žilinský kraj, 038 04, Slovensko",
+          "NATIONALSI": "1335",
+          "SITETITLE_": "PR Pralesy Slovenska-Slatiny"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Bystrička, okres Martin, Žilinský kraj, 038 04, Slovensko",
+          "NATIONALSI": "SKCHVU013",
+          "SITETITLE_": "Malá Fatra"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

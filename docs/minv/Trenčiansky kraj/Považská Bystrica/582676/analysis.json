@@ -1,0 +1,118 @@
+{
+  "cislo_konania_spisu": "OU-PB-OSZP-2026/016945",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-21",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "Účastníci konania môžu svoje námietky a pripomienky uplatniť najneskoršie na ústnom pojednávaní (20. januára 2027 o 9.00 hod), inak sa na ne neprihliadne."
+  },
+  "ziadatel_navrhovatel": "Anton Hakáč (zastupuje Jana Skorková)",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Považská Bystrica",
+    "obec": "Považská Bystrica",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Dolný Moštenec",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "849/2",
+              "909/11",
+              "910/12",
+              "910/13",
+              "913/8",
+              "1009/9"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "1009"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Považská Bystrica",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3859/26",
+              "3859/63",
+              "6040/17",
+              "6110/10"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "6110"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Dolný Moštenec",
+    "nazov_lokality_norm": "Dolný Moštenec"
+  },
+  "typ_dokumentu": "Oznámenie verejnou vyhláškou o začatí kolaudačného konania",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "vodovodná prípojka",
+    "kanalizačná prípojka",
+    "kolaudácia vodnej stavby"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61 písm. a)",
+        "§ 61 písm. c)",
+        "§ 71 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o územnom plánovaní a stavebnom poriadku (stavebný zákon)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 120 ods. 1",
+        "§ 80 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 26"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Považská Bystrica oznamuje verejnou vyhláškou začatie kolaudačného konania na vodnú stavbu Vodovodná a kanalizačná prípojka v k. ú. Dolný Moštenec a Považská Bystrica, na žiadosť stavebníka Antona Hakáča. Stavba zasahuje viaceré parcely a jej rozsah ani chránené územie nie sú v dokumente uvedené. Ústne pojednávanie s miestnym zisťovaním je naplánované na 20. január 2027.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

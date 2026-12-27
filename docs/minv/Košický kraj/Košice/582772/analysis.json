@@ -1,0 +1,107 @@
+{
+  "cislo_konania_spisu": "OU-KE-OSZP3-2026/081622",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "SLOVENSKÝ VODOHOSPODÁRSKY PODNIK, štátny podnik, Povodie Hornádu, odštepný závod, Ďumbierska 14, 041 59 Košice",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Košice",
+    "obec": "Košice",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Terasa",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "4356/1",
+              "5667/1",
+              "5667/6",
+              "5667/7",
+              "5667/8"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Severné Mesto",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "8358/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "vodný tok Rači potok, ID 4-32-03-1401, úsek 1,280 – 2,250 rkm",
+    "nazov_lokality_norm": "Rači potok"
+  },
+  "typ_dokumentu": "Oznámenie o plánovanom výrube drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín",
+    "výrub krovitého porastu",
+    "nevyhnutný zásah do brehových porastov"
+  ],
+  "rozsah_zasahu": "28 ks stromov (čereň 6 ks, agát biely 12 ks, vŕba 2 ks, orech 4 ks, hrab 2 ks, svíb 2 ks) a 4 000 m² krovitého porastu",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "brehové porasty",
+    "čereň (Cerasus sp.)",
+    "agát biely (Robinia pseudoacacia)",
+    "vŕba (Salix sp.)",
+    "orech (Juglans sp.)",
+    "hrab (Carpinus sp.)",
+    "svíb (Cornus sp.)",
+    "trnka (Prunus sp.)",
+    "šípka (Rosa sp.)",
+    "kalina (Viburnum sp.)",
+    "baza (Sambucus sp.)"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 82 ods. 8"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 48 ods. 5 písm. c)",
+        "§ 49 ods. 1 písm. b)"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane pred povodňami",
+      "cislo": "7/2010 Z. z.",
+      "paragrafy": [
+        "§ 4 ods. 2 písm. e)"
+      ]
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Štátny podnik SVP, š. p., Povodie Hornádu oznámil plánovaný nevyhnutný výrub 28 ks stromov a 4 000 m² krovitého porastu na pozemkoch v katastrálnych územiach Terasa a Severné Mesto pri vodnom toku Rači potok v úseku 1,280 – 2,250 rkm. Termín výrubu je v období vegetačného pokoja v rokoch 2027 – 2028. Dokument neuvádza, že by zásah zasahoval chránené územie, a do konania sa podľa neho nie je možné prihlásiť."
+}

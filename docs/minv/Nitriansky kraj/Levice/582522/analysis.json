@@ -1,0 +1,54 @@
+{
+  "cislo_konania_spisu": "OU-LV-OSZP-2026/000814",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "do 10 pracovných dní odo dňa doručenia tohto oznámenia (nahliadnutie do spisu); vyjadrenia, pripomienky a návrhy na doplnenie podkladov v rovnakej lehote"
+  },
+  "ziadatel_navrhovatel": "MVE Želiezovce s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Levice",
+    "obec": "Želiezovce",
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Verejná vyhláška – oboznámenie účastníkov konania s podkladmi pre vydanie rozhodnutia (schválenie nápravných opatrení podľa § 28 zákona č. 359/2007 Z.z.)",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "nápravné opatrenia na základe oznámenia environmentálnej škody"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": null,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o prevencii a náprave environmentálnych škôd a o zmene a doplnení niektorých zákonov",
+      "cislo": "359/2007 Z.z.",
+      "paragrafy": [
+        "§ 28",
+        "§ 6 až § 9"
+      ]
+    },
+    {
+      "nazov": "zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 33 ods. 2",
+        "§ 26 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Levice oznamuje účastníkom konania verejnou vyhláškou možnosť nahliadnuť do podkladov k schváleniu nápravných opatrení podľa zákona o environmentálnych škodách, ktorú podala spoločnosť MVE Želiezovce s.r.o. Dokument neobsahuje konkrétny rozsah zásahu, katastrálne územia ani údaj o tom, či ide o chránené územie. Vyjadrenia je možné podať v lehote 10 pracovných dní odo dňa doručenia oznámenia."
+}

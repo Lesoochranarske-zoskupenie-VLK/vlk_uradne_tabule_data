@@ -1,0 +1,114 @@
+{
+  "cislo_konania_spisu": "OU-NR-OSZP2-2026/058028-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "najneskôr do 7 dní odo dňa doručenia tohto oznámenia, po predchádzajúcom dohovore s príslušným referentom štátnej vodnej správy na presný čas a termín, na tel. č. 037/6549286. Na neskôr podané námietky sa neprihliadne."
+  },
+  "ziadatel_navrhovatel": "Obec Slatina (v zastúpení splnomocneného zástupcu LUCCY s.r.o.)",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Nitra",
+    "obec": "Slatina",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Slatina",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1725/3",
+              "2231/12"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "2269",
+              "2261/1",
+              "2266/2",
+              "2231",
+              "2262/2",
+              "2257/2",
+              "1725",
+              "2233/2",
+              "2284/2",
+              "2232/1",
+              "885/104"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Merovce",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "343",
+              "622/10"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "243",
+              "248/2",
+              "250"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí vodoprávneho (stavebného) konania a upustení od ústneho konania a miestneho šetrenia – oznámenie o stavebnom zámere (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "stavba vodovodného potrubia (prívod a rozvod vody)",
+    "vodovodné odbočenia HDPE d32"
+  ],
+  "rozsah_zasahu": "celková dĺžka vodovodného potrubia 5196,6 m; 115 ks vodovodných odbočení, každé max. 10,0 m od bodu napojenia",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 29 ods. 2 písm. d)",
+        "§ 51 ods. 3",
+        "§ 53 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26",
+        "§ 61"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 26",
+        "§ 33 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Slatina (zastúpená spoločnosťou LUCCY s.r.o.) oznamuje začatie vodoprávneho a stavebného konania o stavbe „Slatina – prívod a rozvod vody“ s celkovou dĺžkou vodovodného potrubia 5196,6 m a 115 vodovodnými odbočeniami na pozemkoch v k.ú. Slatina a Merovce v okrese Nitra. Dokument nespomína chránené územia ani dotknuté živočíchy či rastliny a konanie sa vedie bez miestneho šetrenia a ústneho pojednávania. Námietky je možné podať najneskôr do 7 dní odo dňa doručenia oznámenia."
+}

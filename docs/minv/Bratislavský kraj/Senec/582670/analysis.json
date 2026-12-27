@@ -1,0 +1,99 @@
+{
+  "cislo_konania_spisu": "OU-SC-OSZP-2026/034475-004",
+  "cislo_rozhodnutia": "OU-SC-OSZP-2026/034475/H-18/Ke",
+  "datum_dokumentu": "2026-12-21",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu možno podať odvolanie v lehote do 15 dní odo dňa doručenia rozhodnutia na Okresný úrad Senec, odbor starostlivosti o životné prostredie, Hurbanova 21, Senec."
+  },
+  "ziadatel_navrhovatel": "Mesto Senec",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Senec",
+    "obec": "Senec",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Senec",
+        "parcely": [
+          {
+            "typ": null,
+            "cisla": [
+              "2371/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Slnečné jazerá východná pláž",
+    "nazov_lokality_norm": "Slnečné jazerá"
+  },
+  "typ_dokumentu": "Rozhodnutie o predĺžení platnosti stavebného povolenia na vodnú stavbu",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "vodná stavba - studňa na polievanie zelene",
+    "predĺženie platnosti stavebného povolenia",
+    "osobitné užívanie vôd"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 21 ods. 2 písm. d)",
+        "§ 26 ods. 1",
+        "§ 73 ods. 4",
+        "§ 73 ods. 11"
+      ]
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z.z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 61 ods. 4",
+        "§ 84 ods. 4",
+        "§ 84 ods. 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 26 ods. 1",
+        "§ 26 ods. 2",
+        "§ 53",
+        "§ 54 ods. 1",
+        "§ 54 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Senec rozhodol o predĺžení platnosti stavebného povolenia na vodnú stavbu studne na polievanie zelene na pozemku p. č. 2371/1 k.ú. Senec v Slnečných jazerách (východná pláž), ktorého navrhovateľom je Mesto Senec. Platnosť povolenia sa predlžuje o dva roky od nadobudnutia právoplatnosti tohto rozhodnutia. Dokument neobsahuje zmienku o chránenom území.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

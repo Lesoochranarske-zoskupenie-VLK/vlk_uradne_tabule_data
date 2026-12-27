@@ -1,0 +1,58 @@
+{
+  "cislo_konania_spisu": "OU-NZ-OSZP-2026/035480",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "SPP – distribúcia, a. s.",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Nové Zámky",
+    "obec": "Nové Zámky",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Nové Zámky",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o výrube drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "ochranné pásmo plynovodu"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 47 ods. 8",
+        "§ 81 ods. 2 písm. m)"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny zákon)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Spoločnosť SPP – distribúcia, a. s. oznámila Okresnému úradu Nové Zámky výrub drevín v ochrannom pásme plynovodu v k. ú. Nové Zámky podľa § 47 ods. 7 zákona č. 543/2002 Z.z. Rozsah výrubu (počet a druh drevín) nie je v dokumente uvedený. Dokument uvádza ochranné pásmo plynovodu ako dôvod výrubu, nie chránené územie podľa ochrany prírody."
+}

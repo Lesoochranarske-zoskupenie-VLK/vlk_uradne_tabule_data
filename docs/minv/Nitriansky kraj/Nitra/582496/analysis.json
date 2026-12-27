@@ -1,0 +1,74 @@
+{
+  "cislo_konania_spisu": "OU-NR-OSŽP3-2026/064078",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-17",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Západoslovenská distibučná",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Nitra",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Dyčka",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "31271",
+              "328/2",
+              "309/1",
+              "58"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o výrube stromov mimo správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 47 ods. 8",
+        "§ 81 ods. 2 písm. m)"
+      ]
+    },
+    {
+      "nazov": "Zákon o energetike a o zmene a doplnení niektorých zákonov",
+      "cislo": "251/2012 Z.z.",
+      "paragrafy": [
+        "§ 11"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Oznamovateľ Západoslovenská distibučná (v zastúpení PROENERGS s.r.o.) oznámil výrub drevín v katastrálnom území Dyčka v okrese Nitra na parcelách reg. C č. 31271, 328/2, 309/1 a 58, odôvodnený potrebami energetiky podľa § 11 zákona č. 251/2012 Z.z. Ide o oznámenie výrubu mimo správneho konania, v ktorom orgán ochrany prírody koná do 15 pracovných dní. Rozsah výrubu a prípadná existencia chráneného územia nie sú v dokumente uvedené."
+}

@@ -1,0 +1,92 @@
+{
+  "cislo_konania_spisu": "OU-ZA-OSZP3-2026/102536-004",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-15",
+  "datum_zverejnenia": "2026-12-15",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "Vyjadrenie je možné urobiť najneskôr v lehote do 3 dní od uskutočnenia ústneho pojednávania."
+  },
+  "ziadatel_navrhovatel": "Zuzana Brodzáková",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Žilina",
+    "obec": "Terchová",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Terchová",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "6841/6",
+              "6841/71"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania v zmysle § 47 ods. 3 zákona č. 543/2002 Z.z. o ochrane prírody a krajiny a nariadenie ústneho pojednávania (verejná vyhláška)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": "5 ks drevín (1 ks jaseň, 1 ks breza, 1 ks buk, 1 ks jelša, 1 ks javor)",
+  "typ_uzemia": [
+    "ochranné pásmo Národného parku Malá Fatra",
+    "2. stupeň",
+    "Chránené vtáčie územie SKCHVÚ013 Malá Fatra"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 47 ods. 3",
+        "§ 64 ods. 1 písm. d)",
+        "§ 68",
+        "§ 82 ods. 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18",
+        "§ 21",
+        "§ 33 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z.z.",
+      "paragrafy": [
+        "§ 2",
+        "§ 4"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o osvedčovaní podpisov",
+      "cislo": "599/2001 Z.z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Žilina oznamuje verejnou vyhláškou začatie konania o žiadosti Zuzany Brodzákovej o výrub 5 drevín (jaseň, breza, buk, jelša, javor) rastúcich mimo lesného pozemku na parcelách č. 6841/6 a 6841/71 v k. ú. Terchová a nariaďuje ústne pojednávanie na 08.01.2027. Dreviny sa nachádzajú v ochrannom pásme 2. stupňa Národného parku Malá Fatra a zároveň v Chránenom vtáčom území SKCHVÚ013 Malá Fatra."
+}

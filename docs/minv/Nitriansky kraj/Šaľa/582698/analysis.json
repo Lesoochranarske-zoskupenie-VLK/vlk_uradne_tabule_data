@@ -1,0 +1,75 @@
+{
+  "cislo_konania_spisu": "OU-SA-OSZP-2026/011233-2",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-21",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 5 pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": "Obec Horná Kráľová",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Šaľa",
+    "obec": "Horná Kráľová",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Horná Kráľová",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "300/18",
+              "1582/1"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "300",
+              "1582/100"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Hlavná ulica v obci Horná Kráľová; Vinohradnícka ulica",
+    "nazov_lokality_norm": "Hlavná, Horná Kráľová"
+  },
+  "typ_dokumentu": "Zverejnenie informácie o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín rastúcich mimo les",
+    "výrub 2 ks orechov"
+  ],
+  "rozsah_zasahu": "2 ks orech (obvod kmeňa 140 cm a 125 cm, meraný vo výške 130 cm nad zemou)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "orech"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "19 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Horná Kráľová žiada o súhlas na výrub dvoch orechov rastúcich mimo les na Hlavnej ulici a na Vinohradníckej ulici pred rodinným domom č. 571/65 v katastrálnom území Horná Kráľová. Dôvodom je bezpečnostné riziko pre prevádzku, resp. elektrické vedenie a padanie konárov. Dokument nespomína, či sa lokalita nachádza v chránenom území."
+}

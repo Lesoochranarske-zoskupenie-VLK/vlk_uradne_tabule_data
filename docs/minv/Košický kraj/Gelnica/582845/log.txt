@@ -103,3 +103,74 @@ RuntimeError: Error extracting text from PDF: litellm.APIConnectionError: Gemini
   }
 }
 
+[2026-12-27 19:04:15] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Gelnica/582845'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Gelnica/582845/orig.pdf
+Converting document to text...
+Info: Fitz extracted text is too short (0 chars). Falling back to LLM OCR.
+Info: Sending 2 page images to anthropic/claude-haiku-5-5 for OCR.
+LLM_cost: {"cost": 0.0013069}
+LLM_tokens: {"input": 5794, "output": 1455, "total": 7249, "cached": 0}
+Info: Received OCR text from LLM.
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Gelnica/582845/text.txt...
+Getting law excerpts...
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Gelnica/582845/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0019268999999999998}
+LLM_tokens: {"input": 7304, "output": 2393, "total": 9697, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Gelnica/582845/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Gelnica/582845/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Košický kraj', 'okres': 'Gelnica', 'obec': 'Margecany', 'katastralne_uzemia': [{'nazov': 'Margecany', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'IBV Pod Horou', 'nazov_lokality_norm': 'Pod Horou'}
+data: {'kraj': 'Košický kraj', 'okres': 'Gelnica', 'obec': 'Margecany', 'katastralne_uzemia': [{'nazov': 'Margecany', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'IBV Pod Horou', 'nazov_lokality_norm': 'Pod Horou'}
+ku_name:Margecany obec:Margecany okres:Gelnica kraj:Košický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: gelnica norm_obec: margecany norm_ku: margecany
+_get_nationalCadastralZoningReferences() found_ids: {'836044'}
+nationalCadastralZoningReferences: ['836044']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.28 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+Fallback to OBEC: Margecany
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: gelnica norm_obec: margecany norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'836052', '836044'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.27 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.34 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Pod Horou
+get_geometry_of_a_geoname nazov_lokality: Pod Horou
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Horou, Margecany, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Horou, Gelnica, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Horou, Košický kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Horou, Slovensko
+response: <Response [200]>
+normalized: {'lat': 48.8927968, 'lon': 21.0140176, 'formatted_address': '055 01 Margecany, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** 01 Margecany, Slovakia
+response: <Response [200]>
+gdf_geoname: None
+geoname_query: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582845 ---
+  download_and_text   :   6.66 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :   9.31 s
+  gis_processing      :   2.98 s
+  CELKOVÝ ČAS         :  18.94 s
+------------------------------------------
+Dokument 582845 bol úspešne spracovaný.

@@ -1,0 +1,164 @@
+{
+  "cislo_konania_spisu": "OU-NM-OSZP-2026/019949-003",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-14",
+  "datum_zverejnenia": "2026-12-14",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "najneskôr na ústnom pojednávaní dňa 12. 01. 2027 o 09. 00 hod."
+  },
+  "ziadatel_navrhovatel": "Združenie obcí ČOV Hrádok",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Nové Mesto nad Váhom",
+    "obec": "Hrádok",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Hrádok",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "946/115",
+              "946/116",
+              "946/117",
+              "946/118",
+              "946/119",
+              "946/120",
+              "946/121",
+              "946/122",
+              "946/123"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "10026"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Považany",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1283/10",
+              "185/304"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Hôrka nad Váhom",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "409/1"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Nová Ves nad Váhom",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "721/4"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Beckovská Vieska",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "270/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "ČOV Hrádok",
+    "nazov_lokality_norm": "ČOV Hrádok"
+  },
+  "typ_dokumentu": "Verejná vyhláška – Oznámenie o začatí vodoprávneho konania a nariadenie ústneho pojednávania",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rekonštrukcia a intenzifikácia ČOV",
+    "rekonštrukcia združeného objektu čistenia",
+    "výstavba nitrifikačných a dosadzovacích nádrží",
+    "terciálne dočistenie",
+    "odber podzemných vôd zo studne úžitkovej vody",
+    "vypúšťanie prečistených splaškových odpadových vôd do vodného toku rieky Váh",
+    "vypúšťanie vôd z povrchového odtoku do podzemných vôd (vsakovacie bloky)",
+    "oplotenie",
+    "prístupová komunikácia",
+    "NN prípojka"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 26 ods. 1",
+        "§ 21 ods. 1 písm. b)",
+        "§ 21 ods. 1 písm. c)",
+        "§ 21 ods. 1 písm. d)",
+        "§ 61 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 60",
+        "§ 61 ods. 1",
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18 ods. 1",
+        "§ 32 ods. 1",
+        "§ 33 ods. 1",
+        "§ 33 ods. 2"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Vodoprávne konanie na žiadosť Združenia obcí ČOV Hrádok o rekonštrukciu a intenzifikáciu ČOV Hrádok, vrátane vypúšťania prečistených odpadových vôd do rieky Váh, odberu podzemnej vody zo studne a vsakovania dažďových vôd. Dotknuté sú katastrálne územia Hrádok, Považany, Hôrka nad Váhom, Nová Ves nad Váhom a Beckovská Vieska. Dokument neuvádza, že by zasahoval chránené územie; ústne pojednávanie je nariadené na 12. 01. 2027.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

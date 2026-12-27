@@ -1,0 +1,198 @@
+Kraj: Bratislavský kraj
+Okres: Malacky
+
+OCR_accurracy: HIGH
+
+# OKRESNÝ ÚRAD MALACKY
+
+**ODBOR STAROSTLIVOSTI O ŽIVOTNÉ PROSTREDIE**
+Záhorácka 2942, 901 26 Malacky
+
+**Číslo spisu:** OU-MA-OSZP-2026/038051-005
+**Malacky:** 15. 12. 2026
+
+## Rozhodnutie
+
+**Povolenie na uskutočnenie vodnej stavby**
+
+### Výrok
+
+Okresný úrad Malacky, ako orgán štátnej správy starostlivosti o životné prostredie v zmysle §5, ods.1, zákona č. 525/2003 Z.z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, ako príslušný orgán štátnej vodnej správy podľa § 61 zákona č. 364/2004 Z.z. o vodách a o zmene zákona č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov (vodný zákon) a ako špeciálny stavebný úrad v zmysle § 16 ods. 1 Stavebného zákona č. 25/2025 Z.z. a o zmene a doplnení niektorých zákonov (stavebný zákon), v súlade s § 46 a 47 zákona č. 71/1967 Zb. o správnom konaní v znení neskorších predpisov, rozhodujúc podľa § 60 Stavebného zákona v spojení s § 14 vyhlášky č. 60/2025 Z. z. o štruktúre a prevádzke informačného systému územného plánovania a výstavby, o obsahu podaní a obsahu a rozsahu dokumentácie stavby (ďalej len „vyhláška č. 60/2025 Z. z.“) vydáva
+
+**rozhodnutie o stavebnom zámere**
+
+a tým udeľuje:
+
+**povolenie na uskutočnenie vodnej stavby podľa § 26 ods.1 vodného zákona**
+
+**ID stavby:** 266C42
+
+**Názov stavby:** „Mariánska, Stupava, Siete technického vybavenia územia“
+
+**V členení:** SO 302 – Areálová kanalizačná prípojka
+
+**Miesto stavby:** parc. č. reg. „C“ 835/19, 835/23, 324/11, 324/20, 324/21, 895/2, reg. „E“ 895, k. ú. Stupava a Mást
+
+**Stavebník:** Ing. Karel Baják a Ing. Jarmila Bajáková, Haanova 11, 851 04 Bratislava, Mgr. Róbert Packa a Ing. Veronika Packová, Námestie Hraničiarov 5, 851 03 Bratislava, RNDr. Miroslav Ješkovský, PhD. a Mgr. Stanislava Ješková, Jána Poničana 83, 841 08 Bratislava, IMMOCON 4 s.r.o., IMMOCON 3 s.r.o., IMMOCON 2 s.r.o., IMMOCON 1 s.r.o., Na Hrebienku 40, 811 02 Bratislava, Ing. Ján Paulech a MUDr. Mária Paulechová, Čerencová 10, 841 06 Bratislava, Ing. Jozef Olej, Veterná 4, 811 03 Bratislava a MUDr. Mária Olejová, Kremncová 17, 841 07 Bratislava, Pollákova Margita, Vinohradská 23, 900 31 Stupava, Stellaria, spol. s r.o., Karpatské nám. 10A, 831 06 Bratislava, Marianska BD1 s.r.o., Doležalova 15C, 821 04 Bratislava, Ing. Júlia Gregáňová, Bezručova 21, 900 31 Stupava, Elizabeta Kamenská, Bezručova 21, 900 31 Stupava, Ing. Pavol Kubas a Mgr. Katarína Kubasová, Bezručova 21, 900 31 Stupava, Marek Lenner a Veronika Lennerová, Drotárska cesta 62, 811 02 Bratislava, Jana Klasová, Bratislavská 4, 841 06 Bratislava, Ivan Kollárik, Tylova 27, 831 06 Bratislava, Ľubomír Sabo, Medená 15, 811 02 Bratislava, MUDr. Zuzana Sabo Glatzová, Medená 15, 811 2 Bratislava, JUDr. Radoslav Kačur, Pribišova 12, 841 05 Bratislava
+
+**V zastúpení:** Skvelé domy s.r.o., Karpatské námestie 10A, 831 06 Bratislava
+
+**Účel stavby:** Odvedenie odpadových splaškových vôd do verejnej splaškovej kanalizácie.
+
+**Projektant:** Atelier Domova spol. s r.o.
+**PD:** 07/2026
+
+### Zoznam účastníkov konania
+
+Doručuje sa verejnou vyhláškou týmto účastníkom konania:
+
+1. Vlastníci dotknutých pozemkov: parc. č.: reg. „C“ 835/19, 835/23, 324/11, 324/20, 324/21, 895/2, reg. „E“ 895 (k. ú. Stupava, Mást)
+2. Vlastníci susedných pozemkov k pozemkom: parc. č. reg. „C“ 835/19, 835/23, 324/11, 324/20, 324/21, 895/2, reg. „E“ 895 (k. ú. Stupava, Mást)
+3. Skvelé domy s.r.o., Karpatské námestie 10A, 831 06 Bratislava – za stavebníkov
+4. Atelier Domova spol. s r.o., – projektant
+5. Mesto Stupava, Hlavná 1/24, 900 31 Stupava
+6. Ing. Branislav Puk, Lipová 100, 900 33 Marianka
+7. Petra Puková, Lipová 100, Marianka
+8. Katarína Dumarey, Suchá nad Parnou č. 307, 919 01, Marek Valachovič, SNP 35, 900 31 Stupava
+9. Marek Valachovič, SNP 35, 900 31 Stupava
+
+### Podrobné údaje o stavbe
+
+**Objekt SO 301 Areálová kanalizačná prípojka**
+Bude slúžiť na prívod vody do lokality.
+
+Tlaková kanalizácia
+- Vetva K1 - HDPE DN 50 – 201,0 m
+- Vetva K2 – HDPE DN 40 – 113,5 m
+- Merná šachta 2000x1400x1800
+- Merný prietokomer DN50 – M1500
+
+Tlakové potrubie bude napojené na splaškovú kanalizáciu na ul. Mariánska cez ukľudňujúcu šachtu DN 1000 s upravenou kinetou.
+
+Kanalizácia bude napojená na kanalizáciu budovanú pre „Súbor rodinných domov – Mariánska“ Stupava.
+
+Jednotlivé čerpacie stanice pri nehnuteľnostiach budú riešené individuálne v rámci riešenia rodinných domov. Nie sú predmetom tohto rozhodnutia.
+
+### Údaje zo zisťovacieho konania
+
+Pre navrhovanú činnosť nebolo vedené zisťovacie konanie podľa zákona č. 24/2006 Z.z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+
+### Zoznam záväzných stanovísk a záväzných vyjadrení uplatnených v konaní
+
+Záväzné stanovisko mesta Stupava ROZ-4038/2026/21851-VAV zo dňa 23.07.2026.
+
+Stanovisko SPP a.s. č. TD/NS/0250/2026/Šč zo dňa 14.05.2026, ZD a.s. zo dňa 19.05.2026, OU MA OH č.j. OU-MA-OSZP-2026/031537-002 zo dňa 15.05.2026, OU MA OPaK č.j. OU-MA-OSZP-2026/031429-002 zo dňa 14.05.2026, BVS č. 013396/2026/BK zo dňa 25.05.2026, Orange Slovensko a.s. č. 3730022162 zo dňa 14.05.2026, SITEL s.r.o. č. 260529-1123 zo dňa 03.06.2026, Slovak Telekom č. VPD: 2226001548, KPUBA č. Z-PUSR-039388/2026 zo dňa 20.05.2026, VaK Stupava s.r.o. č. 165/2026 zo dňa 11.06.2026, RÚVZ č. RÚVZBA/OHŽPaZ/7158/15420/2026 zo dňa 06.05.2026.
+
+*OU-MA-OSZP-2026/038051-0059703/2026 (strana 1 / 12, 2 / 12)*
+
+---
+
+Na uskutočnenie stavby sa určujú tieto podmienky:
+
+# Stavba bude realizovaná podľa projektovej dokumentácie v stavebnom zámere následne s overeným projektom stavby.
+
+# Stavebník požiada o kolaudáciu stavby až po vybudovaní splaškovej kanalizácie na ktorú sa bude napájať.
+
+# Vydať kolaudačné osvedčenie bude možné až po vydaní kolaudačného rozhodnutia na stavbu verejnej splaškovej kanalizácie pre „Súbor rodinných domov – Mariánska“ Stupava.
+
+# Podľa § 60 ods. 1 písm. h) stavebného zákona stavebník má povinnosť oznámiť do 15 dní od uzatvorenia zmluvy obchodné meno zhotoviteľa stavby a meno a priezvisko stavbyvedúceho, ak zhotoviteľ stavby bude určený až po overení projektu stavby.
+
+# Podľa § 18 ods. 2 stavebného zákona rozhodnutie o stavebnom zámere je záväzné aj pre právnych nástupcov stavebníka a ostatných účastníkov konania.
+
+# Podľa § 26 ods. 2 stavebného zákona stavebník musí zabezpečiť zhotovenie stavby oprávneným zhotoviteľom, ak sám nemá oprávnenie na zhotovovanie stavieb.
+
+# Podľa § 27 ods. 2 stavebného zákona rozsah stavebných prác potrebných na zhotovenie stavby vyplýva z overeného projektu stavby. Ak sa na určité stavebné práce alebo na spôsob použitia stavebného výrobku vzťahujú bezpečnostné, požiarnobezpečnostné, hygienické alebo technické predpisy, technické špecifikácie, návody výrobcov stavebných výrobkov alebo všeobecne zaužívané pracovné postupy alebo technologické postupy, stavebné práce sa musia uskutočniť v súlade s nimi.
+
+# Podľa § 30 ods. 3 písm. a) stavebného zákona stavebník je povinný pred začatím stavebných prác oznámiť stavebnému úradu začatie uskutočňovania povolených stavebných prác a identifikačné údaje o osobe zhotoviteľa stavby.
+
+# Podľa § 30 ods. 3 písm. b) stavebného zákona stavebník je povinný pred začatím stavebných prác odovzdať zhotoviteľovi stavby overený projekt stavby, právoplatné rozhodnutie o stavebnom zámere a pozemky na zriadenie staveniska.
+
+# Podľa § 41 zákona stavebného zákona začatím stavby sa rozumie začatie uskutočňovania stavebných prác priamo súvisiacich so zhotovovaním stavby. Za začatie stavby sa nepovažuje uskutočňovanie prípravných prác, najmä ohradenie miesta stavby a zriadenie staveniska, vybavenie staveniska potrebným zariadením a vybavením, zabezpečenie prístupu a príjazdu na stavenisko, zabezpečenie prívodu vody a elektrickej energie na stavenisko, odstránenie porastov z miesta stavby, vykonanie skrývky humusového horizontu poľnohospodárskej pôdy a odvoz odpadu z miesta stavby a označenie stavby.
+
+# Pred začatím stavby je povinnosť označiť stavbu so základnými údajmi o stavbe (názov stavby, termín zahájenia a ukončenia prác stavebných prác, názov orgánu, ktorý stavbu povolil, číslo a dátum povolenia stavebného zámeru, číslo, dátum overovacej doložky projektu stavby a zhotoviteľa stavby) a umiestniť ju na viditeľnom mieste pri vstupe na stavenisko a ponechať ju tam do kolaudácie stavby.
+
+# Podľa § 42 ods. 1 stavebného zákona zhotovovať novú stavbu alebo prístavbu a uskutočňovať terénne úpravy možno až po ich vytýčení geodetom v teréne.
+
+# Podľa § 42 ods. 2 stavebného zákona vytýčenie priestorovej polohy stavby musí zodpovedať podmienkam vyplývajúcim z právoplatného rozhodnutia o stavebnom zámere a vytyčovaciemu výkresu priestorovej polohy stavby.
+
+# Podľa § 42 ods. 3 stavebného zákona vytýčenie jednotlivých častí stavby sa uskutoční podľa vytyčovacích výkresov vypracovaných na základe overeného projektu stavby. O vytýčení stavby a o vyznačení polohy vytýčených bodov v teréne vyhotoví geodet protokol o vytýčení a vytýčenie zaznamená v stavebnom denníku.
+
+# Podľa § 21 stavebného zákona výstavbu možno uskutočniť len v súlade so záväznou časťou územnoplánovacej dokumentácie a záujmami chránenými osobitnými predpismi, ktoré vyjadrujú záväznými stanoviskami dotknuté orgány. Záväzné stanovisko vydané v súlade s požiadavkami podľa odsekov 5 a 6 tohto ustanovenia zákona je záväzné.
+
+# Podľa § 32 ods. 1 stavebného zákona zhotoviteľ stavby zodpovedá stavebníkovi, že zhotovená stavba je v súlade so základnými požiadavkami na stavby, so stavebno technickými požiadavkami na výstavbu, s predpismi na úseku ochrany pred požiarmi, hygienickými a technickými predpismi a s overeným projektom stavby.
+
+# Podľa § 32 ods. 2 písm. b) stavebného zákona zhotoviteľ stavby je povinný zhotovovať stavbu v súlade s overeným projektom stavby a so zaužívanými pracovnými postupmi a technologickými postupmi.
+
+# Podľa § 32 ods. 2 písm. g) stavebného zákona zhotoviteľ stavby je povinný použiť na zabudovanie do stavby stavebné výrobky, ktoré sú podľa základných požiadaviek na stavby vhodné na zamýšľané použitie, a spôsobom určeným výrobcom.
+
+*OU-MA-OSZP-2026/038051-0059703/2026 (strana 3 / 12)*
+
+---
+
+Pri realizácii stavby dodržiavať príslušné ustanovenia vyhlášky MPSVaR SR č. 508/2009 Z.z. ktorou sa ustanovujú podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri práci s technickými zariadeniami tlakovými, zdvíhacími, elektrickými a plynovými a ktorou sa ustanovujú technické zariadenia, ktoré sa považujú za vyhradené technické zariadenia.
+
+# Podľa § 44 ods. 1 Stavebného zákona ak sa pri stavebných prácach nájde vec, ktorá môže mať pamiatkovú hodnotu, archeologický nález alebo osobitne chránená časť prírody, stavbyvedúci je povinný: bezodkladne zabezpečiť prerušenie stavebných prác, ktoré by mohli nález ohroziť, ohlásiť nález krajskému pamiatkovému úradu alebo orgánu ochrany prírody krajiny a riadiť sa ich pokynmi, vykonať opatrenia na ochranu nálezu do jeho odborného posúdenia, zaznamenať do stavebného denníka čas a okolnosti nálezu, čas jeho ohlásenia a opis vykonaných opatrení, oznámiť nález a vykonané opatrenia orgánu štátneho stavebného dohľadu.
+
+# Porealizačné zameranie skutočného vyhotovenia stavby a zrealizovaných inžinierskych sietí (pri podzemných sieťach technického vybavenia vykonaného ešte pred ich zakrytím) stavebník zabezpečí 1 krát v tlačovej forme potvrdenej oprávnenou osobou.
+
+# Pri zakladaní stavby sa musí dbať, aby sa neohrozila stabilita susedných stavieb a nezmenili základové pomery susedných pozemkov. Výkopy a skládky nesmú znemožňovať prístup alebo príjazd k susedným stavbám a pozemkom.
+
+# Pri styku s podzemnými i nadzemnými vedeniami (aj pri ochranných pásmach) treba ich polohu objasniť a podmienky ich ochrany zabezpečiť prostredníctvom správcov týchto zariadením.
+
+# Investor oznámi tunajšiemu úradu začiatok stavebných prác povoľovaných objektov.
+
+# Pred začatím zemných prác investor zabezpečí vytýčenie inžinierskych sietí dotknutých výstavbou.
+
+# Pri montážnych a zemných prácach vo výkopoch, treba dodržať bezpečnosť práce podľa príslušných noriem a dbať na ochranu zdravia ľudí a osôb na pracovisku.
+
+# Po ukončení prác treba upraviť terén dotknutý výstavbou a uviesť ho do pôvodného stavu.
+
+# Prerokovať s orgánom štátnej vodnej správy zmeny, ktoré by sa v priebehu stavby ukázali ako nutné riešenie alebo majetkovo – právne vzťahy vodoprávne prerokovanej dokumentácie.
+
+# Mesto Stupava:
+
+- Mesto upozorňuje stavebníkov na zmenu územnoplánovacej dokumentácie mesta Stupava. Dňa 18.06.2026 bolo schválené Všeobecne záväzné nariadenie mesta Stupava č. 4/2026, ktorý sa vyhlasuje záväzná časť Územného plánu mesta Stupava. Vlastníci pozemkov v dotknutom území môžu na stavbu rodinných domov alebo polyfunkčných objektov využiť lem tie časti pozemkov, ktoré sú súčasťou rozvojových funkčných plôch, a to za dodržania podmienok vyplývajúcich z regulácie pre tieto funkčné plochy v zmysle platnej územnoplánovacej dokumentácie mesta Stupava schválenej dňa 18.06.206. Zároveň je nutné akceptovať vyhradené funkčné plochy F24, ktoré oddeľujú jednotlivé rozvojové funkčné plochy tak, ako je znázornené v grafickej časti schváleného Územného plánu mesta Stupava. Pri návrhu riešenia výstavby v dotknutom území je nevyhnutné vytvárať izolačné pásy zelene oddeľujúce bývanie od zrealizovaných komunikácií.
+
+# SPP a.s. žiada:
+
+- Pred realizáciou zemných prác a/alebo pred začatím vykonávania iných činností je stavebník povinný požiadať SPP-D o vytýčenie existujúcich plynárenských zariadení prostredníctvom online formulára zverejneného na webovom sídle SPP-D www.spp-distribúcia.sk (časť E-služby).
+- V záujme predchádzania poškodenia plynárenských zariadení, ohrozeniu ich prevádzky a/alebo prevádzky distribučnej siete, SPP-D vykonáva vytyčovanie plynárenských zariadení do rozsahu 100 m bezplatne.
+- Stavebník je povinný oznámiť začatie prác v ochrannom pásme plynárenských zariadení prostredníctvom online formulára zverejneného na webovom sídle SPP-D www.spp-distribucia.sk (časť E-služby) najneskôr 3 pracovné dni pred zahájením plánovaných prác. V prípade neoznámenia začatia prác upozorňujeme, že SPP-D môže podať podnet na Slovenskú obchodnú inšpekciu (SOI), ktorá je oprávnená za porušenie povinnosti v ochrannom a/alebo bezpečnostnom pásme plynárenského zariadenia uložiť podľa ustanovení Zákona o energetike pokutu vo výške 300,-€ až 150 000,-€.
+- Stavebník je povinný zabezpečiť prístupnosť plynárenských zariadení počas realizácie činností z dôvodu potreby prevádzkovania plynárenských zariadení najmä výkonu kontroly prevádzky, údržby a výkonu odborných prehliadok a odborných skúšok opráv, rekonštrukcie (obnovy) plynárenských zariadení.
+- Stavebník je povinný umožniť zástupcovi SPP-D vstup na stavenisko a výkon kontroly realizácie činností v ochrannom pásme plynárenských zariadení.
+- Stavebník je povinný realizovať zemné práce vo vzdialenosti menšej ako 1,00 m na každú stranu od obrysu nízkotlakového (ďalej ako NTL) plynovodu a stredotlakového (ďalej ako STL) plynovodu a vo vzdialenosti menšej
+
+*OU-MA-OSZP-2026/038051-0059703/2026 (strana 4 / 12)*
+
+---
+
+ako 1,50 m od obrysu vysokotlakého (ďalej ako, VTL) plynovodu, až po predchádzajúcom vytýčení týchto plynárenských zariadení, a to výhradne ručne, bez použitia strojových mechanizmov, so zvýšenou opatrnosťou, za dodržania STN 73 3050, a to pokiaľ sa jedná o výkopové, ako aj bezvýkopové technológie.
+- V prípade, ak zemné práce vo vzdialenosti menšej ako 1,00 m na každú stranu od obrysu NTL plynovodu a STL plynovodu nie je možné realizovať výhradne ručne alebo bezvýkopovou metódou s ručne kopanými kontrolnými sondami, stavebník je povinný predložiť SPP-D realizačnú projektovú dokumentáciu a vopred požiadať o stanovenie podmienok na vykonávanie takýchto prác.
+- Vykonávanie zemných prác bezvýkopovou metódou bez ručne kopaných kontrolných sond vo vzdialenosti menšej ako 1,50 m od obrysu VTL plynovodu je zakázané.
+- Ak pri zemných prácach dôjde k odkrytiu plynárenského zariadenia, stavebník je povinný kontaktovať pred zasypaním výkopu zástupcu SPP-D (p. Ondrej Zurbola, email: ondrej.zurbola@spp-distribucia.sk) na vykonanie kontroly stavu obnaženého plynárenského zariadenia, podsypu a obsypu plynovodu a uloženia výstražnej fólie; výsledok kontroly bude zaznamenaný do stavebného denníka.
+- Prístup k akýmkoľvek technologickým zariadeniam SPP-D nie je povolený a manipulácia s nimi je prísne zakázaná, pokiaľ sa na tieto práce nevzťahuje vydané povolenie SPP-D.
+- Stavebník je povinný zabezpečiť odkryté plynovody, káble, ostatné inžinierske siete počas celej doby ich odkrytia proti poškodeniu.
+- Stavebník nesmie bez súhlasu SPP-D nad trasou plynovodu realizovať také terénne úpravy, ktoré by zmenili jeho doterajšie krytie a hĺbku uloženia, v prípade zmeny úrovne terénu požadujeme všetky zariadenia a poklopy plynárenských zariadení osadiť do novej úrovne terénu.
+- Každé poškodenie zariadenia SPP-D, vrátane poškodenia izolácie potrubia, musí byť ihneď ohlásené SPP-D na tel. č.: 0850 111 727, nedodržanie tejto povinnosti môže viesť k vážnemu ohrozeniu zdravia, života a majetku verejnosti.
+- Stavebník je povinný pri realizácii stavby dodržiavať ustanovenia Zákona o energetike, Stavebného zákona a iných všeobecne záväzných právnych predpisov, ako aj podmienky uvedené v Zápise z vytýčenia plynárenských zariadení a taktiež ustanovenia Technických pravidiel pre plyn (TPP) najmä STN 73 6005, 73 3080, TPP 906 01, 700 02.
+- Stavebník je povinný rešpektovať a zohľadniť existenciu plynárenských zariadení a/alebo ich ochranných a/alebo bezpečnostných pásiem.
+- Stavebník je povinný pri súbehu a križovaní navrhovaných vedení s existujúcimi plynárenskými zariadeniami dodržať minimálne odstupové vzdialenosti v zmysle STN 73 6005 a TPP 906 01.
+- V zmysle § 79 Zákona o energetike stavebník nesmie bez súhlasu prevádzkovateľa distribučnej siete v ochrannom pásme plynárenských zariadení vykonávať činnosti ako ani umiestňovať stavby, kontrolné šachty, trvalé porasty a pod.
+- V zmysle § 80 Zákona o energetike stavebník nesmie bez súhlasu prevádzkovateľa distribučnej siete v bezpečnostnom pásme plynárenských zariadení umiestňovať stavby.
+- Je potrebné dbať hlavne na križovanie a súbeh s distribučným plynovodom – ochranné a bezpečnostné pásma (hlavne TPP 906 01).
+- Nepožaduje sa doložka súladu s projektom stavby.
+- Pred podaním návrhu na kolaudáciu stavby požadujeme predložiť Žiadosť o vyjadrenie dotknutej právnickej osoby ku kolaudácii stavby, ktorej prílohou musí byť:
+  - kópia „Oznámenia o začatí prác v ochrannom pásme plynárenských zariadení“, ktoré stavebník doručil SPP-D (viď. Ods. 3 Všeobecných podmienok).
+  - „Kópia rozhodnutia o stavebnom zámere“, pričom na základe tejto žiadosti a predložených dokladov SSPPD vydá záväzné vyjadrenie ku kolaudácií stavby.
+
+# ZD a.s. žiada:
+
+- Ak je pre pripojenie stavby potrebné rozšírenie distribučnej sústavy, stavebníkom stavebných objektov, ktoré majú byť súčasťou distribučnej sústavy, musí byť spoločnosť Západoslovenská distribučná. Spoločnosť Západoslovenská distribučná vystaví žiadateľovi splnomocnenie na zastupovanie v osobitnom konaní, ktorého predmetom je povoľovanie výstavby stavieb distribučnej sústavy.
+- Ak je súčasťou posudzovanej projektovej dokumentácie aj zariadenie na výrobu elektriny, toto vyjadrenie nenahrádza vyjadrenie k možnosti pripojenia zariadenia na výrobu elektriny.
+- Ak je súčasťou posudzovanej projektovej dokumentácie preložka elektrického vedenia alebo elektroenergetického zariadenia distribučnej sústavy, projektová dokumentácia musí byť vyhotovená v súlade so zmluvou o vykonaní preložky, ktorú stavebník uzatvorí so ZSD.
+- V záujmovej oblasti dotknutej stavbou a prácami súvisiacimi so stavbou sa nachádzajú káblové distribučné vedenia VN a ich ochranné pásma v majetku a správe ZSD.
+- Trasovanie líniových sietí, prípojok a komunikácií je v ochrannom pásme existujúcich distribučných VN káblových rozvodov. V rámci projektu stavby zapracovať do výkresov geodetické zameranie existujúcej trasy NN káblových
+
+*OU-MA-OSZP-2026/038051-0059703/2026 (strana 5 / 12)*
+
+Originál tohto dokumentu obsahuje ďalších 8 strán, ktoré ale neboli prevedené do textu.

@@ -1,0 +1,229 @@
+{
+  "cislo_konania_spisu": "OU-SC-OSZP-2026/025910-005",
+  "cislo_rozhodnutia": "OU-SC-OSZP/2026/025910/G-62/Be",
+  "datum_dokumentu": "2026-12-14",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu je prípustné odvolanie do 15 dní odo dňa jeho doručenia prostredníctvom tunajšieho úradu."
+  },
+  "ziadatel_navrhovatel": "BIO PLODINY DRUŽSTVO",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Senec",
+    "obec": "Senec",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Senec",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "260",
+              "274",
+              "273",
+              "268",
+              "167",
+              "168",
+              "233",
+              "152",
+              "149",
+              "310",
+              "318",
+              "326",
+              "142",
+              "163",
+              "264",
+              "153",
+              "154",
+              "155",
+              "303",
+              "304",
+              "309",
+              "320",
+              "319",
+              "324",
+              "315",
+              "317",
+              "314",
+              "300",
+              "301",
+              "139"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "RZ Hlboké jazero II",
+    "nazov_lokality_norm": "Hlboké jazero"
+  },
+  "typ_dokumentu": "Rozhodnutie o povolení vodnej stavby (stavebné povolenie)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE",
+    "VYSTAVBA_V_PRIRODE"
+  ],
+  "typ_zasahu": [
+    "predĺženie verejného vodovodu DN 100",
+    "splašková kanalizácia DN 300",
+    "vodovodné prípojky",
+    "kanalizačné prípojky",
+    "výstavba komunikácií a spevnených plôch",
+    "trvalé odňatie poľnohospodárskej pôdy"
+  ],
+  "rozsah_zasahu": "vodovod DN 100 spolu 271,7 m, splašková kanalizácia DN 300 v dĺžke 112,9 m, vodovodné a kanalizačné prípojky (14 ks každého typu)",
+  "typ_uzemia": [
+    "1. stupeň ochrany"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 26 ods. 1",
+        "§ 26 ods. 8",
+        "§ 26 ods. 9",
+        "§ 61 písm. c)",
+        "§ 73 ods. 1",
+        "§ 73 ods. 4",
+        "§ 73 ods. 6",
+        "§ 73 ods. 9",
+        "§ 21",
+        "§ 37",
+        "§ 52"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 66 ods. 1",
+        "§ 61 ods. 1",
+        "§ 61 ods. 2",
+        "§ 61 ods. 4",
+        "§ 67 ods. 2",
+        "§ 69 ods. 2",
+        "§ 43i ods. 3 písm. b)",
+        "§ 120a",
+        "§ 140a ods. 1 písm. c)",
+        "§ 140b"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 24",
+        "§ 26 ods. 2",
+        "§ 46",
+        "§ 47",
+        "§ 53",
+        "§ 54 ods. 1",
+        "§ 54 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 9 ods. 3",
+        "§ 47 ods. 1",
+        "§ 47 ods. 2",
+        "§ 3 ods. 3",
+        "§ 3 ods. 4",
+        "§ 3 ods. 5",
+        "§ 4 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane a využívaní poľnohospodárskej pôdy",
+      "cislo": "220/2004 Z.z. (v znení zákona 57/2013 Z.z.)",
+      "paragrafy": [
+        "§ 12",
+        "§ 17 ods. 1",
+        "§ 17 ods. 6",
+        "§ 17 ods. 7",
+        "§ 17 ods. 8",
+        "§ 17 ods. 10"
+      ]
+    },
+    {
+      "nazov": "Zákon o odpadoch",
+      "cislo": "79/2015 Z.z.",
+      "paragrafy": [
+        "§ 3 ods. 19",
+        "§ 6",
+        "§ 14",
+        "§ 77 ods. 3 písm. e)",
+        "§ 77 ods. 3 písm. f)",
+        "§ 97 ods. 1 písm. s)",
+        "§ 97 ods. 1 písm. u)",
+        "§ 99 ods. 1 písm. b)",
+        "§ 99 ods. 2",
+        "§ 104 ods. 1 písm. d)",
+        "§ 108 ods. 1 písm. m)"
+      ]
+    },
+    {
+      "nazov": "Zákon o verejných vodovodoch a verejných kanalizáciách",
+      "cislo": "442/2002 Z.z.",
+      "paragrafy": [
+        "§ 17 ods. 2 písm. i)",
+        "§ 18 ods. 2 písm. i)",
+        "§ 19 ods. 2",
+        "§ 22 ods. 1",
+        "§ 23 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": "251/2012 Z.z.",
+      "paragrafy": [
+        "§ 43",
+        "§ 79",
+        "§ 80"
+      ]
+    },
+    {
+      "nazov": "Zákon o elektronických komunikáciách",
+      "cislo": "452/2021 Z.z.",
+      "paragrafy": [
+        "§ 23",
+        "§ 108"
+      ]
+    },
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z.z.",
+      "paragrafy": [
+        "§ 38 ods. 4",
+        "§ 38 ods. 6",
+        "§ 38 ods. 12"
+      ]
+    },
+    {
+      "nazov": "Zákon o verejnom zdraví",
+      "cislo": "355/2007 Z.z.",
+      "paragrafy": [
+        "§ 13 ods. 3 písm. b)",
+        "§ 18"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z.z.",
+      "paragrafy": [
+        "položka 60 písm. g)"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Senec vydal stavebné povolenie na vodnú stavbu „RZ Hlboké jazero II“ pre investora BIO PLODINY DRUŽSTVO, ktorá zahŕňa predĺženie verejného vodovodu DN 100 (271,7 m), splaškovú kanalizáciu DN 300 (112,9 m) a vodovodné a kanalizačné prípojky na parcelách v k. ú. Senec. Stavba sa uskutoční v zastavanom území mesta Senec, pričom dokument uvádza, že sa realizuje v území s 1. stupňom ochrany prírody. Ide o rozhodnutie, proti ktorému je možné podať odvolanie do 15 dní od doručenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

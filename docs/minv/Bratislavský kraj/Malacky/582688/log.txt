@@ -195,3 +195,70 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 18:59:34] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Malacky/582688'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Malacky/582688/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Malacky/582688/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0057313}
+LLM_tokens: {"input": 23438, "output": 6775, "total": 30213, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Malacky/582688/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Malacky/582688/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Bratislavský kraj', 'okres': 'Malacky', 'obec': 'Plavecký Mikuláš', 'katastralne_uzemia': [{'nazov': 'Plavecký Mikuláš', 'parcely': [{'typ': 'C', 'cisla': ['4665/3', '700/26', '700/113', '700/286', '700/25', '700/...', '704/1', '704/3', '704/4', '704/17', '2/1', '5849', '5854', '2976/1', '2976/4', '2971', '3100/1', '3100/11', '3100/18', '57', '213/3', '375', '3060/1', '3060/2', '3040/3', '22']}, {'typ': 'E', 'cisla': ['3203', '2974', '2970', '2979/1', '4728', '4475', '4476', '5084', '5062/2', '4740', '3193', '3077', '3076', '3073', '3072', '3069', '3057/1', '3056/2', '3054', '3053', '3050', '3048', '3045', '3044', '3041/2', '3041/1', '3036', '302']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'ČOV a splašková kanalizácia v obci Plavecký Mikuláš', 'nazov_lokality_norm': 'Plavecký Mikuláš'}
+data: {'kraj': 'Bratislavský kraj', 'okres': 'Malacky', 'obec': 'Plavecký Mikuláš', 'katastralne_uzemia': [{'nazov': 'Plavecký Mikuláš', 'parcely': [{'typ': 'C', 'cisla': ['4665/3', '700/26', '700/113', '700/286', '700/25', '700/...', '704/1', '704/3', '704/4', '704/17', '2/1', '5849', '5854', '2976/1', '2976/4', '2971', '3100/1', '3100/11', '3100/18', '57', '213/3', '375', '3060/1', '3060/2', '3040/3', '22']}, {'typ': 'E', 'cisla': ['3203', '2974', '2970', '2979/1', '4728', '4475', '4476', '5084', '5062/2', '4740', '3193', '3077', '3076', '3073', '3072', '3069', '3057/1', '3056/2', '3054', '3053', '3050', '3048', '3045', '3044', '3041/2', '3041/1', '3036', '302']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'ČOV a splašková kanalizácia v obci Plavecký Mikuláš', 'nazov_lokality_norm': 'Plavecký Mikuláš'}
+ku_name:Plavecký Mikuláš obec:Plavecký Mikuláš okres:Malacky kraj:Bratislavský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: bratislavsky norm_okres: malacky norm_obec: plavecky mikulas norm_ku: plavecky milas
+Fuzzy match found: 'Plavecký Mikuláš' -> 'Plavecký Mikuláš' (ID: 846791)
+nationalCadastralZoningReferences: ['846791']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.25 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['4665/3', '700/26', '700/113', '700/286', '700/25', '700/...', '704/1', '704/3', '704/4', '704/17', '2/1', '5849', '5854', '2976/1', '2976/4', '2971', '3100/1', '3100/11', '3100/18', '57', '213/3', '375', '3060/1', '3060/2', '3040/3', '22']}' v KU 'Plavecký Mikuláš' sa nenašli dáta.
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp_uo/ogc/features/v1/collections/CP.CadastralParcelUO/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.26 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'E', 'cisla': ['3203', '2974', '2970', '2979/1', '4728', '4475', '4476', '5084', '5062/2', '4740', '3193', '3077', '3076', '3073', '3072', '3069', '3057/1', '3056/2', '3054', '3053', '3050', '3048', '3045', '3044', '3041/2', '3041/1', '3036', '302']}' v KU 'Plavecký Mikuláš' sa nenašli dáta.
+Fallback to OBEC: Plavecký Mikuláš
+_get_nationalCadastralZoningReferences() norm_kraj: bratislavsky norm_okres: malacky norm_obec: plavecky mikulas norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'846791'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.27 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Plavecký Mikuláš
+get_geometry_of_a_geoname nazov_lokality: Plavecký Mikuláš
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Mikuláš, Plavecký Mikuláš, Slovensko
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((17.24867 48.51826, 17.24882 48.518, ...  ...  Plavecký Mikuláš, okres Malacky, Bratislavský ...
+
+[1 rows x 11 columns]
+geoname_query: Plavecký Mikuláš, Plavecký Mikuláš, Slovensko
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((17.24867 48.51826, 17.24882 48.518, ...  ...  Plavecký Mikuláš, okres Malacky, Bratislavský ...
+
+[1 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Malacky/582688/gis.geojson...
+Intersections with protected areas...
+Found 29 intersecting parcels with '5st_konsUEV'.
+Found 2 intersecting parcels with 'UEV'.
+Found 6 intersecting parcels with 'MCHU'.
+Found 1 intersecting parcels with 'CHVU'.
+intersections: {'5st_konsUEV': [{'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NAZOV_UEV': 'Biele hory', 'KOD_UEV': 'SKUEV0267'}], 'UEV': [{'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NATIONALSI': 'SKUEV0267', 'SITETITLE_': 'Biele hory'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NATIONALSI': 'SKUEV0163', 'SITETITLE_': 'Rudava'}], 'MCHU': [{'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NATIONALSI': '1015', 'SITETITLE_': 'PR Čierna skala'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NATIONALSI': '1147', 'SITETITLE_': 'PP Deravá skala'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NATIONALSI': '84', 'SITETITLE_': 'NPR Kršlenica'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NATIONALSI': '886', 'SITETITLE_': 'PP Bukovina'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NATIONALSI': '114', 'SITETITLE_': 'PR Nové pole'}, {'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NATIONALSI': '1193', 'SITETITLE_': 'CHA Rudava'}], 'CHVU': [{'parcel_label': 'Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko', 'NATIONALSI': 'SKCHVU014', 'SITETITLE_': 'Malé Karpaty'}]}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Malacky/582688/analysis.json...
+
+--- Časy spracovania dokumentu 582688 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  24.03 s
+  gis_processing      :   1.17 s
+  CELKOVÝ ČAS         :  25.20 s
+------------------------------------------
+Dokument 582688 bol úspešne spracovaný.

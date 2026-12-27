@@ -1,0 +1,168 @@
+{
+  "cislo_konania_spisu": "OU-RA-OSZP-2026/001258-004",
+  "cislo_rozhodnutia": "OU-RA-OSZP-2026/001258-0007371/2026",
+  "datum_dokumentu": "2026-12-11",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "najneskôr do 9 dní odo dňa doručenia tohto oznámenia (oznámenie č. OU-RA-OSZP-2026/001258-002 zo dňa 11. 11. 2026); proti rozhodnutiu možno podať odvolanie v lehote 15 dní odo dňa oznámenia rozhodnutia"
+  },
+  "ziadatel_navrhovatel": "Mesto Tornaľa",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Revúca",
+    "obec": "Tornaľa",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Tornaľa",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2280",
+              "2279",
+              "2277",
+              "2276",
+              "2274",
+              "2273",
+              "2275",
+              "2282",
+              "2284",
+              "2283",
+              "2288",
+              "2290",
+              "2264",
+              "2259/1",
+              "2292",
+              "2291"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "451/3",
+              "451/2",
+              "451/6",
+              "451/5",
+              "451/9",
+              "451/10",
+              "451/13",
+              "451/12",
+              "21/3",
+              "24/3",
+              "24/2",
+              "452/5",
+              "452/10",
+              "452/16",
+              "557/1",
+              "1/2",
+              "734",
+              "452/18",
+              "557/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "ulice Hviezdoslavova, Tomášikova, Bottova, Závodná, Roľnícka",
+    "nazov_lokality_norm": "Hviezdoslavova, Tornaľa"
+  },
+  "typ_dokumentu": "Rozhodnutie o predĺžení platnosti stavebného povolenia a o zmene lehoty na dokončenie vodnej stavby",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "vodovod",
+    "vodná stavba",
+    "predĺženie platnosti stavebného povolenia",
+    "zmena lehoty na dokončenie vodnej stavby"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 33 ods. 2",
+        "§ 53",
+        "§ 54 ods. 1",
+        "§ 54 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 3 ods. 1 písm. e)"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61 písm. a)",
+        "§ 61 písm. c)",
+        "§ 73",
+        "§ 73 ods. 5",
+        "§ 26",
+        "§ 26 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon (zákon o územnom plánovaní a stavebnom poriadku)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 61 ods. 2",
+        "§ 62",
+        "§ 63",
+        "§ 67 ods. 2",
+        "§ 68 ods. 1",
+        "§ 68 ods. 2",
+        "§ 69",
+        "§ 70",
+        "§ 120",
+        "§ 140b"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 84 ods. 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": [
+        "§ 4 ods. 1 písm. a)"
+      ]
+    },
+    {
+      "nazov": "Zákon o verejných vodovodoch a verejných kanalizáciách",
+      "cislo": "442/2002 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o regulácii v sieťových odvetviach",
+      "cislo": "276/2001 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Revúca rozhodol o predĺžení platnosti stavebného povolenia na vodovod v uliciach Hviezdoslavova, Tomášikova, Bottova, Závodná a Roľnícka v Tornali do 20.02.2029 a o zmene lehoty na dokončenie stavby do 31.12.2030 pre Mesto Tornaľa. Zásah sa týka pozemkov v katastrálnom území Tornaľa v zastavanom území mesta, pričom dokument neuvádza rozsah prác. Dokument nespomína, či stavba zasahuje chránené územie."
+}

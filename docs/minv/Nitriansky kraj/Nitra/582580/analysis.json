@@ -1,0 +1,82 @@
+{
+  "cislo_konania_spisu": "OU-NR-OSŽP3-2026/064555",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-17",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "SPP – distribúcia, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Nitra",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Mlynárce",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "221/175",
+              "216/200",
+              "216/100",
+              "600",
+              "5213/100",
+              "206/1",
+              "321/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o výrube stromov mimo správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "výrub drevín (stromy a kry)",
+    "výrub krovitého porastu"
+  ],
+  "rozsah_zasahu": "6 ks topoľ, 1 ks orech, 3 ks čerešňa a 260 m2 súvislý krovitý porast",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 47 ods. 8 písm. a) až c)",
+        "§ 81 ods. 2 písm. m)"
+      ]
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": "251/2012 Z.z.",
+      "paragrafy": [
+        "§ 64 ods. 6 písm. a)",
+        "§ 11 ods. 16 písm. d)",
+        "§ 11 ods. 1 písm. b)",
+        "§ 79 ods. 1 a 6"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Spoločnosť SPP – distribúcia, a.s. oznámila výrub 6 ks topoľov, 1 ks orecha, 3 ks čerešní a 260 m2 súvislého krovitého porastu v katastrálnom území Mlynárce v okrese Nitra, odôvodnený energetickým zákonom. Dokument neuvádza, či ide o chránené územie, a správne konanie sa podľa neho nevzťahuje."
+}

@@ -1,7 +1,12 @@
 [
   {
-    "date": "2026-12-15 13:38:02",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582243 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=31&odbor=10&sekcia=uradna-tabula&subor=582243): Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Liptovský Mikuláš/582243/orig.bin"
+    "date": "2026-12-27 19:32:04",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['1072/5', '1072/23', '1072/131', '1072/132', '1072/133', '1072/134', '1072/135', '1072/136', '1072/137', '1072/138', '1072/139', '1072/140', '1072/141', '1072/142', '1072/143', '1072/144', '1072/145', '1072/146']}' v KU 'Liptovská Ondrašová' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:32:04",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
   }
 ]

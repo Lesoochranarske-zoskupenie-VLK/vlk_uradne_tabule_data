@@ -1,0 +1,154 @@
+{
+  "cislo_konania_spisu": "OU-ZH-OSZP-2026/017869",
+  "cislo_rozhodnutia": "OU-ZH-OSZP-2026/017869-0058944/2026",
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Pôvodná lehota v oznámení o začatí konania: najneskôr do 8 dní od prevzatia oznámenia (už uplynula). Pre toto rozhodnutie: odvolanie v lehote 15 dní odo dňa doručenia rozhodnutia."
+  },
+  "ziadatel_navrhovatel": "Stredoslovenská vodárenská spoločnosť, a.s., Banská Bystrica (IČO 36 056 006)",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Žiar nad Hronom",
+    "obec": "Kremnica",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Kremnica",
+        "parcely": []
+      },
+      {
+        "nazov": "Horná Ves",
+        "parcely": []
+      },
+      {
+        "nazov": "Dolná Ves",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Kremnica - kanalizácia a ČOV",
+    "nazov_lokality_norm": "Kremnica"
+  },
+  "typ_dokumentu": "Rozhodnutie o zmene stavebného vodoprávneho rozhodnutia",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "kanalizácia",
+    "čistiareň odpadových vôd (ČOV)",
+    "vodné stavby",
+    "predĺženie termínu ukončenia stavby"
+  ],
+  "rozsah_zasahu": "Predĺženie predpokladaného termínu ukončenia stavby z 31.12.2026 na 31.12.2029; dĺžka ani výmera stavby nie sú v dokumente uvedené.",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "26",
+        "61",
+        "73"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "61",
+        "68",
+        "120"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "18",
+        "26",
+        "46",
+        "47",
+        "53",
+        "54"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "5"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": [
+        "60a"
+      ]
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Žiar nad Hronom rozhodol o predĺžení termínu ukončenia vodných stavieb v rámci stavby „Kremnica - kanalizácia a ČOV“ (žiadateľ StVS, a.s.) z 31.12.2026 na 31.12.2029 v k.ú. Kremnica, Horná Ves a Dolná Ves. Ide o zmenu už povoleného vodoprávneho rozhodnutia bez nového rozsahu zásahu, pričom dokument nespomína žiadne chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko",
+          "NAZOV_UEV": "Horná skala",
+          "KOD_UEV": "SKUEV0858"
+        },
+        {
+          "parcel_label": "Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko",
+          "NAZOV_UEV": "Horná skala",
+          "KOD_UEV": "SKUEV0858"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko",
+          "NATIONALSI": "SKUEV0858",
+          "SITETITLE_": "Horná skala"
+        },
+        {
+          "parcel_label": "Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko",
+          "NATIONALSI": "SKUEV0640",
+          "SITETITLE_": "Bujačia lúka"
+        },
+        {
+          "parcel_label": "Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko",
+          "NATIONALSI": "SKUEV0893",
+          "SITETITLE_": "Kunešovské lúky"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko",
+          "NATIONALSI": "322",
+          "SITETITLE_": "PR Kremnický Štós"
+        },
+        {
+          "parcel_label": "Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko",
+          "NATIONALSI": "230",
+          "SITETITLE_": "PR Bujačia lúka"
+        },
+        {
+          "parcel_label": "Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko",
+          "NATIONALSI": "1300",
+          "SITETITLE_": "PR Pralesy Slovenska-Horná skala"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

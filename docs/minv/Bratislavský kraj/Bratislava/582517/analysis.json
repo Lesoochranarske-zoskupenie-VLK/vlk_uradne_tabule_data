@@ -1,0 +1,61 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/627170/MAA",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-17",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "v lehote nie dlhšej ako 5 pracovných dní od zverejnenia upovedomenia o podaní žiadosti na elektronickom sídle správneho orgánu"
+  },
+  "ziadatel_navrhovatel": null,
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "ZB",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2949/10"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatom správnom konaní",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub 2 × borovica"
+  ],
+  "rozsah_zasahu": "2 ks borovice (stromy majú byť vyschnuté)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 82 ods. 3",
+        "§ 82 ods. 6",
+        "§ 2 ods. 1",
+        "§ 47 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Bratislava oznámil začatie správneho konania o žiadosti o súhlas s výrubom 2 ks vyschnutých borovíc na parcele C-KN č. 2949/10 v k. ú. ZB podľa § 47 ods. 3 zákona č. 543/2002 Z. z. Dokument neuvádza žiadateľa, obec ani lokalitu a nespomína, či sa dotknuté územie nachádza v chránenom území. Záujem o účasť v konaní možno potvrdiť v lehote 5 pracovných dní od zverejnenia."
+}

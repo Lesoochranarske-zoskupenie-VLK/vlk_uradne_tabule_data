@@ -161,3 +161,143 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:24:35] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Prievidza/582554'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Prievidza/582554/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 47 ods. 7' zákona 'mona c. 543/2002 Z.z. 0 ochrane prirody a krajiny v meni neskorsich predpisov omarnujeme, ze planujeme previest''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 11 ods. 1' zákona 'pismob) z:'!konac.251 12012 0 energetike a 0 zmene a doplneni niektorYch z:'!konovv meni neskorsich predpisov. Vyska porastov V ochrannom pasme vedeni'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 43' zákona 'Z:'!kona0 energetike C. 25112012. Kontaktna osoba: Ing. Igor Salko, c.mob.: 0911 844 192. V Sebedine, dna: 11.12.2026 PRES GREEN, s.r.o. Sebedln 20 97'.
+No law excerpts found.
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0023972}
+LLM_tokens: {"input": 6682, "output": 3458, "total": 10140, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Prievidza/582554/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Prievidza/582554/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Trenčiansky kraj', 'okres': 'Prievidza', 'obec': 'Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza', 'katastralne_uzemia': [{'nazov': 'Novaky', 'parcely': []}, {'nazov': 'Koš', 'parcely': []}, {'nazov': 'Sebedražie', 'parcely': []}, {'nazov': 'Lehota pod Vtáčnikom', 'parcely': []}, {'nazov': 'Cigeľ', 'parcely': []}, {'nazov': 'Opatovce nad Nitrou', 'parcely': []}, {'nazov': 'Kocurany', 'parcely': []}, {'nazov': 'Bojnice', 'parcely': []}, {'nazov': 'Prievidza', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'ochranné pásmo vedení VN 22 kV (VN 292 k20, VN 295 k41, VN 1334 k20)', 'nazov_lokality_norm': None}
+data: {'kraj': 'Trenčiansky kraj', 'okres': 'Prievidza', 'obec': 'Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza', 'katastralne_uzemia': [{'nazov': 'Novaky', 'parcely': []}, {'nazov': 'Koš', 'parcely': []}, {'nazov': 'Sebedražie', 'parcely': []}, {'nazov': 'Lehota pod Vtáčnikom', 'parcely': []}, {'nazov': 'Cigeľ', 'parcely': []}, {'nazov': 'Opatovce nad Nitrou', 'parcely': []}, {'nazov': 'Kocurany', 'parcely': []}, {'nazov': 'Bojnice', 'parcely': []}, {'nazov': 'Prievidza', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'ochranné pásmo vedení VN 22 kV (VN 292 k20, VN 295 k41, VN 1334 k20)', 'nazov_lokality_norm': None}
+ku_name:Novaky obec:Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza okres:Prievidza kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: novaky; kos; sebedrazie; lehota pod vtacnikom; cigel; opatovce nad nitrou; kocurany; bojnice; prievidza norm_ku: novaky
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: None norm_ku: novaky
+_get_nationalCadastralZoningReferences() found_ids: {'842001'}
+nationalCadastralZoningReferences: ['842001']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.06 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Koš obec:Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza okres:Prievidza kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: novaky; kos; sebedrazie; lehota pod vtacnikom; cigel; opatovce nad nitrou; kocurany; bojnice; prievidza norm_ku: kos
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: None norm_ku: kos
+_get_nationalCadastralZoningReferences() found_ids: {'826812'}
+nationalCadastralZoningReferences: ['826812']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.04 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Sebedražie obec:Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza okres:Prievidza kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: novaky; kos; sebedrazie; lehota pod vtacnikom; cigel; opatovce nad nitrou; kocurany; bojnice; prievidza norm_ku: sebedrazie
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: None norm_ku: sebedrazie
+_get_nationalCadastralZoningReferences() found_ids: {'854492'}
+nationalCadastralZoningReferences: ['854492']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Lehota pod Vtáčnikom obec:Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza okres:Prievidza kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: novaky; kos; sebedrazie; lehota pod vtacnikom; cigel; opatovce nad nitrou; kocurany; bojnice; prievidza norm_ku: lehota pod vtacnikom
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: None norm_ku: lehota pod vtacnikom
+_get_nationalCadastralZoningReferences() found_ids: {'831191'}
+nationalCadastralZoningReferences: ['831191']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Cigeľ obec:Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza okres:Prievidza kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: novaky; kos; sebedrazie; lehota pod vtacnikom; cigel; opatovce nad nitrou; kocurany; bojnice; prievidza norm_ku: cigel
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: None norm_ku: cigel
+_get_nationalCadastralZoningReferences() found_ids: {'808156'}
+nationalCadastralZoningReferences: ['808156']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Opatovce nad Nitrou obec:Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza okres:Prievidza kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: novaky; kos; sebedrazie; lehota pod vtacnikom; cigel; opatovce nad nitrou; kocurany; bojnice; prievidza norm_ku: opatovce nad nitrou
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: None norm_ku: opatovce nad nitrou
+_get_nationalCadastralZoningReferences() found_ids: {'843881'}
+nationalCadastralZoningReferences: ['843881']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Kocurany obec:Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza okres:Prievidza kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: novaky; kos; sebedrazie; lehota pod vtacnikom; cigel; opatovce nad nitrou; kocurany; bojnice; prievidza norm_ku: kocurany
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: None norm_ku: kocurany
+_get_nationalCadastralZoningReferences() found_ids: {'825051'}
+nationalCadastralZoningReferences: ['825051']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Bojnice obec:Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza okres:Prievidza kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: novaky; kos; sebedrazie; lehota pod vtacnikom; cigel; opatovce nad nitrou; kocurany; bojnice; prievidza norm_ku: bojnice
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: None norm_ku: bojnice
+_get_nationalCadastralZoningReferences() found_ids: {'803511'}
+nationalCadastralZoningReferences: ['803511']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.03 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Prievidza obec:Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza okres:Prievidza kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: novaky; kos; sebedrazie; lehota pod vtacnikom; cigel; opatovce nad nitrou; kocurany; bojnice; prievidza norm_ku: prievidza
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: None norm_ku: prievidza
+_get_nationalCadastralZoningReferences() found_ids: {'850063'}
+nationalCadastralZoningReferences: ['850063']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+Fallback to OBEC: Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: prievidza norm_obec: novaky; kos; sebedrazie; lehota pod vtacnikom; cigel; opatovce nad nitrou; kocurany; bojnice; prievidza norm_ku: None
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: None norm_obec: novaky; kos; sebedrazie; lehota pod vtacnikom; cigel; opatovce nad nitrou; kocurany; bojnice; prievidza norm_ku: None
+_get_nationalCadastralZoningReferences() norm_kraj: None norm_okres: None norm_obec: novaky; kos; sebedrazie; lehota pod vtacnikom; cigel; opatovce nad nitrou; kocurany; bojnice; prievidza norm_ku: None
+Fallback to OBEC failed: Nenašlo sa žiadne katastrálne uzemie pre zadané parametre kraj:None, okres:None, obec:Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza, katastralneUzemie:None
+No geometries were found.
+nazov_lokality: ochranné pásmo vedení VN 22 kV (VN 292 k20, VN 295 k41, VN 1334 k20)
+get_geometry_of_a_geoname nazov_lokality: ochranné pásmo vedení VN 22 kV (VN 292 k20, VN 295 k41, VN 1334 k20)
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** pásmo vedení VN 22 kV (VN 292 k20, VN 295 k41, VN 1334 k20), Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** pásmo vedení VN 22 kV (VN 292 k20, VN 295 k41, VN 1334 k20), Prievidza, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** pásmo vedení VN 22 kV (VN 292 k20, VN 295 k41, VN 1334 k20), Trenčiansky kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** pásmo vedení VN 22 kV (VN 292 k20, VN 295 k41, VN 1334 k20), Slovensko
+response: <Response [200]>
+normalized: {'lat': 48.7713751, 'lon': 18.5431016, 'formatted_address': '972 02 Kocurany, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** 02 Kocurany, Slovakia
+response: <Response [200]>
+gdf_geoname: None
+geoname_query: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582554 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  13.77 s
+  gis_processing      :   4.71 s
+  CELKOVÝ ČAS         :  18.48 s
+------------------------------------------
+Dokument 582554 bol úspešne spracovaný.

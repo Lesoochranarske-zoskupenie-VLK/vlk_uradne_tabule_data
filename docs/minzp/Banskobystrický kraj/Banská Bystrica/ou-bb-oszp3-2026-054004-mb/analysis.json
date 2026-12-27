@@ -1,0 +1,91 @@
+{
+  "cislo_konania_spisu": "OU-BB-OSZP3-2026/054004-MB",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do piatich pracovných dní od zverejnenia tejto informácie"
+  },
+  "ziadatel_navrhovatel": "právnická osoba (názov nie je uvedený)",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Banská Bystrica",
+    "obec": "Tajov",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Tajov",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "932/35"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "k. ú. Tajov",
+    "nazov_lokality_norm": "Tajov"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania – žiadosť o vydanie súhlasu na výrub drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": "6 ks drevín",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 3",
+        "§ 2 ods. 1",
+        "§ 82 ods. 6"
+      ]
+    },
+    {
+      "nazov": "zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 19",
+        "§ 15a"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Banská Bystrica oznamuje začatie konania o žiadosti právnickej osoby o súhlas na výrub 6 ks drevín v k. ú. Tajov (parcela KN-C 932/35) z dôvodu ohrozenia okolia. Dokument neuvádza, či ide o chránené územie. Združenia na ochranu prírody sa môžu do konania prihlásiť do piatich pracovných dní od zverejnenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Tajov, okres Banská Bystrica, Banskobystrický kraj, 976 34, Slovensko",
+          "NATIONALSI": "SKUEV0864",
+          "SITETITLE_": "Holý vŕšok"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Tajov, okres Banská Bystrica, Banskobystrický kraj, 976 34, Slovensko",
+          "NATIONALSI": "874",
+          "SITETITLE_": "PP Králická tiesňava"
+        },
+        {
+          "parcel_label": "Tajov, okres Banská Bystrica, Banskobystrický kraj, 976 34, Slovensko",
+          "NATIONALSI": "767",
+          "SITETITLE_": "PP Tajovská kopa"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

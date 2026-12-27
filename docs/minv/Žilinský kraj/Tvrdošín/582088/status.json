@@ -1,7 +1,17 @@
 [
   {
-    "date": "2026-12-14 07:19:09",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582088 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=38&odbor=10&sekcia=uradna-tabula&subor=582088): Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Tvrdošín/582088/orig.bin"
+    "date": "2026-12-27 19:38:13",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['1337/1']}' v KU 'Zuberec' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:38:13",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['11892']}' v KU 'Zuberec' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:38:16",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
   }
 ]

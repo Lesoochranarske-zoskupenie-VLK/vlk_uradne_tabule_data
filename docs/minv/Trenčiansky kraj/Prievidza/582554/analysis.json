@@ -1,0 +1,92 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-11",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "PRES GREEN, s.r.o. (poverená spoločnosťou Stredoslovenská distribučná, a.s.)",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Prievidza",
+    "obec": "Novaky; Koš; Sebedražie; Lehota pod Vtáčnikom; Cigeľ; Opatovce nad Nitrou; Kocurany; Bojnice; Prievidza",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Novaky",
+        "parcely": []
+      },
+      {
+        "nazov": "Koš",
+        "parcely": []
+      },
+      {
+        "nazov": "Sebedražie",
+        "parcely": []
+      },
+      {
+        "nazov": "Lehota pod Vtáčnikom",
+        "parcely": []
+      },
+      {
+        "nazov": "Cigeľ",
+        "parcely": []
+      },
+      {
+        "nazov": "Opatovce nad Nitrou",
+        "parcely": []
+      },
+      {
+        "nazov": "Kocurany",
+        "parcely": []
+      },
+      {
+        "nazov": "Bojnice",
+        "parcely": []
+      },
+      {
+        "nazov": "Prievidza",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "ochranné pásmo vedení VN 22 kV (VN 292 k20, VN 295 k41, VN 1334 k20)",
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o výrube",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "odstránenie a okliesnenie drevín v ochrannom pásme vedenia",
+    "výrub drevín pod elektrickým vedením"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "ochranné pásmo VN vedenia"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 47 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": "251/2012 Z.z.",
+      "paragrafy": [
+        "§ 11 ods. 1 písm. b)",
+        "§ 43"
+      ]
+    }
+  ],
+  "zhrnutie": "Spoločnosť PRES GREEN, s.r.o. oznamuje odstránenie a okliesnenie drevín v ochrannom pásme vedení VN 22 kV na viacerých katastrálnych územiach okresu Prievidza, v termíne do 28.02.2027. Dôvodom je nevyhnutnosť zabezpečenia bezpečnej vzdialenosti od vodičov a plynulej dodávky elektriny. Zásah sa týka ochranného pásma vedení, rozsah výrubu nie je v dokumente číselne vyjadrený."
+}

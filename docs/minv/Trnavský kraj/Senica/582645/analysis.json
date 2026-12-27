@@ -1,0 +1,99 @@
+{
+  "cislo_konania_spisu": "OU-SE-OSZP-2026/023481-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "v lehote piatich pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": "NAFTA Production s. r. o.",
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Senica",
+    "obec": "Kúty",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Kúty",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "ťažobné stredisko TJ Kúty",
+    "nazov_lokality_norm": "Kúty"
+  },
+  "typ_dokumentu": "Informácia o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "výrub drevín",
+    "prípravné práce na vybudovanie ťažobného strediska",
+    "plynovod"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "19"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Senica začal 18.12.2026 správne konanie o žiadosti spoločnosti NAFTA Production s. r. o. o súhlas na výrub drevín rastúcich na pozemkoch v k. ú. Kúty. Výrub súvisí s prípravnými prácami na vybudovanie nového ťažobného strediska TJ Kúty a prislúchajúceho plynovodu. Dokument neuvádza, či sa dotknuté územie nachádza v chránenom území, ani rozsah výrubu a čísla parciel.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Kúty, okres Senica, Trnavský kraj, 908 01, Slovensko",
+          "NATIONALSI": "SKUEV0314",
+          "SITETITLE_": "Morava"
+        },
+        {
+          "parcel_label": "Kúty, okres Senica, Trnavský kraj, 908 01, Slovensko",
+          "NATIONALSI": "SKUEV0311",
+          "SITETITLE_": "Kačenky"
+        },
+        {
+          "parcel_label": "Kúty, okres Senica, Trnavský kraj, 908 01, Slovensko",
+          "NATIONALSI": "SKUEV0165",
+          "SITETITLE_": "Kútsky les"
+        },
+        {
+          "parcel_label": "Kúty, okres Senica, Trnavský kraj, 908 01, Slovensko",
+          "NATIONALSI": "SKUEV0904",
+          "SITETITLE_": "Gbelský les"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Kúty, okres Senica, Trnavský kraj, 908 01, Slovensko",
+          "NATIONALSI": "SKCHVU016",
+          "SITETITLE_": "Záhorské Pomoravie"
+        },
+        {
+          "parcel_label": "Kúty, okres Senica, Trnavský kraj, Slovensko",
+          "NATIONALSI": "SKCHVU016",
+          "SITETITLE_": "Záhorské Pomoravie"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

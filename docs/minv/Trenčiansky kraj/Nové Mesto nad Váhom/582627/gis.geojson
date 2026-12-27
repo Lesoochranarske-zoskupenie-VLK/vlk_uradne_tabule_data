@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "gis",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "place_id": 420066602, "osm_type": "way", "osm_id": 1526071165, "place_rank": 19, "category": "place", "type": "village", "importance": 0.32173239253715025, "addresstype": "village", "name": "Бике", "display_name": "Бике, Бике ауылдық округі, Мамлют ауданы, Солтүстік Қазақстан облысы, Kazachstan" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 67.6482725, 54.6085152 ], [ 67.6506114, 54.607521 ], [ 67.6631856, 54.6047992 ], [ 67.6713609, 54.606912 ], [ 67.6681208, 54.6132622 ], [ 67.6757812, 54.6144799 ], [ 67.6736569, 54.6196735 ], [ 67.6496458, 54.6147036 ], [ 67.6482725, 54.6085152 ] ] ] } }
+]
+}

@@ -158,3 +158,320 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:35:51] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Námestovo/582784'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Námestovo/582784/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Námestovo/582784/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0022897}
+LLM_tokens: {"input": 6357, "output": 3308, "total": 9665, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Námestovo/582784/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Námestovo/582784/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Žilinský kraj', 'okres': 'Námestovo', 'obec': 'Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka', 'katastralne_uzemia': [{'nazov': 'Beňadovo', 'parcely': []}, {'nazov': 'Oravská Polhora', 'parcely': []}, {'nazov': 'Sihelné', 'parcely': []}, {'nazov': 'Rabča', 'parcely': []}, {'nazov': 'Mútne', 'parcely': []}, {'nazov': 'Oravské Veselé', 'parcely': []}, {'nazov': 'Oravská Jasenica', 'parcely': []}, {'nazov': 'Vavrečka', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+data: {'kraj': 'Žilinský kraj', 'okres': 'Námestovo', 'obec': 'Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka', 'katastralne_uzemia': [{'nazov': 'Beňadovo', 'parcely': []}, {'nazov': 'Oravská Polhora', 'parcely': []}, {'nazov': 'Sihelné', 'parcely': []}, {'nazov': 'Rabča', 'parcely': []}, {'nazov': 'Mútne', 'parcely': []}, {'nazov': 'Oravské Veselé', 'parcely': []}, {'nazov': 'Oravská Jasenica', 'parcely': []}, {'nazov': 'Vavrečka', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+ku_name:Beňadovo obec:Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka okres:Námestovo kraj:Žilinský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: benadovo norm_ku: benadovo
+_get_nationalCadastralZoningReferences() found_ids: {'802590'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska polhora norm_ku: benadovo
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: benadovo
+_get_nationalCadastralZoningReferences() found_ids: {'802590'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: sihelne norm_ku: benadovo
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: benadovo
+_get_nationalCadastralZoningReferences() found_ids: {'802590'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: rabca norm_ku: benadovo
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: benadovo
+_get_nationalCadastralZoningReferences() found_ids: {'802590'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: mutne norm_ku: benadovo
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: benadovo
+_get_nationalCadastralZoningReferences() found_ids: {'802590'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravske vesele norm_ku: benadovo
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: benadovo
+_get_nationalCadastralZoningReferences() found_ids: {'802590'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska jasenica norm_ku: benadovo
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: benadovo
+_get_nationalCadastralZoningReferences() found_ids: {'802590'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: vavrecka norm_ku: benadovo
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: benadovo
+_get_nationalCadastralZoningReferences() found_ids: {'802590'}
+nationalCadastralZoningReferences: ['802590']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Oravská Polhora obec:Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka okres:Námestovo kraj:Žilinský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: benadovo norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() found_ids: {'844128'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska polhora norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() found_ids: {'844128'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: sihelne norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() found_ids: {'844128'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: rabca norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() found_ids: {'844128'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: mutne norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() found_ids: {'844128'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravske vesele norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() found_ids: {'844128'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska jasenica norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() found_ids: {'844128'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: vavrecka norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska polhora
+_get_nationalCadastralZoningReferences() found_ids: {'844128'}
+nationalCadastralZoningReferences: ['844128']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Sihelné obec:Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka okres:Námestovo kraj:Žilinský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: benadovo norm_ku: sihelne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: sihelne
+_get_nationalCadastralZoningReferences() found_ids: {'855405'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska polhora norm_ku: sihelne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: sihelne
+_get_nationalCadastralZoningReferences() found_ids: {'855405'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: sihelne norm_ku: sihelne
+_get_nationalCadastralZoningReferences() found_ids: {'855405'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: rabca norm_ku: sihelne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: sihelne
+_get_nationalCadastralZoningReferences() found_ids: {'855405'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: mutne norm_ku: sihelne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: sihelne
+_get_nationalCadastralZoningReferences() found_ids: {'855405'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravske vesele norm_ku: sihelne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: sihelne
+_get_nationalCadastralZoningReferences() found_ids: {'855405'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska jasenica norm_ku: sihelne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: sihelne
+_get_nationalCadastralZoningReferences() found_ids: {'855405'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: vavrecka norm_ku: sihelne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: sihelne
+_get_nationalCadastralZoningReferences() found_ids: {'855405'}
+nationalCadastralZoningReferences: ['855405']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Rabča obec:Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka okres:Námestovo kraj:Žilinský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: benadovo norm_ku: rabca
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: rabca
+_get_nationalCadastralZoningReferences() found_ids: {'850772'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska polhora norm_ku: rabca
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: rabca
+_get_nationalCadastralZoningReferences() found_ids: {'850772'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: sihelne norm_ku: rabca
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: rabca
+_get_nationalCadastralZoningReferences() found_ids: {'850772'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: rabca norm_ku: rabca
+_get_nationalCadastralZoningReferences() found_ids: {'850772'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: mutne norm_ku: rabca
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: rabca
+_get_nationalCadastralZoningReferences() found_ids: {'850772'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravske vesele norm_ku: rabca
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: rabca
+_get_nationalCadastralZoningReferences() found_ids: {'850772'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska jasenica norm_ku: rabca
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: rabca
+_get_nationalCadastralZoningReferences() found_ids: {'850772'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: vavrecka norm_ku: rabca
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: rabca
+_get_nationalCadastralZoningReferences() found_ids: {'850772'}
+nationalCadastralZoningReferences: ['850772']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Mútne obec:Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka okres:Námestovo kraj:Žilinský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: benadovo norm_ku: mutne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: mutne
+_get_nationalCadastralZoningReferences() found_ids: {'838837'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska polhora norm_ku: mutne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: mutne
+_get_nationalCadastralZoningReferences() found_ids: {'838837'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: sihelne norm_ku: mutne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: mutne
+_get_nationalCadastralZoningReferences() found_ids: {'838837'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: rabca norm_ku: mutne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: mutne
+_get_nationalCadastralZoningReferences() found_ids: {'838837'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: mutne norm_ku: mutne
+_get_nationalCadastralZoningReferences() found_ids: {'838837'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravske vesele norm_ku: mutne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: mutne
+_get_nationalCadastralZoningReferences() found_ids: {'838837'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska jasenica norm_ku: mutne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: mutne
+_get_nationalCadastralZoningReferences() found_ids: {'838837'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: vavrecka norm_ku: mutne
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: mutne
+_get_nationalCadastralZoningReferences() found_ids: {'838837'}
+nationalCadastralZoningReferences: ['838837']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Oravské Veselé obec:Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka okres:Námestovo kraj:Žilinský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: benadovo norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() found_ids: {'844179'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska polhora norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() found_ids: {'844179'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: sihelne norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() found_ids: {'844179'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: rabca norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() found_ids: {'844179'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: mutne norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() found_ids: {'844179'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravske vesele norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() found_ids: {'844179'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska jasenica norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() found_ids: {'844179'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: vavrecka norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravske vesele
+_get_nationalCadastralZoningReferences() found_ids: {'844179'}
+nationalCadastralZoningReferences: ['844179']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Oravská Jasenica obec:Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka okres:Námestovo kraj:Žilinský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: benadovo norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() found_ids: {'844047'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska polhora norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() found_ids: {'844047'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: sihelne norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() found_ids: {'844047'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: rabca norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() found_ids: {'844047'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: mutne norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() found_ids: {'844047'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravske vesele norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() found_ids: {'844047'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska jasenica norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() found_ids: {'844047'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: vavrecka norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: oravska jasenica
+_get_nationalCadastralZoningReferences() found_ids: {'844047'}
+nationalCadastralZoningReferences: ['844047']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Vavrečka obec:Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka okres:Námestovo kraj:Žilinský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: benadovo norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() found_ids: {'867489'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska polhora norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() found_ids: {'867489'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: sihelne norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() found_ids: {'867489'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: rabca norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() found_ids: {'867489'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: mutne norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() found_ids: {'867489'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravske vesele norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() found_ids: {'867489'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska jasenica norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: None norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() found_ids: {'867489'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: vavrecka norm_ku: vavrecka
+_get_nationalCadastralZoningReferences() found_ids: {'867489'}
+nationalCadastralZoningReferences: ['867489']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+Fallback to OBEC: Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: benadovo norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'802590'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska polhora norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'844128'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: sihelne norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'855405'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: rabca norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'850772'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: mutne norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'838837'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravske vesele norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'844179'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: oravska jasenica norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'844047'}
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: namestovo norm_obec: vavrecka norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'867489'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.03 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582784 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  12.99 s
+  gis_processing      :   1.56 s
+  CELKOVÝ ČAS         :  14.55 s
+------------------------------------------
+Dokument 582784 bol úspešne spracovaný.

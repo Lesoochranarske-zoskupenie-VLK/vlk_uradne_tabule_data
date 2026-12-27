@@ -1,7 +1,12 @@
 [
   {
-    "date": "2026-12-15 13:38:19",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582292 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=582292): Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582292/orig.bin"
+    "date": "2026-12-27 19:41:48",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['6841/6', '6841/71']}' v KU 'Terchová' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:41:49",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
   }
 ]

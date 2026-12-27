@@ -1,0 +1,56 @@
+{
+  "cislo_konania_spisu": "OU-NO-OSZP-2026/028870",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Slovenský vodohospodársky podnik, š. p., Povodie horného Váhu, odštepný závod",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Námestovo",
+    "obec": "Babín",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Babín",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o výrube drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín",
+    "výrub brehových porastov",
+    "výrub náletových drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "brehové porasty",
+    "náletové dreviny"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47",
+        "§ 47 ods. 7"
+      ]
+    }
+  ],
+  "zhrnutie": "Slovenský vodohospodársky podnik, š. p., Povodie horného Váhu, oznamuje výrub drevín, brehových porastov a náletových drevín na vodnom toku v prietočnom profile korýt v k. ú. Babín v období december 2026 – marec 2027. Rozsah výrubu nie je v dokumente kvantifikovaný. Dokument neuvádza, či sa zásah týka chráneného územia."
+}

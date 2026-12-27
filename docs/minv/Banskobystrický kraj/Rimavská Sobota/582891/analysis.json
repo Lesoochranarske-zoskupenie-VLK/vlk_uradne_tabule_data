@@ -1,0 +1,156 @@
+{
+  "cislo_konania_spisu": "OU-RS-OSZP-2026/023609",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-23",
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Banskobystrická regionálna správa ciest, a. s.",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Rimavská Sobota",
+    "obec": "Klenovec, Rovné, Ratkovská Suchá, Rimavské Brezovo, Babinec, Kyjatice, Rimavská Baňa, Rimavica",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Klenovec",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "8608"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Rovné",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "301/3",
+              "572/1"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Ratkovská Suchá",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1137/2",
+              "1137/1"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Rimavské Brezovo",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "455/13",
+              "455/14"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Babinec",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1092/2"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Kyjatice",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "900/2"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Rimavská Baňa",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2043",
+              "2044"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Rimavica",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1284/3",
+              "1284/1",
+              "1283",
+              "1282",
+              "1281"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "II/526 Chorepa - Klenovec; II/526 Križovatka III/2756 Rovné – hr. okr. RS/RA; III/2750 Rimavské Brezovo - Kyjatice; III/2776 Rimavská Baňa – Kokava nad Rimavicou",
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie uskutočnenia výrubu",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub stromov a iných porastov",
+    "odstránenie a okliesnenie stromov"
+  ],
+  "rozsah_zasahu": "Výrub a okliesnenie stromov na štyroch úsekoch ciest II. a III. triedy v celkovej dĺžke cca 19 km (km 84,930 – 87,830; 107,500 – 111,978; 0,830 – 4,900; 0,618 – 8,200)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 47 ods. 8",
+        "§ 81 ods. 2 písm. m)",
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Cestný zákon",
+      "cislo": "135/1961 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Banskobystrická regionálna správa ciest, a. s. oznámila výrub a okliesnenie stromov na štyroch úsekoch ciest II. a III. triedy v okrese Rimavská Sobota v celkovej dĺžke cca 19 km, na pozemkoch v katastrálnych územiach Klenovec, Rovné, Ratkovská Suchá, Rimavské Brezovo, Babinec, Kyjatice, Rimavská Baňa a Rimavica. Oznámenie sa týka nutnosti výrubu podľa cestného zákona a dokument nespomína žiadne chránené územie. Účasť verejnosti v tomto type konania nie je podľa zákona o ochrane prírody umožnená."
+}

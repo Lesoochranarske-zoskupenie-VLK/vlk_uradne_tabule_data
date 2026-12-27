@@ -1,0 +1,136 @@
+{
+  "cislo_konania_spisu": "OU-PK-OSZP-2026/010834-005",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Kobera NAD s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Pezinok",
+    "obec": "Svätý Jur",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Svätý Jur",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "4556/2",
+              "4556/4"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "4580/11",
+              "4531/2",
+              "4556/2",
+              "4580/13",
+              "4553/4"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Rozhodnutie o stavebnom zámere",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "vodovodná prípojka",
+    "križovanie bezmenného vodného toku inžinierskou sieťou",
+    "zemné práce ručne pri križovaní",
+    "osadenie fakturačného vodomera DN20",
+    "tvarovka T-kus"
+  ],
+  "rozsah_zasahu": "vodovodná prípojka HDPE DN40 PN6 dĺžky 240,0 m",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61 písm. a)",
+        "§ 61 písm. c)",
+        "§ 26 ods. 1",
+        "§ 26 ods. 3",
+        "§ 26 ods. 4",
+        "§ 49",
+        "§ 27 ods. 1 písm. a)"
+      ]
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 60 ods. 1",
+        "§ 60 ods. 1 písm. h)",
+        "§ 39",
+        "§ 19 ods. 2",
+        "§ 30 ods. 3",
+        "§ 30 ods. 4",
+        "§ 6",
+        "§ 66",
+        "§ 67"
+      ]
+    },
+    {
+      "nazov": "Vyhláška Úradu pre územné plánovanie a výstavbu SR o štruktúre a prevádzke informačného systému územného plánovania a výstavby, o obsahu podaní a obsahu a rozsahu dokumentácie stavby",
+      "cislo": "60/2025 Z. z.",
+      "paragrafy": [
+        "§ 14"
+      ]
+    },
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o ochrane pamiatkového fondu",
+      "cislo": "49/2002 Z. z.",
+      "paragrafy": [
+        "§ 40 ods. 2",
+        "§ 40 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Vyhláška Ministerstva práce, sociálnych vecí a rodiny SR o podrobnostiach na zaistenie bezpečnosti a ochrany zdravia pri stavebných prácach",
+      "cislo": "147/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Obchodný zákonník",
+      "cislo": null,
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Pezinok vydal rozhodnutie o stavebnom zámere na vodovodnú prípojku HDPE DN40 dĺžky 240,0 m pre skladovací areál v Svätom Juri na parcelách k.ú. Svätý Jur. Stavba zahŕňa križovanie bezmenného drobného vodného toku a zasahuje do pobrežných pozemkov, pričom v dokumente nie je uvedené, že by išlo o chránené územie. Zásah nezahŕňa výrub ani usmrcovanie živočíchov."
+}

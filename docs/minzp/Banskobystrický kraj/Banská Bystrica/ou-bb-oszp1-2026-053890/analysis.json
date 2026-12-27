@@ -1,0 +1,83 @@
+{
+  "cislo_konania_spisu": "OU-BB-OSZP1-2026/053890",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do piatich pracovných dní od zverejnenia tejto informácie"
+  },
+  "ziadatel_navrhovatel": null,
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Banská Bystrica",
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Jaskyňa mŕtvych netopierov",
+    "nazov_lokality_norm": "Jaskyňa mŕtvych netopierov"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania o žiadosti o vydanie opätovného súhlasu",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "sprístupnenie jaskyne",
+    "prevádzkovanie jaskyne"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": null,
+  "dotknute_zivocichy_rastliny": [
+    "netopiere"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 2 ods. 1",
+        "§ 82 ods. 6"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 19",
+        "§ 15a"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Banská Bystrica začal konanie o žiadosti o vydanie opätovného súhlasu podľa zákona č. 543/2002 Z.z. na sprístupnenie a prevádzkovanie Jaskyne mŕtvych netopierov v okrese Banská Bystrica. Dokument neuvádza žiadateľa, obec ani katastrálne územie a nie je z neho zrejmé, či ide o chránené územie. Záujemcovia z radov združení na ochranu prírody sa môžu prihlásiť ako zúčastnená osoba do piatich pracovných dní od zverejnenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Jaskyňa mŕtvych netopierov, Brezno, okres Brezno, Banskobystrický kraj, Slovensko",
+          "NATIONALSI": "SKUEV0302",
+          "SITETITLE_": "Ďumbierske Tatry"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Jaskyňa mŕtvych netopierov, Brezno, okres Brezno, Banskobystrický kraj, Slovensko",
+          "NATIONALSI": "1359",
+          "SITETITLE_": "NPP Jaskyňa mŕtvych netopierov"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Jaskyňa mŕtvych netopierov, Brezno, okres Brezno, Banskobystrický kraj, Slovensko",
+          "NATIONALSI": "SKCHVU018",
+          "SITETITLE_": "Nízke Tatry"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

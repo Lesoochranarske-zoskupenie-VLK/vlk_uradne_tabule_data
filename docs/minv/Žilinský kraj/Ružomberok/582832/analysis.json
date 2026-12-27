@@ -1,0 +1,106 @@
+{
+  "cislo_konania_spisu": "OU-RK-OSZP-2026/014087-005/Kc",
+  "cislo_rozhodnutia": "OU-RK-OSZP-2026/014087-005/Kc",
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": "2.2.:12.:2026",
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "Proti rozhodnutiu možno podať odvolanie do 15 dní odo dňa oznámenia rozhodnutia."
+  },
+  "ziadatel_navrhovatel": "Poľnohospodárske družstvo Lisková – Sliače",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Ružomberok",
+    "obec": "Liptovské Sliače",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Liptovské Sliače",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "4288/7",
+              "3655"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "vodný tok Zúbra",
+    "nazov_lokality_norm": "Zúbra"
+  },
+  "typ_dokumentu": "Rozhodnutie o povolení výrubu drevín a krovín pri vodnom toku (verejná vyhláška)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "stínanie a odstraňovanie drevín a krovín pri vodnom toku",
+    "výrub drevín a krovín",
+    "odstraňovanie konárov stromov naklonených nad poľnou cestou"
+  ],
+  "rozsah_zasahu": "Výrub drevín a krovín pri vodnom toku Zúbra v rkm 1,600 – 3,300, najviac do šírky 5 m od ľavej brehovej čiary; stromy s obvodom kmeňa nad 90 cm sa ponechajú, možné je len odstránenie konárov.",
+  "typ_uzemia": [
+    "1. stupeň územnej ochrany prírody a krajiny",
+    "ochranné pásmo vodného toku Zúbra"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [
+    "topoľ biely",
+    "vŕba krehká",
+    "jelša sivá",
+    "čremcha obyčajná",
+    "vŕba purpurová",
+    "vŕba biela",
+    "zemolez obyčajný",
+    "svíb krvavý",
+    "svíb biely",
+    "krušina jelšová",
+    "baza čierna",
+    "kalina obyčajná"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 23 ods. 1 písm. a)",
+        "§ 58 písm. c)",
+        "§ 61 písm. a)",
+        "§ 73 ods. 9"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 46",
+        "§ 33",
+        "§ 53",
+        "§ 54",
+        "§ 26",
+        "§ 3 ods. 6"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Ružomberok povolil Poľnohospodárskemu družstvu Lisková – Sliače výrub a odstraňovanie drevín a krovín pri vodnom toku Zúbra na pozemkoch v k. ú. Liptovské Sliače v rkm 1,600 – 3,300, najviac do 5 m od ľavej brehovej čiary. Dreviny rastú v území s prvým stupňom územnej ochrany prírody a krajiny a v ochrannom pásme vodného toku, pričom stromy s obvodom kmeňa nad 90 cm sa majú ponechať."
+}

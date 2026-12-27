@@ -1,0 +1,75 @@
+{
+  "cislo_konania_spisu": "OU-SL-OSZP-2026/013629",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Východoslovenská distribučná, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Stará Ľubovňa",
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o výrube drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "výrub drevín v ochranných pásmach elektrického vedenia",
+    "výrub drevín v ochranných pásmach elektrických staníc",
+    "okliesnenie drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "ochranné pásmo VN vedenia",
+    "ochranné pásmo VVN vedenia"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": "251/2012 Z. z.",
+      "paragrafy": [
+        "§ 43 ods. 1",
+        "§ 43 ods. 2",
+        "§ 43 ods. 3",
+        "§ 43 ods. 7",
+        "§ 43 ods. 9"
+      ]
+    },
+    {
+      "nazov": "Vyhláška, ktorou sa vykonáva zákon o ochrane prírody a krajiny",
+      "cislo": "170/2021 Z. z.",
+      "paragrafy": [
+        "§ 22 ods. 14",
+        "§ 22 ods. 15"
+      ]
+    },
+    {
+      "nazov": "Občiansky zákonník",
+      "cislo": "40/1964 Zb.",
+      "paragrafy": [
+        "§ 135a"
+      ]
+    }
+  ],
+  "zhrnutie": "Spoločnosť Východoslovenská distribučná, a.s. oznámila Okresnému úradu Stará Ľubovňa plánovaný výrub drevín v ochranných pásmach 22 kV a 110 kV elektrického vedenia a elektrických staníc v okrese Stará Ľubovňa. Výrub a okliesnenie sa majú realizovať v rokoch 2027 – 2028 z dôvodu údržby ochranných pásiem a bezpečnosti prevádzky vedení. Rozsah výrubu, konkrétne katastrálne územia ani druhy drevín nie sú v dokumente uvedené."
+}

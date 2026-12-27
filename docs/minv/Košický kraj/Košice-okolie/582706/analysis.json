@@ -1,0 +1,67 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "07/2018",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "SLOVENSKÉ ŠTRKOPIESKY, s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Košice-okolie",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Peder",
+        "parcely": [
+          {
+            "typ": null,
+            "cisla": [
+              "318",
+              "324",
+              "325/1",
+              "326"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "ŤAŽBA ŠTRKOPIESKOV PEDER",
+    "nazov_lokality_norm": "Peder"
+  },
+  "typ_dokumentu": "Situácia (výkres) k projektu ťažby štrkopieskov Peder",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "ťažba štrkopieskov",
+    "sedimentačné pole",
+    "spätná rekultivácia",
+    "vodná plocha (jazero)"
+  ],
+  "rozsah_zasahu": "celková plocha ťažby 34,47 ha (vodná plocha 26,13 ha, spätná rekultivácia 1,33 ha, sedimentačné pole 0,37 ha)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [],
+  "zhrnutie": "Dokument je situačný výkres k ťažbe štrkopieskov Peder, ktorú zamýšľa spoločnosť SLOVENSKÉ ŠTRKOPIESKY, s.r.o., na parcelách v katastrálnom území Peder v okrese Košice-okolie. Celková plocha ťažby je 34,47 ha, z toho vodná plocha 26,13 ha, spätná rekultivácia 1,33 ha a sedimentačné pole 0,37 ha. Dokument neuvádza, či sa lokalita nachádza v chránenom území.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Peder, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "SKUEV0954",
+          "SITETITLE_": "Stredný tok Bodvy"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "cislo_konania_spisu": "OU-NM-OSZP-2026/019949-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-14",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Združenie obcí ČOV Hrádok",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Nové Mesto nad Váhom",
+    "obec": "Hrádok",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Hrádok",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "946/115",
+              "946/116",
+              "946/117",
+              "946/118",
+              "946/119",
+              "946/120",
+              "946/121",
+              "946/122",
+              "946/123"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "10026"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Považany",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1283/10",
+              "185/304"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Hôrka nad Váhom",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "409/1"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Nová Ves nad Váhom",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "721/4"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Beckovská Vieska",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "270/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "ČOV Hrádok",
+    "nazov_lokality_norm": "Hrádok"
+  },
+  "typ_dokumentu": "Oznámenie o zverejnení žiadosti o vydanie rozhodnutia o stavebnom zámere a vodoprávneho povolenia",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE",
+    "VYSTAVBA_V_PRIRODE"
+  ],
+  "typ_zasahu": [
+    "rozšírenie a intenzifikácia ČOV",
+    "vodné stavby (SO 01 až SO 01.17)",
+    "prevádzkové súbory (PS 01 až PS 01.9)",
+    "oplotenie",
+    "prístupová komunikácia",
+    "odber podzemných vôd zo studne úžitkovej vody",
+    "vypúšťanie prečistených splaškových odpadových vôd do vodného toku rieky Váh",
+    "vsakovanie vôd z povrchového odtoku do podzemných vôd (vsakovacie bloky)"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia/detail/cistiaren-odpadovych-vod-hradok-rozsirenie-intenzifikacia",
+  "zakony": [
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "50",
+        "51 ods. 3",
+        "60",
+        "68 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "38 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "21 ods. 1 písm. b)",
+        "21 ods. 1 písm. c)",
+        "21 ods. 1 písm. d)",
+        "26 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Nové Mesto nad Váhom zverejnil žiadosť Združenia obcí ČOV Hrádok o vydanie rozhodnutia o stavebnom zámere a vodoprávneho povolenia na rozšírenie a intenzifikáciu ČOV Hrádok vrátane odberu podzemných vôd, vypúšťania prečistených vôd do rieky Váh a vsakovania dažďových vôd. Zámer prešiel zisťovacím konaním, rozhodnutie o ňom nadobudlo právoplatnosť 17. 06. 2026. Dokument sa týka katastrálnych území Hrádok, Považany, Hôrka nad Váhom, Nová Ves nad Váhom a Beckovská Vieska a neuvádza, že by zasahoval chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Hrádok, okres Nové Mesto nad Váhom, Trenčiansky kraj, Slovensko",
+          "NAZOV_UEV": "Tematínske vrchy",
+          "KOD_UEV": "SKUEV0380"
+        },
+        {
+          "parcel_label": "Hrádok, okres Nové Mesto nad Váhom, Trenčiansky kraj, Slovensko",
+          "NAZOV_UEV": "Tematínske vrchy",
+          "KOD_UEV": "SKUEV0380"
+        },
+        {
+          "parcel_label": "Hrádok, okres Nové Mesto nad Váhom, Trenčiansky kraj, Slovensko",
+          "NAZOV_UEV": "Tematínske vrchy",
+          "KOD_UEV": "SKUEV0380"
+        },
+        {
+          "parcel_label": "Hrádok, okres Nové Mesto nad Váhom, Trenčiansky kraj, Slovensko",
+          "NAZOV_UEV": "Tematínske vrchy",
+          "KOD_UEV": "SKUEV0380"
+        },
+        {
+          "parcel_label": "Hrádok, okres Nové Mesto nad Váhom, Trenčiansky kraj, Slovensko",
+          "NAZOV_UEV": "Prieľačina",
+          "KOD_UEV": "SKUEV0565"
+        },
+        {
+          "parcel_label": "Hrádok, okres Nové Mesto nad Váhom, Trenčiansky kraj, Slovensko",
+          "NAZOV_UEV": "Prieľačina",
+          "KOD_UEV": "SKUEV0565"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Hrádok, okres Nové Mesto nad Váhom, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "SKUEV0380",
+          "SITETITLE_": "Tematínske vrchy"
+        },
+        {
+          "parcel_label": "Hrádok, okres Nové Mesto nad Váhom, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "SKUEV0565",
+          "SITETITLE_": "Prieľačina"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Hrádok, okres Nové Mesto nad Váhom, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "64",
+          "SITETITLE_": "NPR Javorníček"
+        },
+        {
+          "parcel_label": "Hrádok, okres Nové Mesto nad Váhom, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "142",
+          "SITETITLE_": "PR Preliačina"
+        },
+        {
+          "parcel_label": "Hrádok, okres Nové Mesto nad Váhom, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "116",
+          "SITETITLE_": "PP Obtočník Váhu"
+        },
+        {
+          "parcel_label": "Hrádok, okres Nové Mesto nad Váhom, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "144",
+          "SITETITLE_": "PP Pseudoterasa Váhu"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

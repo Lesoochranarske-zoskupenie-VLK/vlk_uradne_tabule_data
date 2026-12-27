@@ -1,0 +1,59 @@
+{
+  "cislo_konania_spisu": "OU-RS-OSZP-2026/023279",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "5 pracovných dní od zverejnenia tejto informácie"
+  },
+  "ziadatel_navrhovatel": "Obec Lenartovce",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Rimavská Sobota",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Chanava",
+        "parcely": [
+          {
+            "typ": "E",
+            "cisla": [
+              "1125/215"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Zverejnenie informácie o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": "9 ks drevín",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 3",
+        "§ 82 ods. 3",
+        "§ 82 ods. 7"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Lenartovce žiada o súhlas na výrub 9 ks drevín na parcele E KN č. 1125/215 (orná pôda) v katastrálnom území Chanava, z dôvodu ohrozenia návštevníkov cintorína a majetku. Dreviny rastú v tesnej blízkosti chodníkov, pomníkov a budovy domu smútku. Dokument sa nezmieňuje o tom, či ide o chránené územie."
+}

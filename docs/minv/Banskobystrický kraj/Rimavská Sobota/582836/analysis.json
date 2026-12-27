@@ -1,0 +1,91 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "TRANSPETROL, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Rimavská Sobota",
+    "obec": "Rimavská Sobota",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Tomašová",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "895/1",
+              "895/2",
+              "895/6",
+              "895/8",
+              "895/9",
+              "895/27",
+              "895/30",
+              "895/38",
+              "895/39",
+              "896/2",
+              "980/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "prečerpávacia stanica PS 3 Rimavská Sobota",
+    "nazov_lokality_norm": "Prečerpávacia stanica PS 3, Rimavská Sobota"
+  },
+  "typ_dokumentu": "Informácia pre verejnosť k oznámeniu o zmene navrhovanej činnosti",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "modernizácia prečerpávacej stanice",
+    "reverzné čerpanie ropy existujúcim ropovodom Družba"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "www.enviroportal.sk",
+  "zakony": [
+    {
+      "nazov": "zákon o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 3 písm. l)",
+        "§ 3 písm. t)",
+        "§ 18 ods. 2 písm. d)",
+        "§ 20",
+        "§ 24 ods. 1",
+        "§ 29 ods. 3",
+        "§ 29 ods. 16",
+        "§ 30",
+        "§ 38 ods. 4",
+        "§ 55 písm. b)",
+        "§ 64 ods. 1 písm. f)"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "zákon o ochrane ovzdušia",
+      "cislo": "146/2023 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Rimavská Sobota oznamuje začatie zisťovacieho konania k zmene navrhovanej činnosti „Modernizácia prečerpávacej stanice PS 3 Rimavská Sobota“, ktorej cieľom je umožniť reverzné čerpanie ropy existujúcim ropovodom Družba. Zásah sa týka parciel C-KN v katastrálnom území Tomašová v Rimavskej Sobote; rozsah zásahu dokument neuvádza. Dokument nespomína žiadne chránené územie."
+}

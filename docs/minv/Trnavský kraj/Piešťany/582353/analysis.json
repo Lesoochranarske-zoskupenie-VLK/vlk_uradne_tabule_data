@@ -1,0 +1,180 @@
+{
+  "cislo_konania_spisu": "OU-PN-OSZP-2026/012031-005",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-15",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "do 15 dní odo dňa jeho doručenia (odvolanie)"
+  },
+  "ziadatel_navrhovatel": "Trnavská vodárenská spoločnosť, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Piešťany",
+    "obec": "Banka; Moravany nad Váhom",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Banka",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "257/1",
+              "269/1",
+              "884/1",
+              "1181/2",
+              "1181/3",
+              "1181/4",
+              "1181/5",
+              "1183/1",
+              "1184/1",
+              "1185",
+              "1186/12",
+              "1200",
+              "1214/1",
+              "1255/1",
+              "1262/1",
+              "1262/3",
+              "1263/1",
+              "1264/3",
+              "1264/5",
+              "1264/6"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "406"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Moravany nad Váhom",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "191/1",
+              "203/1",
+              "373/1",
+              "373/3",
+              "450/2",
+              "450/3",
+              "553/13",
+              "555",
+              "556/2",
+              "556/13",
+              "1747/30"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "191",
+              "450/101",
+              "1747/101"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "MORAVANY NAD VÁHOM – BANKA, REKONŠTRUKCIA OCEĽOVÉHO VODOVODNÉHO POTRUBIA DN 200",
+    "nazov_lokality_norm": "Moravany nad Váhom"
+  },
+  "typ_dokumentu": "Rozhodnutie o predĺžení platnosti vodoprávneho povolenia",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rekonštrukcia vodovodného potrubia",
+    "zriadenie vodnej stavby"
+  ],
+  "rozsah_zasahu": "ocele vodovodné potrubie DN 200 (dĺžka nie je v dokumente uvedená)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26",
+        "§ 61 písm. a)",
+        "§ 61 písm. c)"
+      ]
+    },
+    {
+      "nazov": "stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 66",
+        "§ 67",
+        "§ 69",
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 53",
+        "§ 54"
+      ]
+    },
+    {
+      "nazov": "zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Piešťany predĺžil platnosť vodoprávneho povolenia na rekonštrukciu ocefového vodovodného potrubia DN 200 Moravany nad Váhom – Banka do 31. 12. 2029. Stavba zasahuje pozemky v k. ú. Banka a Moravany nad Váhom. Dokument neuvádza, či sa stavba nachádza v chránenom území.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Moravany nad Váhom, okres Piešťany, Trnavský kraj, 922 21, Slovensko",
+          "NAZOV_UEV": "Inovecké dubiny",
+          "KOD_UEV": "SKUEV4006"
+        },
+        {
+          "parcel_label": "Moravany nad Váhom, okres Piešťany, Trnavský kraj, 922 21, Slovensko",
+          "NAZOV_UEV": "Inovecké dubiny",
+          "KOD_UEV": "SKUEV4006"
+        },
+        {
+          "parcel_label": "Moravany nad Váhom, okres Piešťany, Trnavský kraj, 922 21, Slovensko",
+          "NAZOV_UEV": "Inovecké dubiny",
+          "KOD_UEV": "SKUEV4006"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Moravany nad Váhom, okres Piešťany, Trnavský kraj, 922 21, Slovensko",
+          "NATIONALSI": "SKUEV4006",
+          "SITETITLE_": "Inovecké dubiny"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Moravany nad Váhom, okres Piešťany, Trnavský kraj, 922 21, Slovensko",
+          "NATIONALSI": "184",
+          "SITETITLE_": "PP Veľký jarok"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

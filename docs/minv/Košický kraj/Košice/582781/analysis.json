@@ -1,0 +1,89 @@
+{
+  "cislo_konania_spisu": "OU-KE-OSZP3-2026/081623",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "SLOVENSKÝ VODOHOSPODÁRSKY PODNIK, štátny podnik, Povodie Hornádu, odštepný závod",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Košice",
+    "obec": "Košice",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Severné Mesto",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "8368/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "vodný tok Hornád, úsek 37,910 – 38,710 rkm",
+    "nazov_lokality_norm": "Hornád"
+  },
+  "typ_dokumentu": "Oznámenie o plánovanom výrube drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub 57 ks stromov",
+    "výrub krovitého porastu",
+    "nevyhnutný výrub drevín v brehových porastoch"
+  ],
+  "rozsah_zasahu": "57 ks stromov (jaseň 9 ks, agát biely 12 ks, gaštan 1 ks, orech 3 ks, topoľ 11 ks, svíb 1 ks, javor 20 ks) a 40 m² krovitého porastu",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "jaseň (Fraxinus sp.)",
+    "agát biely (Robinia pseudoacacia)",
+    "gaštan (Castanea sp.)",
+    "orech (Juglans sp.)",
+    "topoľ (Populus sp.)",
+    "svíb (Cornus sp.)",
+    "javor (Acer sp.)",
+    "krovitý porast (svíb, trnka, šípka, kalina, baza)",
+    "brehové porasty"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "47 ods. 7",
+        "82 ods. 8"
+      ]
+    },
+    {
+      "nazov": "vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "48 ods. 5 písm. c)",
+        "49 ods. 1 písm. b)"
+      ]
+    },
+    {
+      "nazov": "zákon o ochrane pred povodňami",
+      "cislo": "7/2010 Z. z.",
+      "paragrafy": [
+        "4 ods. 2 písm. e)"
+      ]
+    }
+  ],
+  "zhrnutie": "Slovenský vodohospodársky podnik oznámil nevyhnutný výrub 57 ks drevín (jaseň, agát, topoľ, javor a ďalšie druhy) a 40 m² krovitého porastu na pozemku parc. č. 8368/2 v k.ú. Severné Mesto pri vodnom toku Hornád v úseku 37,910 – 38,710 rkm. Výrub je plánovaný na obdobie vegetačného pokoja v rokoch 2027 – 2028. Dokument neuvádza, či ide o chránené územie, a na toto oznámenie sa nie je možné prihlásiť.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

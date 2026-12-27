@@ -1,0 +1,203 @@
+{
+  "cislo_konania_spisu": "OU-SV-OSZP-2026/000222-019",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-04",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "v lehote 15 dní odo dňa oznámenia rozhodnutia (odvolanie)"
+  },
+  "ziadatel_navrhovatel": "obec Ulič, Ulič 89, 067 67 Ulič, IČO: 00323691",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Snina",
+    "obec": "Ulič",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Ulič",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "vodný tok Ulička",
+    "nazov_lokality_norm": "Ulička"
+  },
+  "typ_dokumentu": "Kolaudačné rozhodnutie a povolenie na vypúšťanie odpadových vôd do povrchových vôd (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "kolaudačné rozhodnutie vodnej stavby",
+    "rozšírenie verejnej kanalizácie",
+    "vypúšťanie odpadových vôd z ČOV do vodného toku",
+    "stabilizácia výustných objektov ČOV"
+  ],
+  "rozsah_zasahu": "Rozšírenie kanalizácie: stoka M, stoka N, stoka O, ČOV 1 a ČOV 2; vypúšťanie Qd = 0,9 m3/d a Qr = 328,5 m3/rok z každej ČOV do vodného toku Ulička",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 33 ods. 2",
+        "§ 46",
+        "§ 53"
+      ]
+    },
+    {
+      "nazov": "vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61 písm. a)",
+        "§ 61 písm. c)",
+        "§ 26 ods. 3",
+        "§ 26",
+        "§ 21 ods. 1 písm. c)",
+        "§ 21 ods. 2 písm. d)",
+        "§ 21 ods. 4 písm. b)",
+        "§ 36 ods. 4",
+        "§ 36 ods. 9",
+        "§ 53 ods. 2",
+        "§ 73 ods. 4 a 6"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 77",
+        "§ 81 ods. 4",
+        "§ 82 ods. 1",
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "zákon o verejných vodovodoch a verejných kanalizáciách",
+      "cislo": "442/2002 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 3",
+        "§ 16",
+        "§ 18"
+      ]
+    },
+    {
+      "nazov": "zákon o regulácii v sieťových odvetviach",
+      "cislo": "276/2001 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "nariadenie vlády o požiadavkách na dosiahnutie dobrého stavu vôd",
+      "cislo": "269/2010 Z. z.",
+      "paragrafy": [
+        "§ 5a ods. 10",
+        "§ 5a ods. 12",
+        "§ 5a ods. 13",
+        "§ 5a ods. 14",
+        "príloha č. 3 časť B",
+        "príloha č. 5",
+        "príloha č. 6 časť A.1.1",
+        "príloha č. 7",
+        "príloha č. 14b časť A.1"
+      ]
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z. z.",
+      "paragrafy": [
+        "§ 177"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Snina vydal kolaudačné rozhodnutie a povolenie na vypúšťanie odpadových vôd z ČOV 1 (rodinný dom č. 200) a ČOV 2 (rodinný dom č. 216) do vodného toku Ulička v k.ú. Ulič pre obec Ulič, súčasťou rozšírenia kanalizácie IV. časť (stoky M, N, O). Vypúšťanie je povolené do 31.10.2036 s limitmi znečistenia podľa NV č. 269/2010 Z. z.; podľa dokumentu nie je spomenutá priama existencia chráneného územia, uvedené je len, že ČOV sa nenachádzajú v chránenej vodohospodárskej oblasti.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NAZOV_UEV": "Ulička",
+          "KOD_UEV": "SKUEV0234"
+        },
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NAZOV_UEV": "Ulička",
+          "KOD_UEV": "SKUEV0234"
+        },
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NAZOV_UEV": "Ulička",
+          "KOD_UEV": "SKUEV0234"
+        },
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NAZOV_UEV": "Ulička",
+          "KOD_UEV": "SKUEV0234"
+        },
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NAZOV_UEV": "Ulička",
+          "KOD_UEV": "SKUEV0234"
+        },
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NAZOV_UEV": "Ulička",
+          "KOD_UEV": "SKUEV0234"
+        },
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NAZOV_UEV": "Ulička",
+          "KOD_UEV": "SKUEV0234"
+        },
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NAZOV_UEV": "Ulička",
+          "KOD_UEV": "SKUEV0234"
+        },
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NAZOV_UEV": "Ulička",
+          "KOD_UEV": "SKUEV0234"
+        },
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NAZOV_UEV": "Ulička",
+          "KOD_UEV": "SKUEV0234"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NATIONALSI": "SKUEV0234",
+          "SITETITLE_": "Ulička"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NATIONALSI": "889",
+          "SITETITLE_": "PP Ulička"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Ulička, Kolbasov, okres Snina, Prešovský kraj, 067 66, Slovensko",
+          "NATIONALSI": "SKCHVU002",
+          "SITETITLE_": "Bukovské vrchy"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

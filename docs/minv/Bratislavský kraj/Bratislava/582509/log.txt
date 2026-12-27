@@ -103,3 +103,92 @@ RuntimeError: Error extracting text from PDF: litellm.APIConnectionError: Gemini
   }
 }
 
+[2026-12-27 18:56:18] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582509'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582509/orig.pdf
+Converting document to text...
+Info: Fitz extracted text is too short (0 chars). Falling back to LLM OCR.
+Info: Sending 5 page images to anthropic/claude-haiku-5-5 for OCR.
+LLM_cost: {"cost": 0.006838799999999999}
+LLM_tokens: {"input": 14308, "output": 10816, "total": 25124, "cached": 0}
+Info: Received OCR text from LLM.
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582509/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61 písm. a)' zákona '364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16 ods. 1' zákona '25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5' zákona 'NR SR č. 525/2003 Z.z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v spojení s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 4 ods. 1' zákona '180/2013 Z. z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, v súlade s ustanoveniami'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '5' zákona '180/2013 Z. z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, v súlade s ustanoveniami'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '7' zákona '180/2013 Z. z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, v súlade s ustanoveniami'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26 ods. 1' zákona 'vodného zákona a podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 60' zákona '25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 66' zákona 'stavebného zákona. 14) Stavebník je povinný každú zmenu oproti, alebo nad rámec tohto rozhodnutia prerokovať a schváliť tunajším úradom. 15) Pri uskut'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582509/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0038227999999999995}
+LLM_tokens: {"input": 17333, "output": 4179, "total": 21512, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582509/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582509/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Bratislavský kraj', 'okres': 'Bratislava', 'obec': 'Bratislava', 'katastralne_uzemia': [{'nazov': 'Petržalka', 'parcely': [{'typ': 'C', 'cisla': ['2843/92', '2843/29', '2843/83', '2843/67', '2843/75', '2843/81', '2843/30', '2843/93', '2843/302', '2843/303', '2843/57', '2843/119', '2843/202', '2843/203', '2843/204', '2843/205', '2843/206', '2843/207', '2843/208', '2843/209', '2843/210', '2843/211', '2843/212', '2843/213', '2843/214', '2843/215', '2843/216', '2843/217', '2843/218', '2843/116', '2843/188', '2843/187', '2843/103', '2843/105', '2843/106', '2843/107', '2843/108', '2843/109', '2843/111', '2843/118', '2843/94', '2845/8', '2845/25']}, {'typ': 'E', 'cisla': ['9-6080/2']}]}], 'lokalita_zastavane_uzemie': True, 'nazov_lokality': 'Tematínska ulica – Antolská ulica', 'nazov_lokality_norm': 'Tematínska, Bratislava'}
+data: {'kraj': 'Bratislavský kraj', 'okres': 'Bratislava', 'obec': 'Bratislava', 'katastralne_uzemia': [{'nazov': 'Petržalka', 'parcely': [{'typ': 'C', 'cisla': ['2843/92', '2843/29', '2843/83', '2843/67', '2843/75', '2843/81', '2843/30', '2843/93', '2843/302', '2843/303', '2843/57', '2843/119', '2843/202', '2843/203', '2843/204', '2843/205', '2843/206', '2843/207', '2843/208', '2843/209', '2843/210', '2843/211', '2843/212', '2843/213', '2843/214', '2843/215', '2843/216', '2843/217', '2843/218', '2843/116', '2843/188', '2843/187', '2843/103', '2843/105', '2843/106', '2843/107', '2843/108', '2843/109', '2843/111', '2843/118', '2843/94', '2845/8', '2845/25']}, {'typ': 'E', 'cisla': ['9-6080/2']}]}], 'lokalita_zastavane_uzemie': True, 'nazov_lokality': 'Tematínska ulica – Antolská ulica', 'nazov_lokality_norm': 'Tematínska, Bratislava'}
+ku_name:Petržalka obec:Bratislava okres:Bratislava kraj:Bratislavský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: bratislavsky norm_okres: bratislava norm_obec: bratislava norm_ku: petrzalka
+_get_nationalCadastralZoningReferences() norm_kraj: bratislavsky norm_okres: bratislava norm_obec: None norm_ku: petrzalka
+_get_nationalCadastralZoningReferences() found_ids: {'804959'}
+nationalCadastralZoningReferences: ['804959']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.34 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['2843/92', '2843/29', '2843/83', '2843/67', '2843/75', '2843/81', '2843/30', '2843/93', '2843/302', '2843/303', '2843/57', '2843/119', '2843/202', '2843/203', '2843/204', '2843/205', '2843/206', '2843/207', '2843/208', '2843/209', '2843/210', '2843/211', '2843/212', '2843/213', '2843/214', '2843/215', '2843/216', '2843/217', '2843/218', '2843/116', '2843/188', '2843/187', '2843/103', '2843/105', '2843/106', '2843/107', '2843/108', '2843/109', '2843/111', '2843/118', '2843/94', '2845/8', '2845/25']}' v KU 'Petržalka' sa nenašli dáta.
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp_uo/ogc/features/v1/collections/CP.CadastralParcelUO/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.25 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'E', 'cisla': ['9-6080/2']}' v KU 'Petržalka' sa nenašli dáta.
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.30 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['2843/92', '2843/29', '2843/83', '2843/67', '2843/75', '2843/81', '2843/30', '2843/93', '2843/302', '2843/303', '2843/57', '2843/119', '2843/202', '2843/203', '2843/204', '2843/205', '2843/206', '2843/207', '2843/208', '2843/209', '2843/210', '2843/211', '2843/212', '2843/213', '2843/214', '2843/215', '2843/216', '2843/217', '2843/218', '2843/116', '2843/188', '2843/187', '2843/103', '2843/105', '2843/106', '2843/107', '2843/108', '2843/109', '2843/111', '2843/118', '2843/94', '2845/8', '2845/25']}' v KU 'Petržalka' sa nenašli dáta.
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp_uo/ogc/features/v1/collections/CP.CadastralParcelUO/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 3.31 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'E', 'cisla': ['6080/2']}' v KU 'Petržalka' sa nenašli dáta.
+Fallback to OBEC: Bratislava
+_get_nationalCadastralZoningReferences() norm_kraj: bratislavsky norm_okres: bratislava norm_obec: bratislava norm_ku: None
+_get_nationalCadastralZoningReferences() norm_kraj: bratislavsky norm_okres: None norm_obec: bratislava norm_ku: None
+_get_nationalCadastralZoningReferences() norm_kraj: None norm_okres: None norm_obec: bratislava norm_ku: None
+Fallback to OBEC failed: Nenašlo sa žiadne katastrálne uzemie pre zadané parametre kraj:None, okres:None, obec:Bratislava, katastralneUzemie:None
+No geometries were found.
+nazov_lokality: Tematínska, Bratislava
+get_geometry_of_a_geoname nazov_lokality: Tematínska, Bratislava
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Bratislava, Bratislava, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Bratislava, Bratislava, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Bratislava, Bratislavský kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Bratislava, Slovensko
+response: <Response [200]>
+normalized: {'lat': 48.1065525, 'lon': 17.1104749, 'formatted_address': 'Tematínska, 851 05 Bratislava, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** 851 05 Bratislava, Slovakia
+response: <Response [200]>
+gdf_geoname: None
+geoname_query: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582509 ---
+  download_and_text   :  34.98 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  15.55 s
+  gis_processing      :   5.77 s
+  CELKOVÝ ČAS         :  56.30 s
+------------------------------------------
+Dokument 582509 bol úspešne spracovaný.

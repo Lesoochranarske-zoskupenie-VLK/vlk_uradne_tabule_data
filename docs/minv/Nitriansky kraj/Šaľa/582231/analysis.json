@@ -1,0 +1,75 @@
+{
+  "cislo_konania_spisu": "OU-SA-OSZP-2024/0011028-2",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-14",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 5 pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": "Základná škola s materskou školou Jozefa Murgaša",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Šaľa",
+    "obec": "Šaľa",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Šaľa",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2667/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "areál Základnej školy s materskou školou Jozefa Murgaša, Horná 22, 927 01 Šaľa",
+    "nazov_lokality_norm": "Základná škola s materskou školou Jozefa Murgaša, Horná 22, Šaľa"
+  },
+  "typ_dokumentu": "Zverejnenie informácie o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín rastúcich mimo les",
+    "výrub 2 ks lipy",
+    "výrub 1 ks brezy",
+    "výrub 2 ks javora"
+  ],
+  "rozsah_zasahu": "5 stromov (2 ks lipa, 1 ks breza, 2 ks javor)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "lipa",
+    "breza",
+    "javor"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 19 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Základná škola s materskou školou Jozefa Murgaša v Šali žiada o súhlas na výrub 5 drevín rastúcich mimo les (2 lipy, 1 breza, 2 javory) na pozemku registra C č. 2667/1 v areáli školy. Dôvodom je zlý zdravotný stav stromov, ktoré ohrozujú chodcov a elektrické vedenie. Dokument neuvádza, či sa územie nachádza v chránenom území.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

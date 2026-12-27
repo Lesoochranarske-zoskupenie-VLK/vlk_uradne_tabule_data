@@ -1,7 +1,7 @@
 [
   {
-    "date": "2026-12-16 23:43:08",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582444 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=4&odbor=10&sekcia=uradna-tabula&subor=582444): Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+    "date": "2026-12-27 19:03:54",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['260', '274', '273', '268', '167', '168', '233', '152', '149', '310', '318', '326', '142', '163', '264', '153', '154', '155', '303', '304', '309', '320', '319', '324', '315', '317', '314', '300', '301', '139']}' v KU 'Senec' sa nenašli dáta."
   }
 ]

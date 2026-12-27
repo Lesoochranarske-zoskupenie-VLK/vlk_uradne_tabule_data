@@ -1,0 +1,408 @@
+{
+  "cislo_konania_spisu": "OU-MA-OSZP-2026/035550-007",
+  "cislo_rozhodnutia": "OU-MA-OSZP-2026/035550-0060497/2026",
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu je možné podľa §§ 53 a 54 zákona č. 71/1967 Zb. o správnom konaní podať odvolanie v lehote 15 dní odo dňa jeho doručenia na Okresnom úrade Malacky, odbor starostlivosti o životné prostredie, Záhorácka 2942/60 A, 901 26 Malacky."
+  },
+  "ziadatel_navrhovatel": "Obec Plavecký Mikuláš",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Malacky",
+    "obec": "Plavecký Mikuláš",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Plavecký Mikuláš",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "4665/3",
+              "700/26",
+              "700/113",
+              "700/286",
+              "700/25",
+              "700/...",
+              "704/1",
+              "704/3",
+              "704/4",
+              "704/17",
+              "2/1",
+              "5849",
+              "5854",
+              "2976/1",
+              "2976/4",
+              "2971",
+              "3100/1",
+              "3100/11",
+              "3100/18",
+              "57",
+              "213/3",
+              "375",
+              "3060/1",
+              "3060/2",
+              "3040/3",
+              "22"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "3203",
+              "2974",
+              "2970",
+              "2979/1",
+              "4728",
+              "4475",
+              "4476",
+              "5084",
+              "5062/2",
+              "4740",
+              "3193",
+              "3077",
+              "3076",
+              "3073",
+              "3072",
+              "3069",
+              "3057/1",
+              "3056/2",
+              "3054",
+              "3053",
+              "3050",
+              "3048",
+              "3045",
+              "3044",
+              "3041/2",
+              "3041/1",
+              "3036",
+              "302"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "ČOV a splašková kanalizácia v obci Plavecký Mikuláš",
+    "nazov_lokality_norm": "Plavecký Mikuláš"
+  },
+  "typ_dokumentu": "Kolaudačné rozhodnutie (povolenie na trvalé užívanie vodnej stavby, dočasné užívanie na skúšobnú prevádzku a povolenie na osobitné užívanie vôd)",
+  "kategorie_vlk": [
+    "VYSTAVBA_V_PRIRODE",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "trvalé užívanie vodnej stavby SO 401 Splašková kanalizácia",
+    "dočasné užívanie vodnej stavby na skúšobnú prevádzku ČOV",
+    "vypúšťanie splaškových odpadových vôd z ČOV do vodného toku Oliva (recipient Libuša)",
+    "osobitné užívanie vôd – odber podzemnej vody zo studne",
+    "úprava koryta toku na dĺžke 6 m",
+    "vyvedenie VN prípojky a trafostanice"
+  ],
+  "rozsah_zasahu": "Splašková kanalizácia z PVC potrubia DN 300 so stokami, prípojkami a šachtami; ČOV pre 1200 EO; max. prietok 4,54 l/s, priemerný prietok 2,08 l/s, Qmax denné 180 m3/deň, ročné vypúšťanie 65 700 m3/rok; odber podzemnej vody 0,30 l/s; úprava koryta toku na dĺžke 6 m.",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 6 ods. 6",
+        "§ 21 ods. 1 písm. b)",
+        "§ 21 ods. 1 písm. c)",
+        "§ 21 ods. 2 písm. d)",
+        "§ 21 ods. 4",
+        "§ 22",
+        "§ 24",
+        "§ 26 ods. 1",
+        "§ 26 ods. 3",
+        "§ 36 ods. 9",
+        "§ 61",
+        "§ 73 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z.z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 82",
+        "§ 84",
+        "§ 84 ods. 2",
+        "§ 84 ods. 5",
+        "§ 140"
+      ]
+    },
+    {
+      "nazov": "Zákon o územnom plánovaní a stavebnom poriadku",
+      "cislo": "50/1976 Z.z.",
+      "paragrafy": [
+        "§ 82 ods. 1",
+        "§ 84 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 46",
+        "§ 47",
+        "§ 53",
+        "§ 54"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o verejných vodovodoch a verejných kanalizáciách",
+      "cislo": "442/2002 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o regulácii v sieťových odvetviach",
+      "cislo": "276/2001 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z.z.",
+      "paragrafy": [
+        "§ 4 ods. 1 písm. a)"
+      ]
+    },
+    {
+      "nazov": "Nariadenie vlády SR o požiadavkach na dosiahnutie dobrého stavu vôd",
+      "cislo": "269/2010 Z.z.",
+      "paragrafy": [
+        "§ 5 ods. 13"
+      ]
+    },
+    {
+      "nazov": "Vyhláška MŽP SR, ktorou sa vykonávajú niektoré ustanovenia stavebného zákona",
+      "cislo": "453/2000 Z.z.",
+      "paragrafy": [
+        "§ 17 až 20"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Malacky vydal kolaudačné rozhodnutie obci Plavecký Mikuláš na trvalé užívanie splaškovej kanalizácie (cca DN 300 stoky a prípojky), dočasné užívanie ČOV na skúšobnú prevádzku do 31.07.2027 a povolenie na vypúšťanie vyčistených vôd do vodného toku Oliva, ako aj na odber podzemnej vody zo studne (0,30 l/s) do 31.12.2036. Stavba sa nachádza v katastri obce Plavecký Mikuláš a v dokumente nie je uvedené, či zasahuje chránené územie. Proti rozhodnutiu je možné podať odvolanie do 15 dní od doručenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NAZOV_UEV": "Biele hory",
+          "KOD_UEV": "SKUEV0267"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NATIONALSI": "SKUEV0267",
+          "SITETITLE_": "Biele hory"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NATIONALSI": "SKUEV0163",
+          "SITETITLE_": "Rudava"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NATIONALSI": "1015",
+          "SITETITLE_": "PR Čierna skala"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NATIONALSI": "1147",
+          "SITETITLE_": "PP Deravá skala"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NATIONALSI": "84",
+          "SITETITLE_": "NPR Kršlenica"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NATIONALSI": "886",
+          "SITETITLE_": "PP Bukovina"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NATIONALSI": "114",
+          "SITETITLE_": "PR Nové pole"
+        },
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NATIONALSI": "1193",
+          "SITETITLE_": "CHA Rudava"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Plavecký Mikuláš, okres Malacky, Bratislavský kraj, 906 35, Slovensko",
+          "NATIONALSI": "SKCHVU014",
+          "SITETITLE_": "Malé Karpaty"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

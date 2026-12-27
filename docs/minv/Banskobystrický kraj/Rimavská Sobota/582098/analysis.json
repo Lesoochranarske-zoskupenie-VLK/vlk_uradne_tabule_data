@@ -1,0 +1,87 @@
+{
+  "cislo_konania_spisu": "OU-RS-OSZP-2026/020928",
+  "cislo_rozhodnutia": "OU-RS-OSZP-2026/020928-015",
+  "datum_dokumentu": "2026-12-10",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Odvolanie: navrhovateľ a dotknutá obec do 15 dní odo dňa doručenia záväzného stanoviska zo zisťovacieho konania; dotknutá verejnosť do 15 dní odo dňa zverejnenia záväzného stanoviska zo zisťovacieho konania v centrálnom informačnom systéme."
+  },
+  "ziadatel_navrhovatel": "AGROTERRA, spol. s r. o.",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Rimavská Sobota",
+    "obec": "Hubovo",
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oprava zrejmej nesprávnosti Záväzného stanoviska zo zisťovacieho konania (doplnenie poučenia)",
+  "kategorie_vlk": [
+    "POLNOHOSPODARSTVO",
+    "INE"
+  ],
+  "typ_zasahu": [
+    "chov oviec",
+    "doplnenie technológie farmy",
+    "fotovoltaická elektráreň (FVE)"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 29 ods. 12",
+        "§ 29 ods. 16",
+        "§ 29 ods. 20",
+        "§ 30 ods. 1",
+        "§ 30 ods. 2",
+        "§ 30 ods. 7",
+        "§ 3 písm. t)",
+        "§ 53 ods. 1 písm. c)",
+        "§ 56 písm. b)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 3 ods. 1 písm. e)",
+        "§ 4 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 1 ods. 2",
+        "§ 47 ods. 6"
+      ]
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z. z.",
+      "paragrafy": [
+        "§ 178 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Rimavská Sobota opravil zrejmú nesprávnosť v Záväznom stanovisku zo zisťovacieho konania č. OU-RS-OSZP-2026/020928-014 k zmene navrhovanej činnosti „Farma na chov oviec – doplnenie technológie a FVE“ navrhovateľa AGROTERRA, spol. s r. o. v obci Hubovo, a doplnil chýbajúce poučenie o odvolaní. Dokument sa týka chovu oviec a výstavby fotovoltaickej elektrárne, rozsah zásahu nie je v texte uvedený. Dokument neobsahuje informáciu o zasahovaní chráneného územia."
+}

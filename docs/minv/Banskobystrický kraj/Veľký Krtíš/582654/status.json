@@ -1,7 +1,17 @@
 [
   {
-    "date": "2026-12-21 23:57:35",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582654 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=43&odbor=10&sekcia=uradna-tabula&subor=582654): Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+    "date": "2026-12-27 18:48:49",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['1371', '1374/1', '4905', '4904', '4616', '549', '554', '1384/2', '1385/1']}' v KU 'Balog nad Ipľom' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:48:49",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['2119/13', '2119/17', '2116/16', '2234/2', '428/5', '2234/1', '2258/2']}' v KU 'Balog nad Ipľom' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:48:51",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
   }
 ]

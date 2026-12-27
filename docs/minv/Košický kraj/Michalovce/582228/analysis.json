@@ -1,0 +1,62 @@
+{
+  "cislo_konania_spisu": "OU-MI-OSZP-2026/024970-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-14",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 5 pracovných dní od zverejnenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "Obec Laškovce",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Michalovce",
+    "obec": "Laškovce",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Laškovce",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "32/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Informácia o začatí správneho konania (§ 82 ods. 7 zákona o OPaK)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub dreviny rastúcej mimo lesa",
+    "výrub 1 ks dreviny (borovica)"
+  ],
+  "rozsah_zasahu": "1 ks borovica, obvod kmeňa 301 cm",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "borovica"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 82 ods. 3",
+        "§ 47 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Laškovce žiada o súhlas na výrub 1 ks borovice s obvodom kmeňa 301 cm rastúcej mimo lesa na parcele C KN 32/1 v k. ú. Laškovce, z dôvodu znečisťovania a poškodzovania rodinnej hrobky ihličím a živicou. Dokument je oznámením o začatí konania, v dokumente nie je uvedené, že by zásah zasahoval chránené územie. Účastníci sa môžu prihlásiť do 5 pracovných dní od zverejnenia."
+}

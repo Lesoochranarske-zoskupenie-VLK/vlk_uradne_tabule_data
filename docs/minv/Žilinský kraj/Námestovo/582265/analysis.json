@@ -1,0 +1,57 @@
+{
+  "cislo_konania_spisu": "OU-NO-OSZP-2026/028863",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-15",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "V súlade s § 82 ods. 3 zákona do 5 pracovných dní od zverejnenia oznámenia na Okresnom úrade Námestove, odbore starostlivosti o životné prostredie, Miestneho priemyslu 571, 029 01 Námestovo alebo elektronicky na oszp.no@minv.sk"
+  },
+  "ziadatel_navrhovatel": null,
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Námestovo",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Slanica",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "17/10",
+              "17/16"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 82 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Námestovo oznámil začatie správneho konania o žiadosti o súhlas na výrub drevín na parcelách C-KN 17/10 a C-KN 17/16 v k. ú. Slanica. Rozsah výrubu nie je v dokumente uvedený. Dokument neuvádza, či sa lokalita nachádza v chránenom území."
+}

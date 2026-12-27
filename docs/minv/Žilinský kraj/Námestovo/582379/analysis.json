@@ -1,0 +1,103 @@
+{
+  "cislo_konania_spisu": "OU-NO-OSZP-2026/026695-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-15",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "najneskôr do 7 pracovných dní odo dňa doručenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "Obec Novoť",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Námestovo",
+    "obec": "Novoť",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Novoť",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "6420/31",
+              "6420/35",
+              "6420/39"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "8173/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "lokalita podľa pasportu ciest „MK4-2“",
+    "nazov_lokality_norm": "MK4-2, Novoť"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania o stavebnom zámere verejnou vyhláškou",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "predĺženie verejného vodovodu",
+    "splašková kanalizácia",
+    "vodovodné a kanalizačné prípojky",
+    "kanalizačné odbočky",
+    "betónové šachty DN 1000"
+  ],
+  "rozsah_zasahu": "vodovod 62,0 m (vetva I-A-11a), vodovodné prípojky 16,0 m (5 ks), kanalizačná stoka A2 90,0 m, 6 kanalizačných odbočiek, 3 šachty DN 1000",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 51 ods. 1 až 3",
+        "§ 51 ods. 2",
+        "§ 51 ods. 3",
+        "§ 53 ods. 2",
+        "§ 52 ods. 4",
+        "§ 52 ods. 5",
+        "§ 52 ods. 6",
+        "§ 52 ods. 7",
+        "§ 60"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon (zákon o vodách)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26 ods. 1 a 4",
+        "§ 61 písm. a) a c)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok (zákon o správnom konaní)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 17",
+        "§ 18 ods. 3",
+        "§ 26",
+        "§ 33 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Novoť žiada o vydanie rozhodnutia o stavebnom zámere vodnej stavby „Vodovod a kanalizácia Novoť MK 4-2“, ktorá zahŕňa predĺženie vodovodu (62 m), splaškovej kanalizácie (90 m) a prípojok v obci Novoť. Stavba sa realizuje v miestnych štrkových komunikáciách v obci a dokument nespomína zásah do chráneného územia. Účastníci konania môžu podávať návrhy, pripomienky a námietky do 7 pracovných dní od doručenia oznámenia."
+}

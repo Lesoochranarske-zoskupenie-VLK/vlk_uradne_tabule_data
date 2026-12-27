@@ -1,0 +1,72 @@
+{
+  "cislo_konania_spisu": "OU-PU-OSZP-2026/001799",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-15",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "v lehote do 5 pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": "Branislav Luhový",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Púchov",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": null,
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1856/5"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín rastúcich mimo les",
+    "výrub 22 ks topoľ osikový",
+    "výrub 2 ks borovica lesná",
+    "výrub 6 ks vŕba biela"
+  ],
+  "rozsah_zasahu": "30 ks drevín: 22 ks topoľ osikový (obvod 75–260 cm), 2 ks borovica lesná (obvod 45 cm), 6 ks vŕba biela (obvod 70–180 cm); obvody merané vo výške 130 cm",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "topoľ osikový",
+    "borovica lesná",
+    "vŕba biela"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 82 ods. 3",
+        "§ 82 ods. 6",
+        "§ 47 ods. 3"
+      ]
+    },
+    {
+      "nazov": "zákon o elektronickej podobe výkonu verejnej moci",
+      "cislo": null,
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Púchov oznámil začatie konania o žiadosti Branislava Luhového o súhlas na výrub 30 drevín rastúcich mimo les (22 ks topoľ osikový, 2 ks borovica lesná, 6 ks vŕba biela) na pozemku KN-C 1856/5. Výrub má umožniť terénne úpravy na pozemku zarastenom náletovými drevinami. Dokument neuvádza, že by sa dotýkal chráneného územia."
+}

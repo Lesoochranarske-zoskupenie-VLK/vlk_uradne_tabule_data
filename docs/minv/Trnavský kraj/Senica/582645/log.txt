@@ -158,3 +158,63 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:27:36] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582645'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582645/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582645/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0020529}
+LLM_tokens: {"input": 7689, "output": 2568, "total": 10257, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582645/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582645/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Trnavský kraj', 'okres': 'Senica', 'obec': 'Kúty', 'katastralne_uzemia': [{'nazov': 'Kúty', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'ťažobné stredisko TJ Kúty', 'nazov_lokality_norm': 'Kúty'}
+data: {'kraj': 'Trnavský kraj', 'okres': 'Senica', 'obec': 'Kúty', 'katastralne_uzemia': [{'nazov': 'Kúty', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'ťažobné stredisko TJ Kúty', 'nazov_lokality_norm': 'Kúty'}
+ku_name:Kúty obec:Kúty okres:Senica kraj:Trnavský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trnavsky norm_okres: senica norm_obec: kuty norm_ku: ty
+_get_nationalCadastralZoningReferences() norm_kraj: trnavsky norm_okres: senica norm_obec: None norm_ku: ty
+_get_nationalCadastralZoningReferences() norm_kraj: trnavsky norm_okres: None norm_obec: None norm_ku: ty
+_get_nationalCadastralZoningReferences() norm_kraj: None norm_okres: None norm_obec: None norm_ku: ty
+_get_nationalCadastralZoningReferences() norm_kraj: None norm_okres: None norm_obec: None norm_ku: None
+[ERROR]: Nájdených príliš veľa katastrálnych území (3559), pravdepodobne je niekde chyba.
+Fallback to OBEC: Kúty
+_get_nationalCadastralZoningReferences() norm_kraj: trnavsky norm_okres: senica norm_obec: kuty norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'830038'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.04 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Kúty
+get_geometry_of_a_geoname nazov_lokality: Kúty
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Kúty, Slovensko
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((16.96231 48.63232, 16.96232 48.63232...  ...  Kúty, okres Senica, Trnavský kraj, 908 01, Slo...
+1  POLYGON ((17.04181 48.65461, 17.04207 48.65453...  ...       Kúty, okres Senica, Trnavský kraj, Slovensko
+
+[2 rows x 11 columns]
+geoname_query: Kúty, Kúty, Slovensko
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((16.96231 48.63232, 16.96232 48.63232...  ...  Kúty, okres Senica, Trnavský kraj, 908 01, Slo...
+1  POLYGON ((17.04181 48.65461, 17.04207 48.65453...  ...       Kúty, okres Senica, Trnavský kraj, Slovensko
+
+[2 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582645/gis.geojson...
+Intersections with protected areas...
+Found 4 intersecting parcels with 'UEV'.
+Found 2 intersecting parcels with 'CHVU'.
+intersections: {'UEV': [{'parcel_label': 'Kúty, okres Senica, Trnavský kraj, 908 01, Slovensko', 'NATIONALSI': 'SKUEV0314', 'SITETITLE_': 'Morava'}, {'parcel_label': 'Kúty, okres Senica, Trnavský kraj, 908 01, Slovensko', 'NATIONALSI': 'SKUEV0311', 'SITETITLE_': 'Kačenky'}, {'parcel_label': 'Kúty, okres Senica, Trnavský kraj, 908 01, Slovensko', 'NATIONALSI': 'SKUEV0165', 'SITETITLE_': 'Kútsky les'}, {'parcel_label': 'Kúty, okres Senica, Trnavský kraj, 908 01, Slovensko', 'NATIONALSI': 'SKUEV0904', 'SITETITLE_': 'Gbelský les'}], 'CHVU': [{'parcel_label': 'Kúty, okres Senica, Trnavský kraj, 908 01, Slovensko', 'NATIONALSI': 'SKCHVU016', 'SITETITLE_': 'Záhorské Pomoravie'}, {'parcel_label': 'Kúty, okres Senica, Trnavský kraj, Slovensko', 'NATIONALSI': 'SKCHVU016', 'SITETITLE_': 'Záhorské Pomoravie'}]}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Senica/582645/analysis.json...
+
+--- Časy spracovania dokumentu 582645 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :   9.81 s
+  gis_processing      :   1.03 s
+  CELKOVÝ ČAS         :  10.84 s
+------------------------------------------
+Dokument 582645 bol úspešne spracovaný.

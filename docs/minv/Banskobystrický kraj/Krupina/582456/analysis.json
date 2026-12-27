@@ -1,0 +1,58 @@
+{
+  "cislo_konania_spisu": "OU-KA-OSZP-2026/001296",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "v lehote do 23.12.2026"
+  },
+  "ziadatel_navrhovatel": null,
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Krupina",
+    "obec": "Krupina",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Krupina",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "6137/3"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie o začatí konania",
+  "kategorie_vlk": [
+    "VYSTAVBA_V_PRIRODE"
+  ],
+  "typ_zasahu": [
+    "oplotenie pozemku"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "2. stupeň"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 13 ods. 2 písm.",
+        "§ 82 ods. 7"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Krupina upovedomuje o začatom konaní o vydanie súhlasu na oplotenie pozemku na parcele KN C č. 6137/3 v k. ú. Krupina podľa § 13 ods. 2 zákona o ochrane prírody a krajiny. Dokument neuvádza rozsah oplotenia ani žiadateľa. Podľa textu ide o zásah v režime 2. stupňa ochrany, čo naznačuje dotyk chráneného územia."
+}

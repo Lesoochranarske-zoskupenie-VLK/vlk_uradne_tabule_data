@@ -1,0 +1,102 @@
+{
+  "cislo_konania_spisu": "OU-TN-OSZP3-2026/059388",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "najneskôr do 8 dní odo dňa doručenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "DIPLOMATIC Invest s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Trenčín",
+    "obec": "Veľké Bierovce",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Veľké Bierovce",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "532/1",
+              "532/16",
+              "532/17",
+              "545/64",
+              "545/46"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "areál IBV Ohrady",
+    "nazov_lokality_norm": "IBV Ohrady"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania o zmene vodnej stavby pred jej dokončením a upustenie od ústneho pojednávania (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "zmena vodnej stavby pred dokončením",
+    "verejný vodovod",
+    "verejná splašková kanalizácia",
+    "predĺženie vetvy vodovodu potrubia XXIV o 46,5 m"
+  ],
+  "rozsah_zasahu": "predĺženie vetvy vodovodu (potrubia „XXIV“) o 46,5 m",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18 ods. 2",
+        "§ 32 ods. 3"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1",
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61",
+        "§ 73 ods. 4"
+      ]
+    },
+    {
+      "nazov": "stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 61",
+        "§ 61 ods. 2",
+        "§ 61 ods. 4",
+        "§ 68",
+        "§ 69 ods. 2",
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Oznámenie Okresného úradu Trenčín o začatí vodoprávneho konania o zmene vodnej stavby „IBV OHRADY - Veľké Bierovce, 1. etapa“ (SO 05.1 verejný vodovod, SO 06 splašková kanalizácia) na žiadosť spoločnosti DIPLOMATIC Invest s.r.o. Zmena spočíva v predĺžení vetvy vodovodu potrubia XXIV o 46,5 m na parcelách v k. ú. Veľké Bierovce. Dokument neuvádza, že by zásah zasahoval chránené územie, a účastníci môžu podať námietky do 8 dní od doručenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

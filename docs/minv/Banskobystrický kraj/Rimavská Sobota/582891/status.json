@@ -1,7 +1,52 @@
 [
   {
-    "date": "2026-12-23 22:25:41",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582891 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=42&odbor=10&sekcia=uradna-tabula&subor=582891): Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+    "date": "2026-12-27 18:46:44",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['8608']}' v KU 'Klenovec' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:46:44",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['301/3', '572/1']}' v KU 'Rovné' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:46:45",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['1137/2', '1137/1']}' v KU 'Ratkovská Suchá' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:46:45",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['1137/2', '1137/1']}' v KU 'Ratkovská Suchá' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:46:46",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['455/13', '455/14']}' v KU 'Rimavské Brezovo' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:46:46",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['1092/2']}' v KU 'Babinec' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:46:46",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['900/2']}' v KU 'Kyjatice' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:46:47",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['2043', '2044']}' v KU 'Rimavská Baňa' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:46:47",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['1284/3', '1284/1', '1283', '1282', '1281']}' v KU 'Rimavica' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:46:51",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
   }
 ]

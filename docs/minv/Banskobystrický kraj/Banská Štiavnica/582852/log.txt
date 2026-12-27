@@ -103,3 +103,87 @@ RuntimeError: Error extracting text from PDF: litellm.APIConnectionError: Gemini
   }
 }
 
+[2026-12-27 18:42:26] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Banská Štiavnica/582852'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Banská Štiavnica/582852/orig.pdf
+Converting document to text...
+Info: Fitz extracted text is too short (0 chars). Falling back to LLM OCR.
+Info: Sending 3 page images to anthropic/claude-haiku-5-5 for OCR.
+LLM_cost: {"cost": 0.0021652}
+LLM_tokens: {"input": 8632, "output": 2604, "total": 11236, "cached": 0}
+Info: Received OCR text from LLM.
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Banská Štiavnica/582852/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 47 ods. 7' zákona 'druhej vety zákona o ochrane prírody orgán ochrany prírody je povinný zverejniť oznámenie na svojom webovom sídle, a to najneskôr do troch pracovných'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'odseku 7' zákona 'možno vykonať len na základe súhlasného stanoviska orgánu ochrany prírody podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'odseku 8 písm. a)' zákona 'alebo v rozsahu obmedzenia alebo podmienok uskutočnenia výrubu určených podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'odseku 8 písm. b)' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'odseku 8 písm. c)' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 9 ods. 2 písm. a)' zákona '272/2016 Z. z. | | Zastúpená osoba: | Ministerstvo vnútra Slovenskej republiky, SK IČO 00151866 | | Spôsob autorizácie: | kvalifikovaný elektronický p'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Banská Štiavnica/582852/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.002477}
+LLM_tokens: {"input": 8820, "output": 3190, "total": 12010, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Banská Štiavnica/582852/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Banská Štiavnica/582852/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Banskobystrický kraj', 'okres': 'Banská Štiavnica', 'obec': 'Banská Belá', 'katastralne_uzemia': [{'nazov': 'Banská Belá', 'parcely': [{'typ': 'C', 'cisla': ['6266/1', '6266/9']}]}, {'nazov': 'Banská Štiavnica', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': '1/51 Banská Belá sanácia zosuvu', 'nazov_lokality_norm': 'Banská Belá'}
+data: {'kraj': 'Banskobystrický kraj', 'okres': 'Banská Štiavnica', 'obec': 'Banská Belá', 'katastralne_uzemia': [{'nazov': 'Banská Belá', 'parcely': [{'typ': 'C', 'cisla': ['6266/1', '6266/9']}]}, {'nazov': 'Banská Štiavnica', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': '1/51 Banská Belá sanácia zosuvu', 'nazov_lokality_norm': 'Banská Belá'}
+ku_name:Banská Belá obec:Banská Belá okres:Banská Štiavnica kraj:Banskobystrický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: banskobystricky norm_okres: banska stiavnica norm_obec: banska bela norm_ku: banska bela
+_get_nationalCadastralZoningReferences() found_ids: {'801038'}
+nationalCadastralZoningReferences: ['801038']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.31 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['6266/1', '6266/9']}' v KU 'Banská Belá' sa nenašli dáta.
+ku_name:Banská Štiavnica obec:Banská Belá okres:Banská Štiavnica kraj:Banskobystrický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: banskobystricky norm_okres: banska stiavnica norm_obec: banska bela norm_ku: banska stiavnica
+_get_nationalCadastralZoningReferences() norm_kraj: banskobystricky norm_okres: banska stiavnica norm_obec: None norm_ku: banska stiavnica
+_get_nationalCadastralZoningReferences() found_ids: {'801470'}
+nationalCadastralZoningReferences: ['801470']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.39 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+Fallback to OBEC: Banská Belá
+_get_nationalCadastralZoningReferences() norm_kraj: banskobystricky norm_okres: banska stiavnica norm_obec: banska bela norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'801038'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.35 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Banská Belá
+get_geometry_of_a_geoname nazov_lokality: Banská Belá
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Belá, Banská Belá, Slovensko
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((18.9132 48.48712, 18.9133 48.48639, ...  ...  Banská Belá, okres Banská Štiavnica, Banskobys...
+
+[1 rows x 11 columns]
+geoname_query: Banská Belá, Banská Belá, Slovensko
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((18.9132 48.48712, 18.9133 48.48639, ...  ...  Banská Belá, okres Banská Štiavnica, Banskobys...
+
+[1 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Banská Štiavnica/582852/gis.geojson...
+Intersections with protected areas...
+Found 2 intersecting parcels with 'UEV'.
+intersections: {'UEV': [{'parcel_label': 'Banská Belá, okres Banská Štiavnica, Banskobystrický kraj, 966 15, Slovensko', 'NATIONALSI': 'SKUEV0266', 'SITETITLE_': 'Skalka'}, {'parcel_label': 'Banská Belá, okres Banská Štiavnica, Banskobystrický kraj, 966 15, Slovensko', 'NATIONALSI': 'SKUEV0265', 'SITETITLE_': 'Suť'}]}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Banská Štiavnica/582852/analysis.json...
+
+--- Časy spracovania dokumentu 582852 ---
+  download_and_text   :  10.11 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  12.21 s
+  gis_processing      :   1.68 s
+  CELKOVÝ ČAS         :  24.00 s
+------------------------------------------
+Dokument 582852 bol úspešne spracovaný.

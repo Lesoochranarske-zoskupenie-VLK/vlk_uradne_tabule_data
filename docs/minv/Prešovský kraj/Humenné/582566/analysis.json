@@ -1,0 +1,203 @@
+{
+  "cislo_konania_spisu": "SVP 1382/2026/21",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-11-30",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "SVP, š. p., Povodie Bodrogu, odštepný závod",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Humenné",
+    "obec": "Zubné",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Zubné",
+        "parcely": [
+          {
+            "typ": "E",
+            "cisla": [
+              "538/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "pravobrežná OH VT Udava",
+    "nazov_lokality_norm": "Udava"
+  },
+  "typ_dokumentu": "Oznámenie o plánovanom výrube",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub krovitého porastu na ochrannej hrádzi",
+    "pomiestny výrub krovitých porastov",
+    "pravidelná údržba ochrannej hrádze"
+  ],
+  "rozsah_zasahu": "cca 350 m² krovitých porastov",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47",
+        "§ 47 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 48 ods. 5 písm. c)",
+        "§ 49 ods. 1 písm. b)"
+      ]
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Správca vodného toku Udava, SVP, š. p., Povodie Bodrogu, oznamuje plánovaný pomiestny výrub krovitého porastu o výmere cca 350 m² na pravobrežnej ochrannej hrádzi v k. ú. Zubné, na parcele KN-E č. 538/2. Výrub je plánovaný v období od 14.12.2026 do 28.02.2027 z dôvodu pravidelnej údržby hrádze. Dokument neuvádza, že by sa dotýkal chráneného územia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        },
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NAZOV_UEV": "Bukovské vrchy",
+          "KOD_UEV": "SKUEV0229"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NATIONALSI": "SKUEV0229",
+          "SITETITLE_": "Bukovské vrchy"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NATIONALSI": "699",
+          "SITETITLE_": "PR Udava"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "NATIONALSI": "SKCHVU002",
+          "SITETITLE_": "Bukovské vrchy"
+        }
+      ],
+      "UNESCO": [
+        {
+          "parcel_label": "Udava, Osadné, okres Snina, Prešovský kraj, Slovensko",
+          "Nazov_chra": "Karpatske bukove pralesy a stare bukove lesy Nemecka",
+          "Kod_chrane": "UN02"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

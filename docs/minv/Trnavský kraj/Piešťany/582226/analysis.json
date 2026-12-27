@@ -1,0 +1,86 @@
+{
+  "cislo_konania_spisu": "OU-PN-OSZP-2026/011453",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-10",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "najneskôr do 7 pracovných dní odo dňa doručenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "LADCE Betón, s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Piešťany",
+    "obec": "Piešťany",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Piešťany",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3036/5"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania o stavebnom zámere a vodoprávneho konania verejnou vyhláškou",
+  "kategorie_vlk": [
+    "VYSTAVBA_V_PRIRODE"
+  ],
+  "typ_zasahu": [
+    "vŕtaná studňa",
+    "odber podzemných vôd",
+    "osobitné užívanie vôd"
+  ],
+  "rozsah_zasahu": "vŕtaná studňa s požadovanou výdatnosťou Q = 0,40 l/s, potrubie PVC DN 150, ponorné čerpadlo, rozvodná šachta",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 21 ods. 1 písm. b) bod 1",
+        "§ 26",
+        "§ 61 písm. a) a c)",
+        "§ 73 ods. 5"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 60",
+        "§ 16 ods. 1",
+        "§ 51 ods. 1 a 3",
+        "§ 53 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": null,
+      "paragrafy": [
+        "§ 26 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Spoločnosť LADCE Betón, s.r.o. žiada o vodoprávne povolenie na osobitné užívanie vôd a o rozhodnutie o stavebnom zámere pre vŕtanú studňu na odber podzemných vôd na technologické účely betonárne. Studňa s výdatnosťou Q = 0,40 l/s má byť umiestnená na pozemku parc. č. 3036/5 v k. ú. Piešťany, v zastavanom území mesta Piešťany. Dokument neuvádza, či sa lokalita nachádza v chránenom území."
+}

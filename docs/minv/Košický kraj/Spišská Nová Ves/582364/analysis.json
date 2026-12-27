@@ -1,0 +1,68 @@
+{
+  "cislo_konania_spisu": "OU-SN-OSZP-2026/025299",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-14",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Slovenský vodohospodársky podnik, štátny podnik, Povodie Hornádu, odštepný závod",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Spišská Nová Ves",
+    "obec": "Slovinky",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Vyšné Slovinky",
+        "parcely": []
+      },
+      {
+        "nazov": "Nižné Slovinky",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Slovinský potok, Poráčsky potok",
+    "nazov_lokality_norm": "Slovinský, Poráčsky"
+  },
+  "typ_dokumentu": "Oznámenie podľa § 47 ods. 7 zákona č. 543/2002 Z. z. o ochrane prírody a krajiny (oznámenie o výrube drevín)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "odstraňovanie náletových drevín",
+    "výrub vŕb",
+    "výrub jelší",
+    "údržba korýt vodných tokov"
+  ],
+  "rozsah_zasahu": "1 ks vŕb na toku Slovinský (rkm 5,420 - 7,700) a 5 ks jelší na toku Poráčsky (rkm 0,300 - 0,870)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 82 ods. 8"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon (Zákon o vodách)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Slovenský vodohospodársky podnik, Povodie Hornádu, oznamuje odstránenie náletových drevín, konkrétne 1 vŕby na Slovinskom potoku v k. ú. Vyšné Slovinky a 5 jelší na Poráčskom potoku v k. ú. Nižné Slovinky, v rámci údržby korýt vodných tokov v obci Slovinky. Dokument sa nevyjadruje k tomu, či ide o chránené územie, a do konania sa nie je možné prihlásiť."
+}

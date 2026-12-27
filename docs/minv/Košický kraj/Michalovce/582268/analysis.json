@@ -1,0 +1,82 @@
+{
+  "cislo_konania_spisu": "OU-MI-OSZP-2026/025002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-15",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 5 pracovných dní od zverejnenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "Obec Poruba pod Vihorlatom",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Michalovce",
+    "obec": "Poruba pod Vihorlatom",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Poruba pod Vihorlatom",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "271",
+              "513"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Zemplínska šírava",
+    "nazov_lokality_norm": "Zemplínska šírava"
+  },
+  "typ_dokumentu": "Informácia o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín rastúcich mimo lesa",
+    "výrub 4 ks drevín"
+  ],
+  "rozsah_zasahu": "4 ks drevín (1 ks orech kráľovský, 1 ks smrek obyčajný, 2 ks smrek pichľavý; obvod kmeňa 80–130 cm)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "orech kráľovský",
+    "smrek obyčajný",
+    "smrek pichľavý"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 82 ods. 3",
+        "§ 47 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Poruba pod Vihorlatom žiada o súhlas na výrub 4 ks drevín rastúcich mimo lesa na parcelách C KN 271 a 513 v k. ú. Poruba pod Vihorlatom, v zastavanom území obce. Výrub je potrebný kvôli modernizácii autobusových zastávok na Zemplínskej šírave. Dokument neuvádza, či ide o chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "MCHU": [
+        {
+          "parcel_label": "Zemplínska šírava, Kaluža, okres Michalovce, Košický kraj, Slovensko",
+          "NATIONALSI": "722",
+          "SITETITLE_": "OP CHA Zemplínska šírava"
+        },
+        {
+          "parcel_label": "Zemplínska šírava, Kaluža, okres Michalovce, Košický kraj, Slovensko",
+          "NATIONALSI": "722",
+          "SITETITLE_": "CHA Zemplínska šírava"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

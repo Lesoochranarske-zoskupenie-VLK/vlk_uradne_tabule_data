@@ -1,0 +1,202 @@
+Kraj: Bratislavský kraj
+Okres: Pezinok
+
+OCR_accurracy: HIGH
+
+# OKRESNÝ ÚRAD PEZINOK
+
+ODBOR STAROSTLIVOSTI O ŽIVOTNÉ PROSTREDIE
+M. R. Štefánika 14, 902 01 Pezinok
+
+---
+
+**Číslo spisu:** OU-PK-OSZP-2026/010834-005
+**Pezinok:** 17. 12. 2026
+
+# Rozhodnutie
+
+**Verejná vyhláška**
+
+Okresný úrad Pezinok, odbor starostlivosti o životné prostredie, ako príslušný orgán štátnej správy podľa § 5 ods. 1 zákona č. 525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, ako príslušný orgán štátnej vodnej správy podľa § 61 písm. a) a c) zákona č. 364/2004 Z. z. o vodách a o zmene a zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov (ďalej len „vodný zákon") a ako špeciálny stavebný úrad podľa § 26 ods. 3 vodného zákona v spojení s § 16 ods. 1 zákona č. 25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov (Stavebný zákon) v znení neskorších predpisov (ďalej len „stavebný zákon"), v súlade s § 14 vyhlášky Úradu pre územné plánovanie a výstavbu Slovenskej republiky č. 60/2025 Z. z. o štruktúre a prevádzke informačného systému územného plánovania a výstavby, o obsahu podaní a obsahu a rozsahu dokumentácie stavby (ďalej len „vyhláška č. 60/2025 Z. z.") podľa § 26 ods. 1 a 4 vodného zákona a § 60 ods. 1 stavebného zákona vydáva
+
+## Popis konania / Účastníci konania
+
+Doručí sa:
+
+- Verejnou vyhláškou
+
+1. Splnomocnený zástupca stavebníka: Ing. L. Letanovská, Družstevná 70, 900 23 Viničné
+2. vlastníci a užívatelia parciel, na ktorých sa má realizovať stavba
+3. vlastníci a užívatelia susedných parciel
+4. Projektant: Ing. Peter Pivoluska, Cintorínska 53, 900 45 Malinovo
+5. Známe a neznáme právnické a fyzické osoby, ktorých vlastnícke a iné práva k pozemkom a stavbám môžu byť konaním priamo dotknuté
+
+- Dotknuté orgány:
+
+6. Mesto Svätý Jur, Prostredná 29, 900 21 Svätý Jur
+7. Západoslovenská distribučná, a.s., Čulenova 6, 816 47 Bratislava,
+8. SPP - distribúcia, a.s., Plátennícka 2, 821 09 Bratislava,
+9. BVS a.s., Prešovská 48, 826 46 Bratislava,
+10. SVP, š. p., Povodie Dunaja, OZ Martinská 49, 821 05 Bratislava
+11. Ministerstvo obrany SR, Sekcia majetku a infraštruktúry. Námestie generála Viesta 2 832 47 Bratislava,
+12. Okresný úrad Pezinok, OH, M. R. Štefánika 14, 902 01 Pezinok
+13. Okresný úrad Pezinok, OPaK, M. R. Štefánika 14, 902 01 Pezinok
+14. Okresný úrad Pezinok, PLO, M. R. Štefánika 14, 902 01 Pezinok
+15. Okresný úrad Pezinok, OCDPK, M. R. Štefánika 14, 902 01 Pezinok
+16. Slovak Telekom, a. s., Bajkalská 28, 817 62 Bratislava
+17. SWAN PK, s. r. o., Glejovka 1, 902 05 Pezinok
+18. Orange Slovensko, a. s., Prievozská 6/A, 821 09 Bratislava
+19. Krajský pamiatkový úrad Bratislava, Lešková 17, 811 04 Bratislava,
+20. Železnice Slovenskej republiky, generálne riaditeľstvo, odbor expertízy, Klemensova 8, 813 61 Bratislava
+
+---
+
+## Výrok
+
+**rozhodnutie o stavebnom zámere**
+
+**Názov vodnej stavby:** „Vodovodná prípojka ku skladovaciemu areálu"
+**Miesto stavby:** Svätý Jur
+**Stavebné pozemky:** parc. č. KN - C 4556/2, 4556/4; KN - E 4580/11, 4531/2, 4556/2, 4580/13, 4553/4 k.ú. Svätý Jur
+**Stavebník:** Kobera NAD s.r.o., Záhradnícka 71, 821 08 Bratislava, IČO: 45979791, splnomocnenec, oprávnený na zastupovanie stavebníka: Ing. L. Letanovská, Družstevná 70, 900 23 Viničné (ďalej len „stavebník")
+**Vlastník stavby:** „stavebník"
+**Účel stavby:** 2322 - vodovodná prípojka
+**Typ stavby:** vodná stavba
+**Projektant:** zodpovedný projektant Ing. Peter Pivoluska, Cintorínska 53, 900 45 Malinovo, reg. č. 1399*A2
+**Identifikačné údaje dokumentácie:** zodpovedný projektant Ing. Peter Pivoluska, Cintorínska 53, 900 45 Malinovo, reg. č. 1399*A2, „Vodovodná prípojka ku skladovaciemu areálu" v 07/2026
+
+**Zoznam účastníkov konania:**
+
+Verejnou vyhláškou:
+
+1. Splnomocnený zástupca stavebníka: Ing. L. Letanovská, Družstevná 70, 900 23 Viničné
+2. vlastníci a užívatelia parciel, na ktorých sa má realizovať stavba
+3. vlastníci a užívatelia susedných parciel
+4. Projektant: Ing. Peter Pivoluska, Cintorínska 53, 900 45 Malinovo
+5. Známe a neznáme právnické a fyzické osoby, ktorých vlastnícke a iné práva k pozemkom a stavbám môžu byť konaním priamo dotknuté
+
+Dotknuté orgány:
+
+6. Mesto Svätý Jur, Prostredná 29, 900 21 Svätý Jur
+7. Západoslovenská distribučná, a.s., Čulenova 6, 816 47 Bratislava,
+8. SPP - distribúcia, a.s., Plátennícka 2, 821 09 Bratislava,
+9. BVS a.s., Prešovská 48, 826 46 Bratislava,
+10. SVP, š. p., Povodie Dunaja, OZ Martinská 49, 821 05 Bratislava
+11. Ministerstvo obrany SR, Sekcia majetku a infraštruktúry. Námestie generála Viesta 2 832 47 Bratislava,
+12. Okresný úrad Pezinok, OH, M. R. Štefánika 14, 902 01 Pezinok
+13. Okresný úrad Pezinok, OPaK, M. R. Štefánika 14, 902 01 Pezinok
+14. Okresný úrad Pezinok, PLO, M. R. Štefánika 14, 902 01 Pezinok
+15. Okresný úrad Pezinok, OCDPK, M. R. Štefánika 14, 902 01 Pezinok
+16. Slovak Telekom, a. s., Bajkalská 28, 817 62 Bratislava
+17. SWAN PK, s. r. o., Glejovka 1, 902 05 Pezinok
+18. Orange Slovensko, a. s., Prievozská 6/A, 821 09 Bratislava
+19. Krajský pamiatkový úrad Bratislava, Lešková 17, 811 04 Bratislava,
+20. Železnice Slovenskej republiky, generálne riaditeľstvo, odbor expertízy, Klemensova 8, 813 61 Bratislava
+
+**Podrobné údaje o stavbe:**
+
+a) Účelom navrhovanej stavby je napojenie skladovacieho areálu na jestvujúcu verejnú vodovodnú sieť v danej lokalite vybudovaním novej vodovodnej prípojky HDPE DN40 dĺžky 240,0 m. Nová prípojka sa napojí v mieste existujúcej vodomernej šachty (vnútorného rozmeru dl x š x v = 1,2 x 0,9 x 1,8 m osadenej vo verejnej komunikácii) prostredníctvom tvarovky T-kus na existujúcu vodovodnú prípojku HDPE DN40 dĺžky 10 m. Vo vodomernej šachte na pozemku registra E KN parc. č. 4580/11 sa pri odbernom mieste OM20019243 doplní druhá vodomerná zostava s fakturačným vodomerom DN20.
+
+b) Rozsah stavby:
+
+- tvarovka T-kus
+- vodovodná prípojka HDPE DN40 PN6 dĺžka 240,0 m
+
+**Výpočet potreby vody:**
+
+Počet osôb 50. Potreba vody 60 l/os/deň.
+Q p = 50 x 60 = 3 000 l/deň = 0,035 l/s   Qm = 0,035 x 2 = 0,069 l/s
+Qh = 0,069 x 2,1 = 0,15 l/s
+
+**Údaje zo zisťovacieho konania:**
+
+Pre navrhovanú činnosť nebolo vedené zisťovacie konanie podľa zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+
+Zoznam záväzných stanovísk a záväzných vyjadrení uplatnených v konaní:
+
+- Mesto Svätý Jur, súhlas s realizáciou a uložením vodovodnej prípojky č. 10087/821/2026/Sim zo dňa 28.05.2026
+- Slovenský vodohospodársky podnik, š.p. Povodie Dunaja, stanovisko č. SVP 13563/2026/1 zo dňa 15.06.2026
+- Bratislavská vodárenská spoločnosť, a. s. , záväzné vyjadrenie č. 040119/2026/RB zo dňa 04.12.2026
+- Okresný úrad Pezinok, odbor starostlivosti o životné prostredie, záväzné stanovisko odpadového hospodárstva č. OU-PK-OSZP-2026/014589-002 zo dňa 05.08.2026
+- ŽSR, oblastné riaditeľstvo Trnava, Bratislavská 2/A, 917 02 Trnava, vyjadrenie č. 03374/2026/OR TT/SŽTS-3 zo dňa 08.06.2026
+- ŽSR, oblastné riaditeľstvo Trnava, Stredisko miestnej správy a údržby OZT Káblová technika Trnava, Bratislavská 2, 917 02 Trnava č. 39/2026/284302/SMSÚ OZT KT TT/7a.13 zo dňa 01.06.2026
+- ŽSR, generálne riaditeľstvo SR, odbor expertízy, Klemensova 8, 813 61 Bratislava, záväzné vyjadrenie č. 41152/2026/O230-2 zo dňa 14.09.2026
+
+**Podmienky pre uskutočnenie stavby:**
+
+1. Stavba sa uskutoční na pozemku parcelné číslo KN - C 4556/2, 4556/4; KN - E 4580/11, 4531/2, 4556/2, 4580/13, 4553/4 katastrálne územie Svätý Jur.
+2. Pri uskutočňovaní stavby dodržiavať predpisy týkajúce sa bezpečnosti práce a technických zariadení a dbať na ochranu zdravia a osôb na stavenisku. Dodržať ustanovenia vyhlášky Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 147/2013 Z. z., ktorou sa ustanovujú podrobnosti na zaistenie bezpečnosti a ochrany zdravia pri stavebných prácach a prácach s nimi súvisiacich a podrobnosti o odbornej spôsobilosti na výkon niektorých pracovných činností.
+3. Pred začatím prác je stavebník povinný zabezpečiť vytýčenie všetkých podzemných káblov, inžinierskych sietí a vedení a dodržať ochranné pásma v zmysle platných STN. Akékoľvek poškodenie inžinierskych sietí neodkladne oznámiť správcovi siete.
+4. Pri križovaní s inžinierskymi sieťami vykonať zemné práce ručne.
+5. Stavba bude uskutočnená podľa dokumentácie, ktorú vypracoval zodpovedný projektant Ing. Peter Pivoluska, Cintorínska 53, 900 45 Malinovo, reg. č. 1399*A2, v 7/2026. Prípadné zmeny stavby nie je možné uskutočniť bez predchádzajúceho rozhodnutia príslušného stavebného úradu. Za správnosť, úplnosť a realizovateľnosť stavby je zodpovedný projektant.
+6. Stavba bude realizovaná dodávateľsky. Dodávateľ bude určený výberovým konaním.
+7. Stavebník je povinný v súlade s § 60 ods. 1 písm. h) stavebného zákona oznámiť stavebnému úradu do 15 dní od uzatvorenia zmluvy obchodné meno zhotoviteľa stavby a meno a priezvisko stavbyvedúceho, ak zhotoviteľ stavby bude určený až po overení projektu stavby. Stavbyvedúci je povinný viesť stavebný denník podľa § 39 stavebného zákona.
+8. V prípade archeologického nálezu nálezca alebo osoba zodpovedná za vykonávanie prác podľa § 40 ods. 2 a 3 zákona č. 49/2002 Z. z. o ochrane pamiatkového fondu v znení neskorších predpisov oznámi nález Krajskému pamiatkovému úradu a nález ponechá bezo zmeny až do obhliadky Krajského pamiatkového úradu alebo ním poverenou odborne spôsobilou osobou.
+9. Na výstavbu sa môžu použiť podľa § 19 ods. 2 stavebného zákona len výrobky a materiály vhodné na zamýšľané použitie a spôsobom určeným výrobcom. Doklady o preukázaní vhodnosti stavebných výrobkov stavebník predloží ku kolaudácii stavby.
+10. Počas celej doby realizácie stavby zabezpečiť organizáciu stavby výstavby tak, aby výstavbou nebola ohrozená kvalita podzemných a povrchových vôd.
+11. Stavebník je povinný zabezpečiť, aby pri realizácii stavby boli dodržané ustanovenia § 30 ods. 3 a 4 stavebného zákona, ktorý definuje povinnosti stavebníka.
+12. Stavenisko musí byť zabezpečené pred vstupom cudzích osôb na miesta, kde môže dôjsť k ohrozeniu života alebo zdravia, a to prípadne aj úplným ohradením alebo oplotením (§ 6 stavebného zákona). Stavenisko musí byť označené ako stavenisko s uvedením základných údajov o stavbe a účastníkoch výstavby.
+13. Na stavbe musí byť k dispozícii projekt stavby a všetky doklady týkajúce sa uskutočňovanej stavby.
+14. Pri uskutočňovaní stavby sa musí dbať na ochranu životného prostredia s tým, že stavebník nesmie nadmernými negatívnymi vplyvmi obťažovať okolité stavby, napr. prácou v noci, hlukom, prašnosťou, zápachmi, vibráciami a pod. Pri realizácii stavby nesmie dôjsť k znečisteniu komunikácií.
+15. Na zaujatie verejného priestranstva a na povolenie rozkopávok verejného priestranstva je potrebné povolenie Mesta Svätý Jur.
+16. Nahradiť škody spôsobené pri výstavbe a prevádzke vodnej stavby v zmysle Obchodného zákonníka.
+17. Každú zmenu oproti, alebo nad rámec tohto rozhodnutia, je nutné prerokovať a schváliť správnym orgánom, ktorý rozhodnutie vydal.
+18. Stavebník v zastúpení predložil stavebný zámer spolu s projektom stavby, ktorý bol prerokovaný, takže po nadobudnutí právoplatnosti rozhodnutia o stavebnom zámere a vydaní overovacej doložky k projektu stavby nie je potrebné ďalšie dopracovanie a stavebník môže začať so stavebnými prácami.
+19. Pre uskutočnenie stavby sa určuje lehota 6 mesiacov od začatia stavby.
+20. Dokončenú stavbu alebo jej časť spôsobilú na samostatné užívanie možno uviesť do užívania až po kolaudácii stavby. Dokladom o kolaudácii stavby je kolaudačné osvedčenie.
+21. Vodnú stavbu je možné užívať na základe kolaudačného osvedčenia podľa § 26 ods. 4 vodného zákona a § 67 stavebného zákona.
+22. K návrhu na vydanie kolaudačného osvedčenia žiadateľ predloží všetky doklady vyplývajúce z podmienok realizácie stavby podľa tohto povolenia a doklady primerane podľa § 66 stavebného zákona a vyhlášky č. 60/2025 Z. z..
+23. Stavebník je pri uskutočňovaní stavby povinný dodržať požiadavky dotknutých orgánov uplatnené v záväzných stanoviskách, ak nie sú určené správnymi rozhodnutiami a požiadavky uplatnené vo vyjadreniach dotknutých právnických osôb:
+
+Mesto Svätý Jur, súhlas s realizáciou a uložením vodovodnej prípojky č. 10087/821/2026/Sim zo dňa 28.05.2026 za nasledovných podmienok:
+
+1. Realizácia a uloženie inžinierskych sietí v rozsahu nevyhnutnom na vybudovanie vodovodnej prípojky bude realizovaná podľa priloženého zákresu v snímke z KN a v zakreslenej situácii.
+2. Stavba bude povolená príslušným stavebným úradom.
+3. Stavebník je povinný požiadať o povolenie rozkopávky Mestský úrad Svätý Jur, cestný správny orgán, ktorý určí podmienky rozkopávky.
+4. Stavebník je povinný dodržať všetky podmienky uvedené v rozkopávkovom povolení vydanom Mestom Svätý Jur, cestným správnym orgánom.
+5. Žiadateľ nebude požadovať náhradu finančných prostriedkov spojených s realizáciou vodovodnej prípojky cez časti pozemkov KN E 4580/11, 4531/2, 4556/2 a KN C 4556/4.
+6. Žiadateľ je povinný uzatvoriť Zmluvu o nájme uvedeného pozemku počas realizácie stavby v časti dotknutej realizáciou uloženia sietí.
+7. Po ukončení prác bude umiestnenie inžinierskych sietí v rozsahu nevyhnutnom na umiestnenie vodovodnej prípojky zamerané porealizačným geometrickým plánom, ktorý dá vypracovať žiadateľ na vlastné náklady a odovzdá ho MÚ Svätý Jur.
+8. Po ukončení prác požiada žiadateľ Mesto Svätý Jur o uzatvorenie Zmluvy o uzatvorení vecného bremena na umiestnenie vodovodnej prípojky v rozsahu doručeného porealizačného geometrického plánu.
+
+Slovenský vodohospodársky podnik, š.p. Povodie Dunaja, stanovisko č. SVP 13563/2026/1 zo dňa 15.06.2026
+
+Z hľadiska záujmov našej organizácie vydávame k predloženej projektovej dokumentácii nasledovné stanovisko:
+
+- vzhľadom na vyššie uvedené skutočnosti, platia podmienky nášho stanoviska č. SVP 10120/2026 zo dňa 23.04.2026:
+
+Z hľadiska technicko-prevádzkového:
+
+1. Navrhovaná stavba je v dotyku s bezmenným vodným tokom, ktorý je zaradený medzi drobné vodné toky. V zmysle § 49 zákona č. 364/2004 Z. z. o vodách pri výkone správy vodného toku a správy vodných stavieb alebo zariadení môže správca vodného toku užívať pobrežné pozemky (ochranné pásmo toku). Pobrežnými pozemkami pri drobnom vodnom toku sú pozemky do 5 m od brehovej čiary toku.
+2. Pri realizácii stavby žiadame dodržať ustanovenia zákona č. 364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov. Stavebnými aktivitami nesmie dôjsť k zhoršeniu (znečisteniu) kvality povrchových vôd a podzemných vôd.
+3. Podľa § 27 ods. 1 písm. a) zákona č 364/2004 Z. z. o vodách je na stavby vo vodách a na pobrežných pozemkoch, stavby v inundačnom území a v ochranných pásmach vodárenských zdrojov alebo stavby vo vzdialenosti do 23 m od vzdušnej päty ochrannej hrádze potrebný súhlas príslušného orgánu štátnej vodnej správy.
+4. Križovanie vodného toku inžinierskymi sieťami a súbehy požadujeme riešiť v zmysle STN 73 6822 „Križovania a súbehy vedení a komunikácií s vodnými tokmi".
+5. Križovanie vodného toku žiadame riešiť minimálne 1,0 meter pod jestvujúcim dnom vodného toku. Uloženie vodovodnej prípojky v pobrežnom pozemku požadujeme zabezpečiť tak, aby zniesla zaťaženie ťažkej mechanizácie správcu toku.
+6. Po zrealizovaní výstavby vodovodnej prípojky požadujeme navrátiť koryto vodného toku a pobrežné pozemky do pôvodného stavu.
+7. Križovanie vodného toku požadujeme označiť povrchovými značkami na oboch brehoch vodného toku.
+8. Začatie a ukončenie stavebných prác (križovanie vodného toku, práce v pobrežných pozemkoch) žiadame vopred oznámiť zástupcovi našej organizácie Ing. Andrejovi Válekovi (tel.: +421903408928, andrej.valek@svp.sk) a riadiť sa jeho pokynmi.
+9. Po ukončení realizácie je potrebné vykonať porealizačné geodetické zameranie križovania vodovodnej prípojky s vodným tokom v správe našej organizácie (polohové, výškové v systéme Bpv.). Výsledky zamerania žiadame najneskôr pri preberaco konaní doručiť našej organizácii (SLOVENSKÝ VODOHOSPODÁRSKY PODNIK, štátny podnik, Povodie Dunaja, odštepný závod, Prevádzkové stredisko Šamorín) aj v digitálnej forme. 10. S vydaním rozhodnutia o stavebnom zámere pri dodržaní vyššie uvedených podmienok súhlasíme.
+
+Z hľadiska správy majetku:
+
+11. Z hľadiska správy majetku štátu konštatujeme, že stavbou vodovodnej prípojky bude dotknutá parcela E-KN č. 4580/13, k.ú. Svätý Jur vo vlastníctve SR a v správe SVP, š. p., budeme pred vydaním stavebného povolenia na stavbu požadovať uzatvorenie odplatného zmluvného vzťahu na časť pozemku, ktorý bude dotknutý stavbou, a to nájomnú zmluvu a zmluvu o budúcej zmluve o zriadení vecného bremena.
+
+Zároveň v tejto súvislosti považujeme za potrebné Vám poskytnúť nasledovné informácie súvisiace s procesom uzatvárania zmluvného vzťahu:
+
+K uzatvoreniu zmluvného vzťahu bude investor/stavebník povinný predložiť grafickú situáciu stavby na podklade katastrálnej mapy, predpokladaný záber stavby a prehlásenie o neexistencii nedoplatkov voči SVP, š. p. Žiadosť so všetkými prílohami a všetkými nami vydanými stanoviskami k tejto stavbe Žiadame zaslať na adresu: SVP, š.p., Oddelenie regionálnej správy majetku Tím Dunaj (Ing. Karin Bayerová, tel.: 0911 085 835, karin.bayerova@svp.sk), Karloveská 2, 841 04 Bratislava - mestská časť Karlova Ves. Výška nájmu bude stanovená v súlade s internou smernicou SVP, š. p., pričom náš podnik je pri nakladaní s majetkom štátu povinný postupovať v súlade s právnymi predpismi Slovenskej republiky a zároveň podľa aktuálne platných a vydaných pokynov Ministerstva životného prostredia SR. Vnútorný proces odsúhlasenia uzatváraných zmluvných vzťahov podlieha viacstupňovému schvaľovaniu jednotlivými vnútornými organizačnými zložkami. Upozorňujeme preto, že proces vzájomného vysporiadania bude potrebné zo strany stavebníka zahájiť v dostatočnom predstihu pred povoľovacími konaniami tak, aby tento nebol limitujúcim faktorom pre dodržanie Vami plánovaného časového harmonogramu realizácie stavby, resp. aby neznemožnil vydanie príslušných povolení. V nadväznosti na vyššie uvedené dodávame, že akékoľvek stanovisko SVP, š. p. vydané k možnosti uzatvorenia zmluvy našu organizáciu nezaväzuje k podpísaniu takéhoto zmluvného vzťahu. SVP, š. p. informuje žiadateľa, že nájomné sa bude fakturovať odo dňa nadobudnutia účinnosti zmluvy. Zároveň informujeme, že všetky náklady spojené s uzatvorením zmluvy znáša žiadateľ. Žiadateľ akceptuje pri podaní žiadosti všetky podmienky uvedené v tomto stanovisku.
+
+Bratislavská vodárenská spoločnosť, a. s. , záväzné vyjadrenie č. 040119/2026/RB zo dňa 04.12.2026:
+
+Projektová dokumentácia rieši pripojenie nehnuteľnosti na parc. č. 4556/2 na verejný vodovod.
+
+**Zásobovanie vodou**
+
+- Zásobovanie predmetnej stavby vodou je navrhnuté prostredníctvom existujúcej vodovodnej prípojky DN 40 HDPE, dĺžky 10 m (podľa projektovej dokumentácie, zodpovedný projektant Ing. Peter Pivoluska), ktorá bude napojená na verejný vodovod DN 100 TVLT vybudovaný v predmetnej lokalite.
+- Vo vodomernej šachte (vnútorné rozmery 1200 x 900 x 1800 mm) parc. č. KN „E" 4580/11 bude osadený fakturačný vodomer DN 20 na T-kus k OM20019243 (vlastníkom Pavol Goldschmied).
+- Potreba vody je vypočítaná: Qp = 3000 l/deň.
+
+K žiadosti o vyjadrenie bola doložená Dohoda o pripojení na vodovodnú prípojku.
+
+**Odvádzanie odpadových vôd**
+
+Originál tohto dokumentu obsahuje ďalších 7 strán, ktoré ale neboli prevedené do textu.

@@ -1,0 +1,56 @@
+{
+  "cislo_konania_spisu": "OU-GL-OSZP-2026/001251-005",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "do 3 pracovných dní odo dňa doručenia tohto upovedomenia"
+  },
+  "ziadatel_navrhovatel": "Obec Margecany",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Gelnica",
+    "obec": "Margecany",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Margecany",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "IBV Pod Horou",
+    "nazov_lokality_norm": "Pod Horou"
+  },
+  "typ_dokumentu": "Upovedomenie o možnosti vyjadriť sa k podkladom rozhodnutia",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "kolaudačné rozhodnutie na vodnú stavbu",
+    "stoka AB",
+    "splašková kanalizácia",
+    "miestne komunikácie",
+    "vodovod"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 33",
+        "§ 33 ods. 2",
+        "§ 26 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Margecany podala návrh na vydanie kolaudačného rozhodnutia na vodnú stavbu, splaškovú kanalizáciu (I. etapa, 2. časť, stoka AB) pre novú IBV Pod Horou v katastrálnom území Margecany. Dokument je upovedomením účastníkov konania o možnosti vyjadriť sa k podkladom rozhodnutia do 3 pracovných dní. Z textu nevyplýva, že by zásah zasahoval do chráneného územia ani že išlo o zásah do lesa či výrub drevín."
+}

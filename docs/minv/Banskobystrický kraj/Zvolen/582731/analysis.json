@@ -1,0 +1,59 @@
+{
+  "cislo_konania_spisu": "027400/2026",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do päť pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": "právnická osoba (názov nie je v texte uvedený)",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Zvolen",
+    "obec": "Dobrá Niva",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Dobrá Niva",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1974/3"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí správneho konania – žiadosť o súhlas na výrub drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub krovitých porastov drevín"
+  ],
+  "rozsah_zasahu": "284 m²",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 82 ods. 6",
+        "§ 82 ods. 7",
+        "§ 47 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Žiadateľ (právnická osoba) žiada o súhlas na výrub krovitých porastov drevín o výmere 284 m², ktoré rastú na parcele KNC 1974/3 v k. ú. Dobrá Niva. Dôvodom výrubu je zvýšenie bezpečnosti na miestnej komunikácii. V dokumente nie je uvedené, či územie zasahuje do chráneného územia."
+}

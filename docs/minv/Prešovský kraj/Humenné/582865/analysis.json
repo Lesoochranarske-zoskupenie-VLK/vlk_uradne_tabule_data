@@ -1,0 +1,72 @@
+{
+  "cislo_konania_spisu": "SVP 1382/2026/24",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-10",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "SVP, š. p., Povodie Bodrogu, odštepný závod",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Humenné",
+    "obec": "Dedačov",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Dedačov",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "237"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Dedačovský potok",
+    "nazov_lokality_norm": "Dedačovský"
+  },
+  "typ_dokumentu": "Oznámenie o výrube",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín",
+    "výrub 250 ks vŕby bielej",
+    "výrub 20 ks jelše lepkavej",
+    "pomiestny výrub krovitých porastov",
+    "výrub z prietočného profilu a pobrežných pozemkov"
+  ],
+  "rozsah_zasahu": "250 ks vŕby bielej (obvod kmeňa 40–100 cm), 20 ks jelše lepkavej (obvod kmeňa 20–60 cm), pomiestny výrub krovitých porastov cca 2000 m²",
+  "typ_uzemia": [],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "vŕba biela",
+    "jelša lepkavá",
+    "brehové porasty",
+    "krovité porasty"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 48 ods. 5 písm. c)",
+        "§ 49 ods. 1 písm. b)"
+      ]
+    }
+  ],
+  "zhrnutie": "Správca vodného toku SVP, š. p., Povodie Bodrogu, oznamuje plánovaný výrub 250 ks vŕby bielej, 20 ks jelše lepkavej a pomiestneho krovitého porastu cca 2000 m² na pobrežných pozemkoch Dedačovského potoka v k. ú. Dedačov (r. km 2,090–2,600) v termíne 04.01.2027 až 31.12.2028. Dokument neuvádza, že by výrub zasahoval chránené územie."
+}

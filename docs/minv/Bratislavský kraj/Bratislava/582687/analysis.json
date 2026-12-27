@@ -1,0 +1,64 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/645005/HYS",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-21",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Západoslovenská distribučná a.s.",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o plánovanom uskutočnení výrubov drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "výrub drevín v ochrannom pásme nadzemného elektrického vedenia VN",
+    "údržba ochranného pásma VN a VVN vedenia"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "ochranné pásmo VN vedenia"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 68 písm. g)",
+        "§ 68 písm. h)",
+        "§ 47 ods. 7",
+        "§ 47 ods. 8",
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": "251/2012 Z. z.",
+      "paragrafy": [
+        "§ 43 ods. 1",
+        "§ 43 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Západoslovenská distribučná a.s. v zastúpení spoločnosťou Davies s.r.o. oznámila plánovaný výrub drevín v ochrannom pásme nadzemného elektrického vedenia VN z dôvodu jeho údržby a zabránenia kontaktu vegetácie s vodičmi. Rozsah výrubu nie je v texte kvantifikovaný, odkazuje sa na prílohu, ktorá v dokumente nie je uvedená. Obec ani katastrálne územie nie sú v dokumente špecifikované, dokument však uvádza ochranné pásmo VN vedenia, ktoré sa považuje za chránené územie."
+}

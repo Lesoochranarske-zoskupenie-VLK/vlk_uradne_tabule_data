@@ -1,0 +1,97 @@
+{
+  "cislo_konania_spisu": "SVP 1382/2026/22",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-04",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "SVP, š. p., Povodie Bodrogu, odštepný závod",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Medzilaborce",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Habura",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "728/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "pobrežný pozemok VT Laborec ID 4-30-03-108",
+    "nazov_lokality_norm": "Laborec"
+  },
+  "typ_dokumentu": "Oznámenie o výrube krovitého porastu",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub krovitého porastu",
+    "odstránenie prekážok odtoku vody"
+  ],
+  "rozsah_zasahu": "pomiestny výrub krovitých porastov o výmere cca 200 m²",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": null,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7"
+      ]
+    },
+    {
+      "nazov": "zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 48 ods. 5 písm. c)",
+        "§ 49 ods. 1 písm. b)"
+      ]
+    },
+    {
+      "nazov": "zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "SVP, š. p., Povodie Bodrogu, odštepný závod oznamuje plánovaný pomiestny výrub krovitých porastov o výmere cca 200 m² na pobrežnom pozemku vodného toku Laborec v k. ú. Habura (parcela KN-C 728/2). Výrub má prebehnúť v období od 02.01.2026 do 28.02.2027 v období vegetačného pokoja z dôvodu odstránenia prekážok odtoku vody. Dokument neuvádza, či ide o chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Laborec, Habura, okres Medzilaborce, Prešovský kraj, Slovensko",
+          "NATIONALSI": "SKUEV0232",
+          "SITETITLE_": "Laborec"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Laborec, Habura, okres Medzilaborce, Prešovský kraj, Slovensko",
+          "NATIONALSI": "1274",
+          "SITETITLE_": "Laborec"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Laborec, Habura, okres Medzilaborce, Prešovský kraj, Slovensko",
+          "NATIONALSI": "SKCHVU011",
+          "SITETITLE_": "Laborecká vrchovina"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

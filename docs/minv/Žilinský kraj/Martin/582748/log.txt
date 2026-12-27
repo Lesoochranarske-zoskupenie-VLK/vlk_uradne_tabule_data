@@ -169,3 +169,46 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:33:05] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582748'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582748/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582748/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0022077}
+LLM_tokens: {"input": 6937, "output": 3028, "total": 9965, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582748/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582748/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Žilinský kraj', 'okres': 'Martin', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'IBV Role koncom V3 Tomčany', 'nazov_lokality_norm': 'Tomčany'}
+data: {'kraj': 'Žilinský kraj', 'okres': 'Martin', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'IBV Role koncom V3 Tomčany', 'nazov_lokality_norm': 'Tomčany'}
+No geometries were found.
+nazov_lokality: Tomčany
+get_geometry_of_a_geoname nazov_lokality: Tomčany
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Martin, Slovensko
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((18.93422 49.05886, 18.93465 49.05791...  ...  Tomčany, Martin, okres Martin, Žilinský kraj, ...
+1  POLYGON ((18.93864 49.06854, 18.93876 49.06746...  ...  Tomčany, Podháj, Tomčany, Martin, okres Martin...
+
+[2 rows x 11 columns]
+geoname_query: Tomčany, Martin, Slovensko
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((18.93422 49.05886, 18.93465 49.05791...  ...  Tomčany, Martin, okres Martin, Žilinský kraj, ...
+1  POLYGON ((18.93864 49.06854, 18.93876 49.06746...  ...  Tomčany, Podháj, Tomčany, Martin, okres Martin...
+
+[2 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582748/gis.geojson...
+Intersections with protected areas...
+intersections: {}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582748/analysis.json...
+
+--- Časy spracovania dokumentu 582748 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  11.15 s
+  gis_processing      :   0.42 s
+  CELKOVÝ ČAS         :  11.57 s
+------------------------------------------
+Dokument 582748 bol úspešne spracovaný.

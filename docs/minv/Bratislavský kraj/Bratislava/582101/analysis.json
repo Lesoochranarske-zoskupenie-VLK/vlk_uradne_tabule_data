@@ -1,0 +1,62 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/639634/BAK",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-14",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "5 pracovných dní od zverejnenia informácie (lehota začína plynúť dňom nasledujúcim po zverejnení)"
+  },
+  "ziadatel_navrhovatel": "Západoslovenská distribučná, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Vajnory",
+        "parcely": [
+          {
+            "typ": null,
+            "cisla": [
+              "2092/27"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Informácia o začatých správnych konaniach",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub 4 ks drevín"
+  ],
+  "rozsah_zasahu": "4 ks drevín",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 2 ods. 1",
+        "§ 82 ods. 3",
+        "§ 82 ods. 6",
+        "§ 68 písm. c)",
+        "§ 47"
+      ]
+    }
+  ],
+  "zhrnutie": "Západoslovenská distribučná, a.s. požiadala o súhlas orgánu ochrany prírody na výrub 4 ks drevín rastúcich na pozemku parc. č. 2092/27 mimo zastavaného územia obce v k. ú. Vajnory. Ide o oznámenie o začatí konania (zverejnené 14.12.2026), do ktorého sa môžu združenia prihlásiť do 5 pracovných dní. Dokument neuvádza, či sa dotknuté územie nachádza v chránenom území."
+}

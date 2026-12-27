@@ -1,0 +1,73 @@
+{
+  "cislo_konania_spisu": "OU-SN-OSZP-2026/025791",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "na potvrdenie záujmu byť zúčastnenou osobou písomnou alebo elektronickou formou: 5 pracovných dní od zverejnenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "Mesto Spišská Nová Ves",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Spišská Nová Ves",
+    "obec": "Spišská Nová Ves",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Spišská Nová Ves",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "7223/1",
+              "7221"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "7223/1",
+              "76056/348"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Topoľová ulica, sídlisko Tarča",
+    "nazov_lokality_norm": "Topoľová, Spišská Nová Ves"
+  },
+  "typ_dokumentu": "Oznámenie o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub stromov",
+    "prestavba spevnených plôch"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "tuja západná (Thuja occidentalis)",
+    "tujovec východný (Platycladus orientalis)",
+    "borovica lesná (Pinus sylvestris)",
+    "breza previsnutá (Betula pendula)"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "82 ods. 7",
+        "47 ods. 3",
+        "47 ods. 5"
+      ]
+    }
+  ],
+  "zhrnutie": "Mesto Spišská Nová Ves žiada o súhlas na výrub stromov (tuja, tujovec, borovica lesná, breza previsnutá) rastúcich vo verejnej zeleni na Topoľovej ulici v sídlisku Tarča v dôsledku prestavby spevnených plôch. Počet stromov nie je v dokumente uvedený a územie nie je označené ako chránené. Ide o oznámenie o začatí konania, v ktorom sa môže zúčastnená osoba prihlásiť do 5 pracovných dní od zverejnenia."
+}

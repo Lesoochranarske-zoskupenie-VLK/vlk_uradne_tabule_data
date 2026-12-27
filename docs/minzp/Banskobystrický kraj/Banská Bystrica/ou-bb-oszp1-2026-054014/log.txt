@@ -157,3 +157,65 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:43:49] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-054014'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-054014/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-054014/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0022026}
+LLM_tokens: {"input": 8511, "output": 2703, "total": 11214, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-054014/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-054014/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Banskobystrický kraj', 'okres': 'Banská Bystrica', 'obec': 'Selce', 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Lesná cesta Selce – Píla', 'nazov_lokality_norm': 'Selce – Píla'}
+data: {'kraj': 'Banskobystrický kraj', 'okres': 'Banská Bystrica', 'obec': 'Selce', 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Lesná cesta Selce – Píla', 'nazov_lokality_norm': 'Selce – Píla'}
+Fallback to OBEC: Selce
+_get_nationalCadastralZoningReferences() norm_kraj: banskobystricky norm_okres: banska bystrica norm_obec: selce norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'854794'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.25 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Selce – Píla
+get_geometry_of_a_geoname nazov_lokality: Selce – Píla
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** – Píla, Selce, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** – Píla, Banská Bystrica, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** – Píla, Banskobystrický kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** – Píla, Slovensko
+response: <Response [200]>
+normalized: {'lat': 48.7630145, 'lon': 19.2028, 'formatted_address': 'Selce, 976 11 Selce, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** 976 11 Selce, Slovakia
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((19.20779 48.77932, 19.20846 48.77879...  ...  Skokanský areál Selce Dubiny, 2418, Selce, okr...
+1  POLYGON ((19.19862 48.75786, 19.19882 48.75779...  ...  Základná škola Selce, 391/4, Školská, Selce, o...
+2  POLYGON ((19.20267 48.76155, 19.20275 48.76148...  ...  Materská škola Selce, 388/114, Selčianska cest...
+
+[3 rows x 11 columns]
+geoname_query: Selce, 976 11 Selce, Slovakia
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((19.20779 48.77932, 19.20846 48.77879...  ...  Skokanský areál Selce Dubiny, 2418, Selce, okr...
+1  POLYGON ((19.19862 48.75786, 19.19882 48.75779...  ...  Základná škola Selce, 391/4, Školská, Selce, o...
+2  POLYGON ((19.20267 48.76155, 19.20275 48.76148...  ...  Materská škola Selce, 388/114, Selčianska cest...
+
+[3 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-054014/gis.geojson...
+Intersections with protected areas...
+intersections: {}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-054014/analysis.json...
+
+--- Časy spracovania dokumentu ou-bb-oszp1-2026-054014 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  10.86 s
+  gis_processing      :   2.35 s
+  CELKOVÝ ČAS         :  13.90 s
+------------------------------------------
+Dokument ou-bb-oszp1-2026-054014 bol úspešne spracovaný.

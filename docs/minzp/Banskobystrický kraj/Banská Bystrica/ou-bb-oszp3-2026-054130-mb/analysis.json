@@ -1,0 +1,71 @@
+{
+  "cislo_konania_spisu": "OU-BB-OSZP3-2026/054130/MB",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do piatich pracovných dní od zverejnenia tejto informácie"
+  },
+  "ziadatel_navrhovatel": "právnická osoba (názov nie je v dokumente uvedený)",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Banská Bystrica",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Malachov",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1260/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "k. ú. Malachov",
+    "nazov_lokality_norm": "Malachov"
+  },
+  "typ_dokumentu": "Oznámenie o žiadosti o vydanie súhlasu na výrub drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub 4 ks drevín"
+  ],
+  "rozsah_zasahu": "4 ks drevín",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 3",
+        "§ 82 ods. 6",
+        "§ 2 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 19",
+        "§ 15a"
+      ]
+    }
+  ],
+  "zhrnutie": "Oznámenie o žiadosti právnickej osoby o vydanie súhlasu na výrub 4 ks drevín v k. ú. Malachov (parcela KN-C 1260/1) z dôvodu ohrozenia okolia. Združenia na ochranu prírody môžu oznámiť účasť v konaní do piatich pracovných dní od zverejnenia. Dokument neuvádza, či sa výrub týka chráneného územia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

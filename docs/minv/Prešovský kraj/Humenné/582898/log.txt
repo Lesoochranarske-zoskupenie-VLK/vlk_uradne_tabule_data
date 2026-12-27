@@ -182,3 +182,77 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:18:04] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Prešovský kraj/Humenné/582898'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Prešovský kraj/Humenné/582898/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5 ods. 1' zákona '525/2003 Z.z. o štátnej správe  starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších  predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 1 písm. e)' zákona '180/2013 Z.z. o organizácii miestnej štátnej správy a o zmene  a doplnení niektorých zákonov a ako príslušný orgán podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 písm. l)' zákona 'v spojení s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 56 písm. b)' zákona '(ďalej len „príslušný orgán štátnej správy“) zákona č. 24/2006 Z.z. o posudzovaní vplyvov na životné  prostredie a o zmene a doplnení niektorých zákon'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 20 ods. 1' zákona 'EIA k zmene navrhovanej činnosti „ANDRITZ Slovakia s.r.o. Humenné –  Obnova existujúceho objektu a prístavby k halám“, navrhovateľa ANDRITZ Slovakia s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5 ods. 1' zákona '525/2003 Z.z. o štátnej správe  starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších  predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 1 písm. e)' zákona '180/2013 Z.z. o organizácii miestnej štátnej správy a o zmene  a doplnení niektorých zákonov a ako príslušný orgán podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 písm. l)' zákona 'v spojení s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 56 písm. b)' zákona 'EIA , záväzným stanoviskom zo zisťovacieho konania č. OU-HE-OSZP-2026/013023-013 zo  dňa 4.9.2026 určil podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 3' zákona 'súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'v' zákona 'súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 17' zákona 'EIA, po vykonaní zisťovacieho  konania k zmene navrhovanej činnosti „ANDRITZ Slovakia s.r.o. Humenné – Obnova existujúceho  objektu a prístavby k halá'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§  4 ods. 1' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a  doplnení niektorých zákonov v znení neskorších predpisov, na základe'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29' zákona '24/2006 Z. z. o posudzovaní vplyvov na životné  prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov  k zmene  navrhovanej'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 30 ods. 9  písm. b)' zákona '24/2006 Z.z. a záväzné stanovisko Okresného úradu Humenné, odboru starostlivosti  o životné prostredie  č. OU-HE-OSZP-2026/013023-013-SL zo dňa 04.09'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 17' zákona 'EIA. V  novom záväznom stanovisku je potrebné najmä zreteľne a konkrétne vyhodnotiť kritériá podľa prílohy  č. 10 zákona EIA a vysvetliť, akým spôsobo'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 17' zákona 'EIA a presvedčivým  spôsobom vysvetliť, na základe akých skutkových zistení a právnych úvah dospel k prijatému záveru.  Odvolací orgán tiež poukázal n'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 5' zákona 'EIA.  Na druhej strane však odvolací orgán považuje za potrebné uviesť, že fikcia súhlasného stanoviska  nenahrádza obsah riadneho odborného stanovisk'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods.3' zákona 'o posudzovaní vplyvov na ŽP, v súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 17' zákona 'o  posudzovaní vplyvov na ŽP  k zmene navrhovanej činnosti „ANDRITZ Slovakia s.r.o. Humenné –  Obnova existujúceho objektu a prístavby k halám“ navrho'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 20 ods. 1' zákona 'EIA.     Podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 20' zákona 'EIA  „Príslušný orgán môže na návrh navrhovateľa prerušiť zisťovacie konanie alebo konanie o  posudzovaní vplyvov najviac na 90 dní. Na prerušenie zis'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 25 ods. 2' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 20 ods. 1' zákona 'EIA na dobu 90 dní. Po predložení všetkých podkladov  potrebných pre vydanie nového záväzného stanoviska OÚ, OSŽP bude v zisťovacom konaní  pokračovať'.
+No law excerpts found.
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0024676999999999998}
+LLM_tokens: {"input": 10197, "output": 2896, "total": 13093, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Prešovský kraj/Humenné/582898/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Prešovský kraj/Humenné/582898/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Prešovský kraj', 'okres': 'Humenné', 'obec': 'Humenné', 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Chemlonská 1, Humenné', 'nazov_lokality_norm': 'Chemlonská, Humenné'}
+data: {'kraj': 'Prešovský kraj', 'okres': 'Humenné', 'obec': 'Humenné', 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Chemlonská 1, Humenné', 'nazov_lokality_norm': 'Chemlonská, Humenné'}
+Fallback to OBEC: Humenné
+_get_nationalCadastralZoningReferences() norm_kraj: presovsky norm_okres: humenne norm_obec: humenne norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'820121'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Chemlonská, Humenné
+get_geometry_of_a_geoname nazov_lokality: Chemlonská, Humenné
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Humenné, Humenné, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Humenné, Humenné, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Humenné, Prešovský kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Humenné, Slovensko
+response: <Response [200]>
+normalized: {'lat': 48.9271646, 'lon': 21.8962033, 'formatted_address': 'Chemlonská, 066 01 Humenné, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** 066 01 Humenné, Slovakia
+response: <Response [200]>
+gdf_geoname: None
+geoname_query: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582898 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  10.56 s
+  gis_processing      :   1.59 s
+  CELKOVÝ ČAS         :  12.16 s
+------------------------------------------
+Dokument 582898 bol úspešne spracovaný.

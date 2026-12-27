@@ -1,0 +1,105 @@
+{
+  "cislo_konania_spisu": "OU-LM-OSZP-2026/017854-003",
+  "cislo_rozhodnutia": "OU-LM-OSZP-2026/017854-0050480/2026",
+  "datum_dokumentu": "2026-12-14",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Ing. Robert Bazela",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Liptovský Mikuláš",
+    "obec": "Liptovská Ondrašová",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Liptovská Ondrašová",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1072/5",
+              "1072/23",
+              "1072/131",
+              "1072/132",
+              "1072/133",
+              "1072/134",
+              "1072/135",
+              "1072/136",
+              "1072/137",
+              "1072/138",
+              "1072/139",
+              "1072/140",
+              "1072/141",
+              "1072/142",
+              "1072/143",
+              "1072/144",
+              "1072/145",
+              "1072/146"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Rozhodnutie o prerušení konania podľa správneho poriadku",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": null,
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 4 ods. 1"
+      ]
+    },
+    {
+      "nazov": "o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "o vodách a o zmene zákona č. 372/1990 Z. z. o priestupkoch (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26",
+        "§ 61",
+        "§ 73 ods. 6",
+        "§ 73 ods. 14"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16",
+        "§ 61 ods. 4"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 29 ods. 1",
+        "§ 29 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Liptovský Mikuláš prerušil konanie o vydanie vodoprávneho povolenia podľa § 26 vodného zákona na žiadosť Ing. Roberta Bazelu na pozemkoch parc. č. 1072/5 a ďalších (KN-C) v katastrálnom území Liptovská Ondrašová. Žiadateľ má v lehote 90 dní doložiť zmluvu o budúcej zmluve s LVS, a. s., aktuálne vyjadrenia Slovak Telekom, a. s., a Orange, a. s., a stanovisko SVP, š. p.; účel zásahu dokument bližšie neuvádza. Dokument sa nezmieňuje o chránenom území, a preto nie je jasné, či zasahuje chránené územie."
+}

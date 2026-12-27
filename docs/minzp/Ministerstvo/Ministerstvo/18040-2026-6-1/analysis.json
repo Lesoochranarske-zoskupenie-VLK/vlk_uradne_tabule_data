@@ -1,0 +1,38 @@
+{
+  "cislo_konania_spisu": "18040/2026-6.1",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-23",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "v lehote piatich pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": "Slovenský poľovnícky zväz, okresná organizácia Levice",
+  "miesto_realizacie": {
+    "kraj": null,
+    "okres": null,
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o žiadosti o výnimku zo zakázaných činností",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "držba neživého chráneného živočícha",
+    "preprava neživého chráneného živočícha"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "vydra riečna"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [],
+  "zhrnutie": "Slovenský poľovnícky zväz, okresná organizácia Levice žiada o výnimku zo zakázaných činností na držbu a prepravu neživého chráneného živočícha druhu vydra riečna. Dokument neuvádza konkrétnu lokalitu ani rozsah zásahu. Chránené územie v dokumente spomenuté nie je."
+}

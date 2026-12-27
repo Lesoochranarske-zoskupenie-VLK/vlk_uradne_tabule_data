@@ -1,7 +1,27 @@
 [
   {
-    "date": "2026-12-18 21:26:53",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582509 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=1&odbor=10&sekcia=uradna-tabula&subor=582509): Error extracting text from PDF: litellm.APIConnectionError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+    "date": "2026-12-27 18:57:08",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['2843/92', '2843/29', '2843/83', '2843/67', '2843/75', '2843/81', '2843/30', '2843/93', '2843/302', '2843/303', '2843/57', '2843/119', '2843/202', '2843/203', '2843/204', '2843/205', '2843/206', '2843/207', '2843/208', '2843/209', '2843/210', '2843/211', '2843/212', '2843/213', '2843/214', '2843/215', '2843/216', '2843/217', '2843/218', '2843/116', '2843/188', '2843/187', '2843/103', '2843/105', '2843/106', '2843/107', '2843/108', '2843/109', '2843/111', '2843/118', '2843/94', '2845/8', '2845/25']}' v KU 'Petržalka' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:57:09",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['9-6080/2']}' v KU 'Petržalka' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:57:09",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['2843/92', '2843/29', '2843/83', '2843/67', '2843/75', '2843/81', '2843/30', '2843/93', '2843/302', '2843/303', '2843/57', '2843/119', '2843/202', '2843/203', '2843/204', '2843/205', '2843/206', '2843/207', '2843/208', '2843/209', '2843/210', '2843/211', '2843/212', '2843/213', '2843/214', '2843/215', '2843/216', '2843/217', '2843/218', '2843/116', '2843/188', '2843/187', '2843/103', '2843/105', '2843/106', '2843/107', '2843/108', '2843/109', '2843/111', '2843/118', '2843/94', '2845/8', '2845/25']}' v KU 'Petržalka' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:57:12",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['6080/2']}' v KU 'Petržalka' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:57:14",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
   }
 ]

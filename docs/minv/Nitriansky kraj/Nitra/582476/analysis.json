@@ -1,0 +1,79 @@
+{
+  "cislo_konania_spisu": "OU-NR-OSZP3-2026/061702-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-16",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "najneskôr do 7 pracovných dní odo dňa doručenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "Obec Veľká Dolina",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Nitra",
+    "obec": "Mojmírovce",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Mojmírovce",
+        "parcely": [
+          {
+            "typ": "E",
+            "cisla": [
+              "2151/2",
+              "2151/1",
+              "2079/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí vodoprávneho konania a upustenie od ústneho konania a miestneho šetrenia (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "prekládka kanalizačného výtlaku",
+    "výstavba vetvy A3 HDPE D90",
+    "zrušenie jestvujúceho kanalizačného výtlaku PVC DN 80"
+  ],
+  "rozsah_zasahu": "vetva A3 HDPE D90, dĺžka 332,5 m; zrušenie jestvujúceho výtlaku PVC DN 80, dĺžka cca 108 m",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Stavebný zákon (Zákon č. 25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov)",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 51 ods. 3",
+        "§ 53 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon (Zákon o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26",
+        "§ 61"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 26",
+        "§ 33 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Veľká Dolina žiada o vodoprávne povolenie na prekládku splaškovej kanalizačnej výtlačnej vetvy A3 HDPE D90 v dĺžke 332,5 m a zrušenie existujúceho výtlaku PVC DN 80 v dĺžke cca 108 m v katastrálnom území Mojmírovce. Dokument sa týka infraštruktúry (kanalizácie) a v texte nie je uvedené, či zasahuje chránené územie. Účastníci konania sa môžu vyjadriť do 7 pracovných dní od doručenia oznámenia."
+}

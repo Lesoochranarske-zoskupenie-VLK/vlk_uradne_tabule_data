@@ -12,3 +12,66 @@ Traceback (most recent call last):
     raise RuntimeError(f"Nepodporovaný typ súboru pre konverziu na text: {source_file_path}")
 RuntimeError: Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Šaľa/582231/orig.bin
 [ERROR]: Zlyhalo spracovanie dokumentu 582231 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Šaľa/582231/orig.bin
+[2026-12-27 19:16:24] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Šaľa/582231'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Šaľa/582231/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Šaľa/582231/text.txt...
+Getting law excerpts...
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Šaľa/582231/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0021111}
+LLM_tokens: {"input": 7686, "output": 2685, "total": 10371, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Šaľa/582231/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Šaľa/582231/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Nitriansky kraj', 'okres': 'Šaľa', 'obec': 'Šaľa', 'katastralne_uzemia': [{'nazov': 'Šaľa', 'parcely': [{'typ': 'C', 'cisla': ['2667/1']}]}], 'lokalita_zastavane_uzemie': True, 'nazov_lokality': 'areál Základnej školy s materskou školou Jozefa Murgaša, Horná 22, 927 01 Šaľa', 'nazov_lokality_norm': 'Základná škola s materskou školou Jozefa Murgaša, Horná 22, Šaľa'}
+data: {'kraj': 'Nitriansky kraj', 'okres': 'Šaľa', 'obec': 'Šaľa', 'katastralne_uzemia': [{'nazov': 'Šaľa', 'parcely': [{'typ': 'C', 'cisla': ['2667/1']}]}], 'lokalita_zastavane_uzemie': True, 'nazov_lokality': 'areál Základnej školy s materskou školou Jozefa Murgaša, Horná 22, 927 01 Šaľa', 'nazov_lokality_norm': 'Základná škola s materskou školou Jozefa Murgaša, Horná 22, Šaľa'}
+ku_name:Šaľa obec:Šaľa okres:Šaľa kraj:Nitriansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: nitriansky norm_okres: sala norm_obec: sala norm_ku: sala
+_get_nationalCadastralZoningReferences() found_ids: {'860182'}
+nationalCadastralZoningReferences: ['860182']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.26 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['2667/1']}' v KU 'Šaľa' sa nenašli dáta.
+Fallback to OBEC: Šaľa
+_get_nationalCadastralZoningReferences() norm_kraj: nitriansky norm_okres: sala norm_obec: sala norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'860182'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.27 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Základná škola s materskou školou Jozefa Murgaša, Horná 22, Šaľa
+get_geometry_of_a_geoname nazov_lokality: Základná škola s materskou školou Jozefa Murgaša, Horná 22, Šaľa
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** škola s materskou školou Jozefa Murgaša, Horná 22, Šaľa, Šaľa, Slovensko
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((17.87018 48.15762, 17.87039 48.1574,...  ...  Základná škola s materskou školou Jozefa Murga...
+
+[1 rows x 11 columns]
+geoname_query: Základná škola s materskou školou Jozefa Murgaša, Horná 22, Šaľa, Šaľa, Slovensko
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((17.87018 48.15762, 17.87039 48.1574,...  ...  Základná škola s materskou školou Jozefa Murga...
+
+[1 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Šaľa/582231/gis.geojson...
+Intersections with protected areas...
+intersections: {}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Šaľa/582231/analysis.json...
+
+--- Časy spracovania dokumentu 582231 ---
+  download_and_text   :   1.35 s
+  laws_excerpts       :   0.01 s
+  llm_analysis        :   9.92 s
+  gis_processing      :   1.47 s
+  CELKOVÝ ČAS         :  12.75 s
+------------------------------------------
+Dokument 582231 bol úspešne spracovaný.

@@ -1,0 +1,39 @@
+{
+  "cislo_konania_spisu": "V 2073/2026",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-08",
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": null,
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Stará Ľubovňa",
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o uložení zásielky",
+  "kategorie_vlk": [],
+  "typ_zasahu": [],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "26"
+      ]
+    }
+  ],
+  "zhrnutie": "Dokument je oznámenie Okresného úradu Stará Ľubovňa, katastrálneho odboru, o uložení rozhodnutia určeného do vlastných rúk pre zahraničnú spoločnosť, vyvesené od 8.12.2026 na 15 dní. Nejde o environmentálne konanie a nespomína sa v ňom žiadny zásah do prírody, lesa ani chránené územie."
+}

@@ -12,3 +12,103 @@ Traceback (most recent call last):
     raise RuntimeError(f"Nepodporovaný typ súboru pre konverziu na text: {source_file_path}")
 RuntimeError: Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582190/orig.bin
 [ERROR]: Zlyhalo spracovanie dokumentu 582190 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582190/orig.bin
+[2026-12-27 19:34:42] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582190'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582190/orig.pdf
+Converting document to text...
+Info: Fitz extracted text is garbled. Falling back to LLM OCR.
+Info: Sending 5 page images to anthropic/claude-haiku-5-5 for OCR.
+LLM_cost: {"cost": 0.008895799999999999}
+LLM_tokens: {"input": 14308, "output": 14930, "total": 29238, "cached": 0}
+Info: Received OCR text from LLM.
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582190/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, orgán štátne'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61' zákona 'zák. č. 364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 120' zákona 'zák. č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku v znení neskorších právnych predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26 ods.1' zákona 'vodného zákona a'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 68' zákona 'stavebného zákona  zmenu stavby pred dokončením  na stavbu „NORTH GATE T42 „Veľká obrobňa" – OSI „E-J/1-15" SO 100 HELGEHEIM" v rozsahu stavebných obj'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 38 ods. 6' zákona 'zák. č. 24/2006 Z.z.):  Okresný úrad Martin, odbor starostlivosti o životné prostredie vydal dňa 24.07.2025 rozhodnutie zo zisťovacieho konania pod č'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26' zákona '538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 28' zákona '538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 40 ods. 2 písm. e)' zákona '538/2005 Z. z'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26' zákona 'vodného zákona.  **Rozhodnutie o námietkach účastníkov konania:** Účastníci konania voči predmetnej stavbe neuplatnili námietky.  # Odôvodnenie  Stave'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 8' zákona '145/1995 Z.z. o správnych poplatkoch v znení neskorších predpisov o uhradenie správneho poplatku. K výzve bol priložený Platobný predpis na zaplatenie'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61 ods. 2' zákona 'zák. č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku v znení neskorších predpisov upustil od ústneho pojednávania, nakoľko sú mu dobre známe v'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61 ods. 1' zákona 'stavebného zákona, v súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 38 ods. 2' zákona 'o posudzovaní, zverejnil dňa 29. 10. 2026 na úradnej tabuli Okresného úradu Martin, odboru starostlivosti o životné prostredie a na svojom webovom síd'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 58a ods. 4' zákona 'stavebného zákona špeciálny stavebný úrad zverejnil kópiu žiadosti o stavebné povolenie a údaje o sprístupnení právoplatného rozhodnutia vydaného v zi'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 140c' zákona 'stavebného zákona. V zmysle'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§140c ods. 2' zákona 'stavebného zákona zaslal príslušnému orgánu Oznámenie o začatí stavebného konania, písomné vyhodnotenie spôsobu zapracovania podmienok určených v rozh'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 62' zákona 'stavebného zákona a zistil, že stavba nie je v rozpore s verejnými záujmami chránenými stavebným zákonom a osobitnými predpismi, ani neprimerane nie s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 8' zákona 'ustanovenia zák. NR SR č. 145/1995 Z. z. o správnych poplatkoch v znení neskorších predpisov, položky č. 60'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'písm. g)' zákona 'sadzobníka správnych poplatkov, žiadateľ uhradil správny poplatok vo výške 800,- € bankovým prevodom.  Na základe vyššie uvedených skutočností rozhodo'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 24 ods. 2' zákona '24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov v zmysle rozhodnutia vy'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582190/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0048687999999999995}
+LLM_tokens: {"input": 20773, "output": 5583, "total": 26356, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582190/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582190/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Žilinský kraj', 'okres': 'Martin', 'obec': 'Martin', 'katastralne_uzemia': [{'nazov': 'Martin', 'parcely': [{'typ': 'C', 'cisla': ['3400/1', '3400/70', '3400/433', '3400/364', '3400/574', '3400/710', '3400/712', '3400/714']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'NORTH GATE T42 „Veľká obrobňa" – OSI „E-J/1-15" SO 100 HELGEHEIM', 'nazov_lokality_norm': 'Helgeheim'}
+data: {'kraj': 'Žilinský kraj', 'okres': 'Martin', 'obec': 'Martin', 'katastralne_uzemia': [{'nazov': 'Martin', 'parcely': [{'typ': 'C', 'cisla': ['3400/1', '3400/70', '3400/433', '3400/364', '3400/574', '3400/710', '3400/712', '3400/714']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'NORTH GATE T42 „Veľká obrobňa" – OSI „E-J/1-15" SO 100 HELGEHEIM', 'nazov_lokality_norm': 'Helgeheim'}
+ku_name:Martin obec:Martin okres:Martin kraj:Žilinský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: martin norm_obec: martin norm_ku: martin
+_get_nationalCadastralZoningReferences() found_ids: {'836168'}
+nationalCadastralZoningReferences: ['836168']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.02 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['3400/1', '3400/70', '3400/433', '3400/364', '3400/574', '3400/710', '3400/712', '3400/714']}' v KU 'Martin' sa nenašli dáta.
+Fallback to OBEC: Martin
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: martin norm_obec: martin norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'872407', '836168', '836273', '849839'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.03 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Helgeheim
+get_geometry_of_a_geoname nazov_lokality: Helgeheim
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Martin, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Martin, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Žilinský kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Slovensko
+response: <Response [200]>
+normalized: {'lat': 49.0677192, 'lon': 18.9099541, 'formatted_address': 'Československej armády, Martin, 036 01 Martin, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** armády, Martin, 036 01 Martin, Slovakia
+response: <Response [200]>
+gdf_geoname: None
+geoname_query: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582190 ---
+  download_and_text   :  47.40 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  20.21 s
+  gis_processing      :   1.71 s
+  CELKOVÝ ČAS         :  69.33 s
+------------------------------------------
+Dokument 582190 bol úspešne spracovaný.

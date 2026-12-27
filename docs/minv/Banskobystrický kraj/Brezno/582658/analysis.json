@@ -1,0 +1,67 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-21",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "v lehote 5 pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": null,
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Brezno",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Horná Lehota",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1152/3",
+              "1151/3",
+              "1537"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí správneho konania (žiadosť o vydanie súhlasu na výrub drevín)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 47 ods. 3",
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 19 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Brezno, OSŽP oznamuje začatie konania o žiadosti o súhlas na výrub drevín na pozemkoch KN-C 1152/3, 1151/3 a 1537 v katastrálnom území Horná Lehota (okres Brezno). Dokument neuvádza rozsah výrubu ani žiadateľa a nie je z neho zrejmé, či ide o chránené územie. Záujem byť zúčastnenou osobou treba potvrdiť do 5 pracovných dní od zverejnenia (zverejnené 21.12.2026, koniec 30.12.2026)."
+}

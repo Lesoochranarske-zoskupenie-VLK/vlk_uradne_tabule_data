@@ -1,0 +1,126 @@
+{
+  "cislo_konania_spisu": "OU-RS-OSZP-2026/020928-014",
+  "cislo_rozhodnutia": "OU-RS-OSZP-2026/020928-0072135/2026",
+  "datum_dokumentu": "2026-12-09",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "AGROTERRA, spol. s. r. o.",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Rimavská Sobota",
+    "obec": "Hubovo",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Hubovo",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "228",
+              "229/3",
+              "229/6",
+              "229/7",
+              "232/6",
+              "232/15",
+              "232/22",
+              "232/23"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": "poľnohospodárske stredisko AGROTERRA Hubovo",
+    "nazov_lokality_norm": "AGROTERRA Hubovo"
+  },
+  "typ_dokumentu": "Záväzné stanovisko zo zisťovacieho konania",
+  "kategorie_vlk": [
+    "POLNOHOSPODARSTVO",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "prístavba ovčína",
+    "doplnenie dvoch kŕmnych pásov",
+    "rozšírenie fotovoltického zariadenia",
+    "batériové úložisko",
+    "úprava vnútorných vodovodných rozvodov a vodovodná prípojka"
+  ],
+  "rozsah_zasahu": "zastavaná plocha prístavby 472 m², celková zastavaná plocha ovčína 1 739 m², dĺžka prístavby cca 70 m, max. výška 4,915 m; FVE 91,8 kWp, batériové úložisko 136,8 kWh; ustajnenie 1 100 oviec (165 DJ)",
+  "typ_uzemia": [
+    "1. stupeň ochrany prírody",
+    "ochranné pásmo II. stupňa prírodných minerálnych zdrojov v Tornali"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [
+    "chránené živočíchy (nešpecifikované druhy)"
+  ],
+  "odkaz_enviroportal": "https://www.enviroportal.sk",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 2 písm. d)",
+        "§ 18 ods. 2 písm. d)",
+        "§ 24 ods. 1",
+        "§ 29",
+        "§ 38 ods. 6",
+        "§ 53 ods. 1 písm. c)",
+        "§ 56 písm. b)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 3 ods. 1 písm. e)",
+        "§ 4 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 1 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 3 - § 10",
+        "§ 34",
+        "§ 35"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 21 ods. 1 písm. b) bod 1",
+        "§ 21 ods. 1 písm. d)",
+        "§ 27 ods. 1 písm. d)",
+        "§ 34",
+        "§ 39"
+      ]
+    },
+    {
+      "nazov": "Zákon o odpadoch",
+      "cislo": "79/2015 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Rimavská Sobota vydal záväzné stanovisko, že zmena navrhovanej činnosti „Farma na chov oviec – doplnenie technológie a FVE“ (AGROTERRA Hubovo) sa nebude posudzovať podľa zákona o posudzovaní vplyvov, za podmienky dodržania uvedených opatrení. Zahŕňa prístavbu ovčína (472 m², cca 70 m), dva kŕmne pásy, FVE 91,8 kWp a batériové úložisko 136,8 kWh v existujúcom areáli farmy v k. ú. Hubovo, bez záberu voľnej krajiny a lesa. Lokalita leží mimo chránených území a Natura 2000 (najbližšie SKUEV0814 cca 0,9 km), no nachádza sa v ochrannom pásme II. stupňa prírodných minerálnych zdrojov v Tornali."
+}

@@ -12,3 +12,65 @@ Traceback (most recent call last):
     raise RuntimeError(f"Nepodporovaný typ súboru pre konverziu na text: {source_file_path}")
 RuntimeError: Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Senec/582224/orig.bin
 [ERROR]: Zlyhalo spracovanie dokumentu 582224 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Senec/582224/orig.bin
+[2026-12-27 19:03:54] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Senec/582224'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Senec/582224/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Senec/582224/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29' zákona '24/2006 Z. z. o posudzovaní vplyvov na životné prostredie. Pri následnom preverení predmetného záväzného stanoviska bolo zistené, že pri technickom sp'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 39' zákona 'vodného zákona a vyhlášku 200/2018 Z.z. ktorou sa ustanovujú podrobnosti o zaobchádzaní s nebezpečnými - znečisťujúcimi látkami a náležitostiach havar'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 22' zákona ''.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 9' zákona 'uvedeného NV SR – vody z povrchového odtoku odtekajúce zo zastavaných území, pri ktorých sa predpokladá, že obsahujú látky, ktoré môžu nepriaznivo ovp'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 37' zákona '364/2004 Z. z. o vodách a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 47 ods. 6' zákona '61/1967 Zb. o správnom poriadku, chyby v písaní, v počtoch a iné zrejmé nesprávnosti v písomnom vyhotovení rozhodnutia správny orgán kedykoľvek aj bez'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 9 ods. 2 písm. a)' zákona '272/2016 Z. z. Zastúpená osoba: Ministerstvo vnútra Slovenskej republiky SK IČO 00151866 Spôsob autorizácie: kvalifikovaný elektronický podpis vyhotov'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Senec/582224/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0036946999999999995}
+LLM_tokens: {"input": 14477, "output": 4494, "total": 18971, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Senec/582224/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Senec/582224/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Bratislavský kraj', 'okres': 'Senec', 'obec': 'Senec', 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Retail Park Senec', 'nazov_lokality_norm': 'Retail Park Senec'}
+data: {'kraj': 'Bratislavský kraj', 'okres': 'Senec', 'obec': 'Senec', 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Retail Park Senec', 'nazov_lokality_norm': 'Retail Park Senec'}
+Fallback to OBEC: Senec
+_get_nationalCadastralZoningReferences() norm_kraj: bratislavsky norm_okres: senec norm_obec: senec norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'854964'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.27 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Retail Park Senec
+get_geometry_of_a_geoname nazov_lokality: Retail Park Senec
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Park Senec, Senec, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Park Senec, Senec, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Park Senec, Bratislavský kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Park Senec, Slovensko
+response: <Response [200]>
+normalized: {'lat': 48.2170352, 'lon': 17.4061427, 'formatted_address': '903 01 Senec, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** 01 Senec, Slovakia
+response: <Response [200]>
+gdf_geoname: None
+geoname_query: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582224 ---
+  download_and_text   :   1.36 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  17.00 s
+  gis_processing      :   2.44 s
+  CELKOVÝ ČAS         :  20.80 s
+------------------------------------------
+Dokument 582224 bol úspešne spracovaný.

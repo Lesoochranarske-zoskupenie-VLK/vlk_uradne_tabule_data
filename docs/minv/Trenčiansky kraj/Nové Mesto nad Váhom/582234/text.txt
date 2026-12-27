@@ -1,0 +1,229 @@
+Kraj: Trenčiansky kraj
+Okres: Nové Mesto nad Váhom
+
+OCR_accurracy: HIGH
+
+# Okresný úrad Nové Mesto nad Váhom, odbor starostlivosti o životné prostredie
+
+**Hviezdoslavova 36, 915 41 Nové Mesto nad Váhom**
+
+Národná agentúra pre sieťové a elektronické služby
+Ulica Kollárova 8
+917 02 Trnava
+Slovenská republika
+
+| Váš list číslo/zo dňa | Naše číslo | Vybavuje/linka | Nové Mesto nad Váhom |
+|---|---|---|---|
+| | OU-NM-OSZP-2026/019949-002 | Ing. Tomišová/0961245962 | 14. 12. 2026 |
+
+**Vec:** "ČOV Hrádok rozšírenie a intenzifikácia" v k. ú. Hrádok – oznámenie o zverejnení žiadosti
+
+V súlade s § 51 ods. 3 zákona č. 25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov (Stavebný zákon) v znení neskorších predpisov (ďalej len "stavebný zákon") a v súlade s § 38 ods. 2 podľa zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (ďalej len "zákon o posudzovaní vplyvov na životné prostredie"), zverejňuje Okresný úrad Nové Mesto nad Váhom, odbor starostlivosti o životné prostredie žiadosť stavebníka Združenie obcí ČOV Hrádok, Kočovce 280, 916 31 Kočovce, IČO: 52 555 542 („ďalej len „stavebník"), ktorú obdržal tunajší úrad dňa 07. 12. 2026 vo veci vydania rozhodnutia o stavebnom zámere podľa § 26 ods. 1 zákona č. 364/2004 Z.z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov (ďalej vodný zákon) v platnom znení v súlade s § 60 stavebného zákona na vodné stavby – objekty:
+
+- SO 01 ČOV Hrádok
+- SO 01.1 Združený objekt čistenia – rekonštrukcia
+- SO 01.2 Nitrifikačné nádrže, dosadzovacie nádrže, ČS vratného a prebytočného kalu
+- SO 01.3 Terciálne dočistenie
+- SO 01.4 Merný objekt
+- SO 01.5 Prepojovacie potrubia
+- SO 01.6 Odtokové potrubie vyčistenej vody – rekonštrukcia
+- SO 01.7 Výustný objekt – rekonštrukcia
+- SO 01.8 Prijímacia stanica fekálií
+- SO 01.9 Manipulačná plocha
+- SO 01.10 Stanica dávkovania koagulantu
+- SO 01.11 Studňa úžitkovej vody
+- SO 01.12 Spevnené plochy, Terénne úpravy
+- SO 01.13 Oplotenie
+- SO 01.14 Prístupová komunikácia
+- SO 01.15 Vonkajšie osvetlenie, uzemňovacia sústava
+- SO 01.16 NN prípojka
+- SO 01.17 Provizórne prepoje
+
+**Prevádzkové súbory ČOV Hrádok**
+
+- PS 01 ČOV Hrádok
+- PS 01.1 Vstupná ČS, Mechanické predčistenie, ATS
+- PS 01.2 Biologické čistenie, Dúchareň a rozvod tlakového vzduchu
+- PS 01.3 Dosadzovacie nádrže
+- PS 01.4 Terciárne dočistenie
+- PS 01.5 Čerpanie vratného a prebytočného kalu
+- PS 01.6 Zahustenie a odvodnenie kalu
+- PS 01.7 Prevádzkový rozvod silnoprúdu
+- PS 01.8 MaR a ASRTP
+- PS 01.9 Kamerový systém
+
+budované v rámci stavby: "ČOV Hrádok rozšírenie a intenzifikácia" na pozemkoch parcela reg. CKN č. 946/115, 946/116, 946/117, 946/118, 946/119, 946/120, 946/121, 946/122, 946/123 pozemku parcela reg. EKN č. 10026 v k. ú. Hrádok, pozemku parcela reg. CKN č. 1283/10, 185/304 v k. ú. Považany, pozemku parcela reg. CKN č. 409/1 v k. ú. Hôrka nad Váhom, pozemku parcela reg. CKN č. 721/4 v k. ú. Nová Ves nad Váhom a pozemku parcela reg. CKN č. 270/1 v k. ú. Beckovská Vieska a súčasne požiadal o vydanie vodoprávneho povolenia na osobitné užívanie vôd:
+
+- podľa § 21 ods. 1 písm. b) vodného zákona na odber podzemných vôd zo studne úžitkovej vody
+- podľa § 21 ods. 1 písm. c) vodného zákona na vypúšťanie prečistených splaškových odpadových vôd z ČOV do vodného toku rieky Váh (počas skúšobnej prevádzky ČOV)
+- podľa § 21 vodného zákona ods. 1 písm. d) vodného zákona na vypúšťanie vôd z povrchového odtoku zo striech jednotlivých objektov prostredníctvom dažďových zvodov do podzemných vôd – vsakovacích blokov v areáli.
+
+Žiadosť stavebníka je zverejnená na stránkach:
+
+https://www.minv.sk/?okresne-urady-klientske-centra&urad=14&sekcia=uradna-tabula#popis
+https://www.minv.sk/?okresne-urady-klientske-centra&urad=14&odbor=10&sekcia=uradna-tabula#popis
+https://www.minv.sk/?statna-vodna-sprava
+https://www.minv.sk/?spravne-konania-20
+
+a na Centrálnej úradnej elektronickej tabuli (CUET) www.slovensko.sk.
+
+Vodná stavba: "ČOV Hrádok rozšírenie a intenzifikácia" a jej vyššie uvedené objekty budované na pozemkoch parcela reg. CKN č. 946/115, 946/116, 946/117, 946/118, 946/119, 946/120, 946/121, 946/122, 946/123 pozemku parcela reg. EKN č. 10026 v k. ú. Hrádok, pozemku parcela reg. CKN č. 1283/10, 185/304 v k. ú. Považany, pozemku parcela reg. CKN č. 409/1 v k. ú. Hôrka nad Váhom, pozemku parcela reg. CKN č. 721/4 v k. ú. Nová Ves nad Váhom a pozemku parcela reg. CKN č. 270/1 v k. ú. Beckovská Vieska sú súčasťou navrhovanej činnosti podľa zámeru: "ČOV Hrádok rozšírenie a intenzifikácia", ktorá bola predmetom zisťovacieho konania o posudzovaní vplyvov navrhovanej činnosti podľa zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, ktoré je zverejnené na stránke:
+
+https://www.enviroportal.sk/eia/detail/cistiaren-odpadovych-vod-hradok-rozsirenie-intenzifikacia
+
+Rozhodnutie o navrhovanej činnosti podľa zámeru: "ČOV Hrádok rozšírenie a intenzifikácia" vydal Okresný úrad Nové Mesto nad Váhom, odbor starostlivosti o životné prostredie pod č. j. OU-NM-OSZP-2026/006063-029 dňa 01. 06. 2026, ktoré nadobudlo právoplatnosť dňa 17. 06. 2026.
+
+**Príloha**
+
+- Žiadosť o vydanie rozhodnutia o stavebnom zámere podľa § 50 stavebného zákona a o vydanie vodoprávneho povolenia v zmysle § 21 ods. 1 písm. b), c) a d) vodného zákona
+
+Ing. Ľubica Hrušovská
+vedúca odboru
+
+*Informatívna poznámka – tento dokument bol vytvorený elektronicky*
+
+---
+
+# Žiadosť o vydanie rozhodnutia o stavebnom zámere
+
+**Formulár č. F2/2025/01**
+
+## ČASŤ A – Typ žiadosti a príslušnosť správneho orgánu
+
+**Stavebný úrad**
+
+- **Názov:** Okresný úrad Nové Mesto nad Váhom, Odbor Starostlivosti o životné prostredie
+- **Ulica / časť obce:** Hviezdoslavova
+- **Číslo súpisné / číslo orientačné:** 36
+- **PSČ a obec:** 915 41 Nové Mesto nad Váhom
+- **Okres:**
+
+*Dátum a odtlačok pečiatky: OKRESNÝ ÚRAD NOVÉ MESTO NAD VÁHOM, 07-12-2026, 019949-1*
+
+**Typ žiadosti**
+
+- ☒ Novostavba
+- ☐ Zmena v užívaní stavby, podľa § 68 ods. 3 Stavebného zákona
+- ☐ Zmena dokončenej stavby
+- ☐ Odstránenie stavby
+
+## ČASŤ B – Identifikačné údaje žiadateľa, stavebníka a projektanta
+
+**Žiadateľ** *(vyplňte v prípade, ak je iný ako stavebník)*
+
+- ☐ Fyzická osoba ☐ Fyzická osoba podnikateľ ☐ Právnická osoba
+- Titul, meno, priezvisko alebo názov:
+- Adresa alebo sídlo:
+- Korešpondenčná adresa *(vyplňte v prípade, ak je iná ako adresa alebo sídlo)*:
+- Emailová adresa a telefónne číslo:
+- IČO:
+- Titul, meno, priezvisko oprávnenej osoby *(v prípade právnickej osoby)*:
+- Emailová adresa a telefónne číslo: obec@novavesnadvahom.sk, Tel.:
+- Typ oprávnenia na zastupovanie:
+
+**Stavebník** *(pri viacerých stavebníkoch uviesť v samostatnej Prílohe č. 1)*
+
+- ☐ Fyzická osoba ☐ Fyzická osoba podnikateľ ☒ Právnická osoba
+- Titul, meno, priezvisko alebo názov: Združenie obcí ČOV Hrádok
+- Adresa alebo sídlo: Kočovce 280, 916 31
+- Korešpondenčná adresa *(vyplňte v prípade, ak je iná ako adresa alebo sídlo)*:
+- Emailová adresa a telefónne číslo: obec@novavesnadvahom.sk, Tel.: 0903 284 087
+- Dátum narodenia alebo IČO: 52555542
+
+*Strana 1 z 12*
+
+---
+
+**Formulár č. F2/2025/01**
+
+- Titul, meno, priezvisko oprávnenej osoby *(v prípade právnickej osoby)*: Igor Jambor
+- Emailová adresa a telefónne číslo: obec@novavesnadvahom.sk, Tel.: 0903 284 087
+- Typ oprávnenia: Osoba oprávnená konať v mene združenia
+
+**Generálny projektant alebo projektant**
+
+- ☐ Fyzická osoba ☐ Fyzická osoba podnikateľ ☒ Právnická osoba
+- Titul, meno, priezvisko alebo názov: rm-plan s.r.o.
+- Adresa alebo sídlo: Bobrovec 810, 032 21 Bobrovec
+- Korešpondenčná adresa *(vyplňte v prípade, ak je iná ako adresa alebo sídlo)*:
+- Emailová adresa a telefónne číslo: mateas@rmplan.sk, tel.: 0907 558 855
+- IČO: 53 784 839
+- Titul, meno, priezvisko oprávnenej osoby *(v prípade právnickej osoby)*: Ing. Radoslav Mateáš
+- Registračné číslo, číslo oprávnenia alebo údaj o odbornej spôsobilosti oprávnenej osoby: 6865*A2
+
+**Projektant alebo spracovateľ časti dokumentácie** *(uviesť v samostatnej Prílohe č. 2)*
+
+## ČASŤ C – Základné údaje o stavbe / súbore stavieb
+
+**Identifikačné údaje stavby / súboru stavieb**
+
+- ID stavby *(ak bolo pridelené informačným systémom)*:
+- ☐ Samostatná stavba ☒ Súbor stavieb
+- Názov stavby / súboru stavieb: ČOV Hrádok rozšírenie a intenzifikácia
+- Miesto stavby / súboru stavieb *(adresa, ak je určená)*: ČOV Hrádok 340, 916 33 Hrádok
+
+**Identifikácia všetkých pozemkov stavby / súboru stavieb** *(pri väčšom počte parciel uviesť na samost. Prílohe č. 3)*
+
+- Okres: Nové Mesto nad Váhom
+- Obec: Hrádok
+- Katastrálne územie: Hrádok
+
+| Parcelné číslo | List vlastníctva | Druh pozemku | Vlastník |
+|---|---|---|---|
+| „C" 946/115 | 2370 | Zastavaná plocha a nádvorie | Združenie obcí ČOV Hrádok 1/1 |
+| „C" 946/116 | 2370 | Zastavaná plocha a nádvorie | Združenie obcí ČOV Hrádok 1/1 |
+| „C" 946/117 | 2370 | Zastavaná plocha a nádvorie | Združenie obcí ČOV Hrádok 1/1 |
+| „C" 946/118 | 2370 | Zastavaná plocha a nádvorie | Združenie obcí ČOV Hrádok 1/1 |
+
+*Strana 2 z 12*
+
+---
+
+**Formulár č. F2/2025/01**
+
+| Parcelné číslo | List vlastníctva | Druh pozemku | Vlastník |
+|---|---|---|---|
+| „C" 946/119 | 2370 | Zastavaná plocha a nádvorie | Združenie obcí ČOV Hrádok 1/1 |
+| „C" 946/120 | 2370 | Zastavaná plocha a nádvorie | Združenie obcí ČOV Hrádok 1/1 |
+| „C" 946/121 | 2370 | Zastavaná plocha a nádvorie | Združenie obcí ČOV Hrádok 1/1 |
+| „C" 946/122 | 2370 | Zastavaná plocha a nádvorie | Združenie obcí ČOV Hrádok 1/1 |
+| „C" 946/123 | 2370 | Zastavaná plocha a nádvorie | Združenie obcí ČOV Hrádok 1/1 |
+| „E" 10026 | 1858 | Trvalý trávny porast | Národná diaľničná spoločnosť, a.s. (NDS, a.s.) 1/1 |
+
+**Okres:** Nové Mesto nad Váhom
+**Obec:** Považany
+**Katastrálne územie:** Považany
+
+| Parcelné číslo | List vlastníctva | Druh pozemku | Vlastník |
+|---|---|---|---|
+| „C" 1283/10 | 1094 | Zastavaná plocha a nádvorie | Trebatický Rastislav, Ing. 6/7 |
+| „C" 1283/10 | 1094 | Zastavaná plocha a nádvorie | Národná diaľničná spoločnosť, a.s. 1/6 |
+| „C" 186/304 | 129 | Vodná plocha | Slovenský vodohospodársky podnik, a.s. |
+
+**Okres:** Nové Mesto nad Váhom
+**Obec:** Hôrka nad Váhom
+**Katastrálne územie:** Hôrka nad Váhom
+
+| Parcelné číslo | List vlastníctva | Druh pozemku | Vlastník |
+|---|---|---|---|
+| „C" 409/1 | 1 | Zastavaná plocha a nádvorie | Obec Hôrka nad Váhom 168 |
+
+**Okres:** Nové Mesto nad Váhom
+**Obec:** Nová Ves nad Váhom
+**Katastrálne územie:** Nová Ves nad Váhom
+
+| Parcelné číslo | List vlastníctva | Druh pozemku | Vlastník |
+|---|---|---|---|
+| „C" 721/4 | 590 | Zastavaná plocha a nádvorie | Obec Nová Ves nad Váhom 160 |
+
+**Okres:** Nové Mesto nad Váhom
+**Obec:** Kočovce
+**Katastrálne územie:** Beckovská Vieska
+
+| Parcelné číslo | List vlastníctva | Druh pozemku | Vlastník |
+|---|---|---|---|
+| „C" 270/1 | 680 | Zastavaná plocha a nádvorie | Obec Kočovce |
+
+*Strana 3 z 12*
+
+Originál tohto dokumentu obsahuje ďalších 10 strán, ktoré ale neboli prevedené do textu.

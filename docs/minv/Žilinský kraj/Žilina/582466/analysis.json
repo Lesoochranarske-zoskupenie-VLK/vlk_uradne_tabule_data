@@ -1,0 +1,119 @@
+{
+  "cislo_konania_spisu": "OU-ZA-OSZP3-2026/101264-005",
+  "cislo_rozhodnutia": "OU-ZA-OSZP3-2026/101264-0248413/2026",
+  "datum_dokumentu": "2026-12-16",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu podľa § 53 a § 54 ods. 2 zákona č. 71/1967 Zb. je možné podať odvolanie do 15 dní od dňa oznámenia rozhodnutia na Okresný úrad Žilina, odbor starostlivosti o životné prostredie, oddelenie ochrany prírody a vybraných zložiek životného prostredia, Vysokoškolákov 8556/33B, 010 08 Žilina."
+  },
+  "ziadatel_navrhovatel": "Ing. Štefan Puckala",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Žilina",
+    "obec": "Dlhé Pole",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Dlhé Pole",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3529/1",
+              "3519"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Rozhodnutie (verejná vyhláška) – súhlas na výrub drevín, zastavenie konania, náhradná výsadba",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub 2 ks drevín",
+    "výrub 30 ks drevín (konanie zastavené)",
+    "výrub 30 m2 krovitého porastu liesky obyčajnej (konanie zastavené)",
+    "náhradná výsadba 4 ks ovocných drevín"
+  ],
+  "rozsah_zasahu": "Súhlas na výrub 2 ks drevín (1 ks čerešňa vtáčia s obvodom kmeňa 94 cm, 1 ks vŕba rakytová s obvodom kmeňa 90 cm); konanie zastavené na výrub 30 ks drevín a 30 m² krovitého porastu; náhradná výsadba 4 ks slivky domácej.",
+  "typ_uzemia": [
+    "1. stupeň ochrany"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [
+    "čerešňa vtáčia (Cerasus avium)",
+    "vŕba rakytová (Salix caprea)",
+    "jaseň štíhly (Fraxinus excelsior)",
+    "javor horský (Acer pseudoplatanus)",
+    "topoľ osikový (Populus tremula)",
+    "lieska obyčajná (Corylus avellana)",
+    "slivka domáca (Prunus domestica)"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47",
+        "§ 47 ods. 3",
+        "§ 48",
+        "§ 48 ods. 1",
+        "§ 64",
+        "§ 64 ods. 1 písm. d)",
+        "§ 68 písm. c)",
+        "§ 82",
+        "§ 82 ods. 7",
+        "§ 82 ods. 9 písm. a)",
+        "§ 82 ods. 12",
+        "§ 89 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18",
+        "§ 21",
+        "§ 33 ods. 2",
+        "§ 46",
+        "§ 53",
+        "§ 54 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 2",
+        "§ 4"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": [
+        "položka 160, X. časť sadzobníka"
+      ]
+    },
+    {
+      "nazov": "Vyhláška MŽP SR, ktorou sa vykonáva zákon o ochrane prírody a krajiny",
+      "cislo": "170/2021 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Žilina vydal verejnou vyhláškou súhlas na výrub 2 ks drevín (čerešňa vtáčia, vŕba rakytová) pre žiadateľa Ing. Štefana Puckalu, s náhradnou výsadbou 4 ks slivky domácej, na parcele KN-C 3529/1 v k. ú. Dlhé Pole mimo zastavaného územia obce. Konanie bolo zastavené na výrub 30 ks drevín a 30 m² lieskového krovia, a dotknuté územie spadá do územia s prvým stupňom ochrany podľa zákona č. 543/2002 Z. z."
+}

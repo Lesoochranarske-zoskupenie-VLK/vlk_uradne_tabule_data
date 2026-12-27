@@ -1,0 +1,78 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/493535-005",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-08",
+  "datum_zverejnenia": "2026-12-16",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "v lehote najneskôr do 10 dní odo dňa doručenia tohto oznámenia, inak sa na ne nebude prihliadať"
+  },
+  "ziadatel_navrhovatel": "EKOTERM, s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Petržalka",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "5105/238"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Krasovského ulica",
+    "nazov_lokality_norm": "Krasovského, Bratislava"
+  },
+  "typ_dokumentu": "Verejná vyhláška: Oznámenie začatia konania a oboznámenie s podkladmi podľa § 33 správneho poriadku",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "čerpanie podzemných vôd",
+    "hydrogeologický prieskum",
+    "čerpacia skúška",
+    "vsakovanie podzemnej vody do vrtov"
+  ],
+  "rozsah_zasahu": "čerpanie max. 25,0 l/s pre každý vrt, spolu 50,0 l/s; doba poloprevádzkovej čerpacej skúšky 22 dní",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 21 ods. 1 písm. g)",
+        "§ 61 písm. a)",
+        "§ 73 ods. 5"
+      ]
+    },
+    {
+      "nazov": "zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18 ods. 3",
+        "§ 23 ods. 1",
+        "§ 33 ods. 2"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    }
+  ],
+  "zhrnutie": "Spoločnosť EKOTERM, s.r.o. (v zastúpení Aqua - Geo s.r.o.) žiada o povolenie na čerpanie podzemných vôd pri hydrogeologickom prieskume na vrtoch HLČ-1 a HLČ-2 so súbežným vsakovaním do vrtov HLV-1 a HLV-2, s maximálnym čerpaním 25 l/s na vrt (spolu 50 l/s) počas 22-dňovej čerpacej skúšky. Zásah sa nachádza v k. ú. Petržalka na parcele C-KN 5105/238 v Bratislave (Krasovského ulica, rezidenčný objekt Liget) a dokument nespomína, či ide o chránené územie."
+}

@@ -1,0 +1,218 @@
+{
+  "cislo_konania_spisu": "OU-LC-OSZP-2026/015479-030",
+  "cislo_rozhodnutia": "OU-LC-OSZP-2026/015479-0064558/2026",
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Odvolanie: navrhovateľ a dotknutá obec do 15 dní odo dňa doručenia záväzného stanoviska; dotknutá verejnosť do 15 dní odo dňa zverejnenia záväzného stanoviska v centrálnom informačnom systéme."
+  },
+  "ziadatel_navrhovatel": "AGRO CS Slovakia, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Lučenec",
+    "obec": "Nové Hony",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Nové Hony",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "435",
+              "472"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": "výrobný závod (areál) AGRO CS Slovakia, a.s.",
+    "nazov_lokality_norm": "AGRO CS Slovakia"
+  },
+  "typ_dokumentu": "Záväzné stanovisko zo zisťovacieho konania",
+  "kategorie_vlk": [
+    "VYSTAVBA_V_PRIRODE",
+    "LES_VYRUB",
+    "INE"
+  ],
+  "typ_zasahu": [
+    "zmena navrhovanej činnosti E-kompostáreň (dvojfázová)",
+    "trvalý záber poľnohospodárskej pôdy",
+    "výstavba spevnenej plochy (Fáza 1) a uzavretých kompostovacích hál (Fáza 2)",
+    "výrub drevín (iba ak nevyhnutný, mimo vegetačného obdobia)",
+    "vsakovací objekt SO 15 a studňa SO 17",
+    "navýšenie kapacity zhodnocovania odpadov",
+    "zvýšenie nákladnej dopravy"
+  ],
+  "rozsah_zasahu": "Trvalý záber cca 4,59 ha poľnohospodárskej pôdy (Fáza 1: cca 2,00 ha; Fáza 2: cca 2,59 ha); kapacita zhodnocovania v areáli navýšená zo 60 000 t/rok na 100 000 t/rok; nákladná doprava až 220 prejazdov denne v sezónnej špičke.",
+  "typ_uzemia": [
+    "1. stupeň"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [
+    "vodné vtáctvo viazané na genofondovú lokalitu GL19 (VN Veľké Dravce)",
+    "netopiere",
+    "hmyz",
+    "chránené živočíchy (všeobecne)"
+  ],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia/detail/e-kompostaren-modernizacia-ekologizacia-kompostovania",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 2 písm. d)",
+        "§ 3 písm. l)",
+        "§ 18 ods. 2 písm. d)",
+        "§ 24 ods. 1",
+        "§ 25 ods. 2",
+        "§ 29",
+        "§ 29 ods. 3",
+        "§ 29 ods. 4",
+        "§ 29 ods. 5",
+        "§ 29 ods. 7",
+        "§ 29 ods. 9",
+        "§ 29 ods. 12",
+        "§ 29 ods. 14",
+        "§ 29 ods. 15",
+        "§ 29 ods. 16",
+        "§ 29 ods. 17",
+        "§ 29 ods. 19",
+        "§ 29 ods. 20",
+        "§ 30",
+        "§ 38 ods. 6",
+        "§ 56 písm. b)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 3 ods. 1 písm. e)",
+        "§ 4 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 1 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 3 až § 10",
+        "§ 34",
+        "§ 35",
+        "§ 47",
+        "§ 82 ods. 12"
+      ]
+    },
+    {
+      "nazov": "Zákon o geologických prácach (geologický zákon)",
+      "cislo": "569/2007 Z. z.",
+      "paragrafy": [
+        "§ 20 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane, podpore a rozvoji verejného zdravia",
+      "cislo": "355/2007 Z. z.",
+      "paragrafy": [
+        "§ 27"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 39"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane a využívaní poľnohospodárskej pôdy",
+      "cislo": "220/2004 Z. z.",
+      "paragrafy": [
+        "§ 15",
+        "§ 17"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o autorizovaných architektoch a autorizovaných stavebných inžinieroch",
+      "cislo": "138/1992 Zb.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o ochrane ovzdušia",
+      "cislo": "146/2023 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o integrovanej prevencii a kontrole znečisťovania životného prostredia",
+      "cislo": "39/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o civilnej ochrane obyvateľstva",
+      "cislo": "42/1994 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška MŽP SR o požiadavkách na stacionárne zdroje znečisťovania ovzdušia",
+      "cislo": "248/2023 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška o zaobchádzaní so znečisťujúcimi látkami a havarijnom pláne",
+      "cislo": "200/2018 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška MZ SR o obmedzovaní ožiarenia z prírodných zdrojov ionizujúceho žiarenia",
+      "cislo": "57/2024 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška MZ SR o prípustných hodnotách hluku, infrazvuku a vibrácií",
+      "cislo": "549/2007 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška o ochrane drevín a sanitačnej zeleni (príloha č. 36)",
+      "cislo": "170/2021 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška o Katalógu odpadov",
+      "cislo": "365/2015 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Záväzné stanovisko OÚ Lučenec z 22.12.2026 určuje, že zmena dvojfázovej E-kompostárne AGRO CS v k. ú. Nové Hony sa nebude posudzovať podľa zákona č. 24/2006 Z. z., ale za podmienok výroku. Zásah predstavuje trvalý záber cca 4,59 ha ornej pôdy a TTP, navýšenie kapacity na 100 000 t/rok a zvýšenú nákladnú dopravu, pričom v riešenom území platí len 1. stupeň všeobecnej ochrany podľa zákona č. 543/2002 Z. z. a dokument uvádza, že nezasahuje do žiadnych chránených území ani sústavy NATURA 2000.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "cislo_konania_spisu": "OU-SK-OSZP-2026/009169",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": "2026-12-18",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "5 pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": "Ing. Ján Mihok, Košická 34, 08001, Prešov",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Svidník",
+    "obec": "Giraltovce",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Giraltovce",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1721/59",
+              "1549/5"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub krovitých porastov",
+    "odstránenie náletových krovitých porastov"
+  ],
+  "rozsah_zasahu": "1 667 m2 krovitých porastov (šípky, jelša, lieska, vŕba)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "82 ods. 7"
+      ]
+    }
+  ],
+  "zhrnutie": "Ing. Ján Mihok podal žiadosť o vydanie súhlasu na výrub 1 667 m2 krovitých porastov (šípky, jelša, lieska, vŕba) na parcelách KN-C č. 1721/59 (trvalý trávnatý porast) a č. 1549/5 (zastavaná plocha a nádvorie) v katastrálnom území Giraltovce. Cieľom je odstránenie náletových porastov na uvedenie pozemku do využiteľného stavu a jeho predaj na budúcu stavebnú činnosť. Dokument neuvádza, či územie zasahuje chránené územie, a žiadateľ alebo zverejnenie lehoty na potvrdenie záujmu byť účastníkom je 5 pracovných dní od zverejnenia."
+}

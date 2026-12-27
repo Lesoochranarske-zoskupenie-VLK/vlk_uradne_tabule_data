@@ -1,0 +1,88 @@
+{
+  "cislo_konania_spisu": "OU-ZM-OSZP-2026/001956-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Západoslovenská distribučná, a.s., akciová spoločnosť",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Zlaté Moravce",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Volkovce",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1226/17",
+              "1226/7",
+              "1233/1",
+              "1102/3"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Čierne Kľačany",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2065/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o výrube drevín (zverejnenie oznámenia podľa § 47 ods. 7 zákona č. 543/2002 Z. z.)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub a rez drevín v blízkosti elektrického vedenia",
+    "výrub a rez drevín v ochrannom pásme elektrického vedenia"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "ochranné pásmo elektrického vedenia"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 47 ods. 8 písm. a) až c)",
+        "§ 81 ods. 2 písm. m)"
+      ]
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": "251/2012 Z. z.",
+      "paragrafy": [
+        "§ 43 ods. 4 písm. b)",
+        "§ 43 ods. 4 písm. c)",
+        "§ 43 ods. 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Západoslovenská distribučná, a.s. oznámila výrub a rez drevín rastúcich v blízkosti elektrického vedenia a v jeho ochrannom pásme v období mimo vegetačného obdobia od 11. 01. 2027 do 29. 02. 2028 na parcelách v k.ú. Volkovce a Čierne Kľačany (okres Zlaté Moravce). Orgán ochrany prírody môže v lehote 15 pracovných dní vydať súhlasné stanovisko alebo výrub obmedziť, zakázať či podmieniť. Dokument neuvádza počet drevín ani zásah do chráneného územia."
+}

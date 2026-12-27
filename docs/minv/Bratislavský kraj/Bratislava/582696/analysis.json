@@ -1,0 +1,67 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/645144-002/BAK",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-21",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Západoslovenská distribučná, a. s.",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Vajnory",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o plánovanom výrube drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "výrub drevín v ochrannom pásme elektrického vedenia",
+    "údržba ochranného pásma VN a VVN vedenia"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "ochranné pásmo VN vedenia",
+    "ochranné pásmo VVN vedenia"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 68",
+        "§ 47",
+        "§ 82"
+      ]
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": "251/2012 Z. z.",
+      "paragrafy": [
+        "§ 43"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Západoslovenská distribučná, a. s. v zastúpení spoločnosťou Davies s.r.o. oznamuje plánovaný výrub drevín rastúcich v ochrannom pásme 22 kV a 110 kV elektrického vedenia v katastrálnom území Vajnory, z dôvodu údržby ochranného pásma a zabránenia kontaktu vegetácie s vodičmi. Rozsah výrubu a dotknuté parcely sú uvedené až v prílohe, ktorá nie je súčasťou textu. Dokument je oznámením bez účasti verejnosti podľa § 47 ods. 7 a 8 zákona č. 543/2002 Z. z., pričom ochranné pásmo vedenia sa považuje za chránené územie v zmysle typu územia."
+}

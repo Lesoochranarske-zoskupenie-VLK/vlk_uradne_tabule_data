@@ -1,0 +1,67 @@
+{
+  "cislo_konania_spisu": "OU-SA-OSZP-2026/011174-2",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-17",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 5 pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": "fyzická osoba",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Šaľa",
+    "obec": "Tešedíkovo",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Tešedíkovo",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2302"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Žihárecká ulica",
+    "nazov_lokality_norm": "Žihárecká, Tešedíkovo"
+  },
+  "typ_dokumentu": "Zverejnenie informácie o začatí správneho konania o výrube drevín rastúcich mimo les",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín rastúcich mimo les",
+    "výrub 2 ks čerešne"
+  ],
+  "rozsah_zasahu": "2 ks čerešne, obvod kmeňov 90 cm meraný vo výške 130 cm nad zemou",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "čerešňa"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 19 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Fyzická osoba žiada o súhlas na výrub 2 ks čerešní s obvodom kmeňov 90 cm na verejnom priestranstve na Žihárreckej ulici v Tešedíkove, z dôvodu choroby, naklonenia a poškodzovania chodníka a kanalizačnej prípojky. Dotknutý pozemok je zastavaná plocha a nádvorie vo vlastníctve obce, v dokumente nie je uvedené, či ide o chránené územie."
+}

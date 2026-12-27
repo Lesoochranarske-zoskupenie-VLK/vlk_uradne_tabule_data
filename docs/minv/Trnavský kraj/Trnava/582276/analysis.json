@@ -1,0 +1,67 @@
+{
+  "cislo_konania_spisu": "OU-TT-OSZP1-2026/132371-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-15",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Lehota na doručenie písomného alebo elektronického potvrdenia záujmu byť zúčastnenou osobou je do: 22. 12. 2026."
+  },
+  "ziadatel_navrhovatel": "Mesto Trnava, Mestský úrad v Trnave, odbor investičnej výstavby",
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Trnava",
+    "obec": "Trnava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Trnava",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3414/8"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie o začatí konania",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "zmena stavu mokrade",
+    "úprava mokrade",
+    "zasypávanie mokrade",
+    "odvodňovanie mokrade",
+    "ťažba tŕstia",
+    "ťažba rašeliny",
+    "ťažba bahna"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": null,
+  "dotknute_zivocichy_rastliny": [
+    "tŕstie"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 6 ods. 5",
+        "§ 82 ods. 3",
+        "§ 82 ods. 7"
+      ]
+    }
+  ],
+  "zhrnutie": "Mesto Trnava žiada o súhlas na zmenu stavu mokrade v katastrálnom území Trnava na parcele C-KN 3414/8, konkrétne na úpravu, zasypávanie, odvodňovanie, ťažbu tŕstia, rašeliny alebo bahna. Ide o začiatok správneho konania, v ktorom sa záujemcovia môžu prihlásiť ako zúčastnené osoby do 22. 12. 2026. Dokument neuvádza, či územie zasahuje chránené územie, ani rozsah zásahu."
+}

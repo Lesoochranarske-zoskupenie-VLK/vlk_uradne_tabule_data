@@ -1,0 +1,112 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "NAFTA Production s. r. o.",
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Skalica",
+    "obec": "Gbely",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Gbely",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "vrt Gbely G142",
+    "nazov_lokality_norm": "Gbely"
+  },
+  "typ_dokumentu": "Informácia pre verejnosť k oznámeniu o zmene navrhovanej činnosti",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE",
+    "INE"
+  ],
+  "typ_zasahu": [
+    "revitalizácia vrtu",
+    "dlhodobá čerpacia skúška",
+    "dodávka upraveného horľavého zemného plynu plynovodom do siete SPP - distribúcia a. s."
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "www.enviroportal.sk",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 18 ods. 2 písm. d)",
+        "§ 24 ods. 1",
+        "§ 29 ods. 1 písm. b)",
+        "§ 29 ods. 3",
+        "§ 29 ods. 5",
+        "§ 29 ods. 6",
+        "§ 29 ods. 16",
+        "§ 30 ods. 1",
+        "§ 30 ods. 2",
+        "§ 30 ods. 7",
+        "§ 38 ods. 3",
+        "§ 38 ods. 4",
+        "§ 64 písm. f)",
+        "§ 3 písm. l)",
+        "§ 3 písm. t)",
+        "§ 56 písm. b)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z. z.",
+      "paragrafy": [
+        "§ 178 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Skalica oznamuje začatie zisťovacieho konania o zmene navrhovanej činnosti „Revitalizácia vrtu Gbely G142 – zmena č. 1“, ktorá zahŕňa dlhodobú čerpaciu skúšku vrtom Gbely G142 v prieskumnom území Viedenská panva-sever a následnú dodávku upraveného zemného plynu plynovodom do siete SPP - distribúcia a. s. Činnosť sa nachádza v k. ú. Gbely v okrese Skalica. Dokument neuvádza, či zasahuje chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Gbely, okres Skalica, Trnavský kraj, 908 45, Slovensko",
+          "NATIONALSI": "SKUEV0904",
+          "SITETITLE_": "Gbelský les"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Gbely, okres Skalica, Trnavský kraj, 908 45, Slovensko",
+          "NATIONALSI": "1001",
+          "SITETITLE_": "CHA Vodná nádrž Petrova Ves"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Gbely, okres Skalica, Trnavský kraj, 908 45, Slovensko",
+          "NATIONALSI": "SKCHVU016",
+          "SITETITLE_": "Záhorské Pomoravie"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

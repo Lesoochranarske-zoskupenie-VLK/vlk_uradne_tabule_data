@@ -1,0 +1,112 @@
+{
+  "cislo_konania_spisu": "OU-BJ-OSZP-2026/017505",
+  "cislo_rozhodnutia": "OU-BJ-OSZP-2024/000811-005",
+  "datum_dokumentu": "2026-12-16",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Východoslovenská vodárenská spoločnosť, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Bardejov",
+    "obec": "Snakov",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Snakov",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "513",
+              "516",
+              "540/1",
+              "521"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "3000"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie o oprave chyby v písomnom vyhotovení rozhodnutia (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rekonštrukcia vodovodu",
+    "vodná stavba"
+  ],
+  "rozsah_zasahu": "vodovodné potrubie rozdelené na úseky Snakov 1 – 169 m, Snakov 2 – 127 m, Snakov 3 – 170 m (celková dĺžka 466 m, súčet úsekov)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 58 písm. c)",
+        "§ 61 písm. a)",
+        "§ 71"
+      ]
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 2 ods. 3",
+        "§ 3 ods. 1 písm. e)"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 84 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o územnom plánovaní a stavebnom poriadku (stavebný zákon)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 47 ods. 6",
+        "§ 26"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Bardejov upovedomuje verejnou vyhláškou o oprave zrejmej chyby vo výrokovej časti rozhodnutia OU-BJ-OSZP-2024/000811-005 k vodnej stavbe „Snakov-rekonštrukcia vodovodu“ pre stavebníka Východoslovenská vodárenská spoločnosť, a.s., konkrétne o poradí dĺžok úsekov Snakov 2 (127 m) a Snakov 3 (170 m). Oprava nemení obsah ani zmysel rozhodnutia a týka sa rekonštrukcie vodovodu v katastrálnom území Snakov na pozemkoch CKN a EKN. Dokument neuvádza, že by zásah zasahoval do chráneného územia."
+}

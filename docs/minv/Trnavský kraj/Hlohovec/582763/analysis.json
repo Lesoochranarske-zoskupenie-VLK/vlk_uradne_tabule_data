@@ -1,0 +1,70 @@
+{
+  "cislo_konania_spisu": "OU-HC-OSZP-2026/001472",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "lehota na doručenie potvrdenia záujmu byť účastníkom konania v začatom správnom konaní podľa § 82 ods. 3 zákona o ochrane prírody je 5 pracovných dní od dňa zverejnenia tohto oznamu na http://www.minv.sk/"
+  },
+  "ziadatel_navrhovatel": "Róbert Ešmír, 920 65 Sasinkovo 207",
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Hlohovec",
+    "obec": "Sasinkovo",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Sasinkovo",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1558",
+              "1559"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub náletových drevín a krovín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "1. stupeň ochrany"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 12",
+        "§ 47 ods. 3",
+        "§ 64 ods. 1 písm. d)",
+        "§ 68 písm. c)",
+        "§ 82 ods. 3",
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Hlohovec oznámil začatie správneho konania o vydanie súhlasu na výrub náletových drevín a krovín na pozemkoch C KN parc. č. 1558 a 1559 v k. ú. Sasinkovo, na žiadosť Róberta Ešmíra. Pozemky sú mimo zastavaného územia obce a podliehajú prvému stupňu ochrany podľa § 12 zákona o ochrane prírody; účel výrubu je vyčistenie pozemku pre výstavbu novej IBV. Rozsah výrubu nie je v dokumente kvantifikovaný a potvrdenie záujmu byť účastníkom je možné doručiť do 5 pracovných dní od zverejnenia oznamu."
+}

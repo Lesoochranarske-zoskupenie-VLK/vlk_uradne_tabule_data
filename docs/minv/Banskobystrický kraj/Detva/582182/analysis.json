@@ -1,0 +1,45 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-14",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 15 dní od zverejnenia oznámenia v centrálnom informačnom systéme, resp. do 15 dní od zverejnenia oznámenia dotknutou obcou podľa §6 ods. 5 zákona o posudzovaní"
+  },
+  "ziadatel_navrhovatel": "Obec Dúbravy",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Detva",
+    "obec": "Dúbravy",
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o strategickom dokumente",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia-sea/informacny-system",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "24/2006 Z.z.",
+      "paragrafy": [
+        "§6 ods. 2",
+        "§6 ods. 5",
+        "§63"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Detva, odbor starostlivosti o životné prostredie, oznamuje verejnosti Oznámenie o strategickom dokumente „Územný plán obce Dúbravy“ podľa zákona o posudzovaní vplyvov na životné prostredie. Stanoviská verejnosti je možné predkladať do 15 dní od zverejnenia oznámenia a konzultácie k dokumentu počas celého procesu posudzovania po dohodnutom termíne. Dokument sa netýka konkrétnej ťažby, výrubu ani iného zásahu do prírody a v texte nie je uvedené žiadne chránené územie."
+}

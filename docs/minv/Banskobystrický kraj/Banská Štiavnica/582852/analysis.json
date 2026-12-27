@@ -1,0 +1,86 @@
+{
+  "cislo_konania_spisu": "OU-BS-OSZP-2026/001954-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Slovenská správa ciest",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Banská Štiavnica",
+    "obec": "Banská Belá",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Banská Belá",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "6266/1",
+              "6266/9"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Banská Štiavnica",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "1/51 Banská Belá sanácia zosuvu",
+    "nazov_lokality_norm": "Banská Belá"
+  },
+  "typ_dokumentu": "Zverejnenie informácie o začatí konania (oznámenie o výrube drevín v cestnom telese)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "dodatočný výrub dreviny (orech)",
+    "odstránenie priľahlého porastu"
+  ],
+  "rozsah_zasahu": "1 drevina (orech) a priľahlý porast v dĺžke cca 6 m",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 47 ods. 8"
+      ]
+    },
+    {
+      "nazov": "Cestný zákon (o pozemných komunikáciách)",
+      "cislo": "135/1961 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Slovenská správa ciest oznamuje dodatočný výrub jednej dreviny (orech) a odstránenie priľahlého porastu v dĺžke cca 6 m v cestnom telese cesty I/51 v Banskej Belej v rámci stavby sanácie zosuvu, na pozemkoch parc. CKN 6266/1 a 6266/9. Ide o doplnenie k predchádzajúcemu oznámeniu (47 drevín, stanovisko zo dňa 19.09.2023). Dokument neuvádza, či ide o chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Banská Belá, okres Banská Štiavnica, Banskobystrický kraj, 966 15, Slovensko",
+          "NATIONALSI": "SKUEV0266",
+          "SITETITLE_": "Skalka"
+        },
+        {
+          "parcel_label": "Banská Belá, okres Banská Štiavnica, Banskobystrický kraj, 966 15, Slovensko",
+          "NATIONALSI": "SKUEV0265",
+          "SITETITLE_": "Suť"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

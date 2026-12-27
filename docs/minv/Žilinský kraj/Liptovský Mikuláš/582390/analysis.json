@@ -1,0 +1,54 @@
+{
+  "cislo_konania_spisu": "OU-LM-OSZP-2026/018933",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-16",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "v lehote do 5 pracovných dní od zverejnenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "fyzická osoba (meno nie je v dokumente uvedené)",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Liptovský Mikuláš",
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub dreviny"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 3",
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18 ods. 2",
+        "§ 19 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Liptovský Mikuláš začal 16.12.2026 správne konanie č. OU-LM-OSZP-2026/018933 o vydanie súhlasu podľa § 47 ods. 3 zákona o ochrane prírody pre fyzickú osobu, pravdepodobne na výrub dreviny. Rozsah zásahu a miesto realizácie (obec, katastrálne územie, parcely) nie sú v dokumente uvedené. Dokument neuvádza, či sa zásah týka chráneného územia, a verejnosť sa môže do konania prihlásiť v lehote 5 pracovných dní od zverejnenia."
+}

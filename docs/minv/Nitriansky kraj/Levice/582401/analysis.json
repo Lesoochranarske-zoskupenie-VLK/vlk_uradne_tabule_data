@@ -1,0 +1,73 @@
+{
+  "cislo_konania_spisu": "OU-LV-OSZP-2026/028608",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-16",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "5 pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": null,
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Levice",
+    "obec": "Tlmače",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Tlmače",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Informácia o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 82 ods. 3",
+        "§ 82 ods. 6",
+        "§ 47 ods. 3",
+        "§ 2 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 15a"
+      ]
+    },
+    {
+      "nazov": "Občiansky zákonník",
+      "cislo": null,
+      "paragrafy": [
+        "§ 20h"
+      ]
+    },
+    {
+      "nazov": "Zákon o združovaní občanov",
+      "cislo": "83/1990 Zb.",
+      "paragrafy": [
+        "§ 6 ods. 2 písm. c)"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Levice začal správne konanie o žiadosti o súhlas na výrub drevín rastúcich mimo zastavaného územia obce v k.ú. Tlmače. Rozsah výrubu ani žiadateľ nie sú v dokumente uvedené. Dokument neuvádza, či sa zásah týka chráneného územia."
+}

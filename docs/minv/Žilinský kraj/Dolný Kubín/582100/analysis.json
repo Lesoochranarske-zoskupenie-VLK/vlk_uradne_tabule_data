@@ -1,0 +1,100 @@
+{
+  "cislo_konania_spisu": "OU-DK-OSZP-2026/009556-004",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-11",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Účastníci konania môžu svoje námietky a pripomienky uplatniť najneskôr do 7 pracovných dní odo dňa doručenia oznámenia, inak k nim nebude prihliadnuté."
+  },
+  "ziadatel_navrhovatel": "J&J investment, s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Dolný Kubín",
+    "obec": "Dolný Kubín",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Veľký Bysterec",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "784/530",
+              "784/16",
+              "784/577",
+              "784/40"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": "Rekreačné chaty – Máčkovo II",
+    "nazov_lokality_norm": "Máčkovo II"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania o zmene stavby pred jej dokončením verejnou vyhláškou",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "splašková kanalizácia",
+    "čerpacia stanica odpadových vôd",
+    "elektrická prípojka NN",
+    "úprava trasy stoky",
+    "výtlak"
+  ],
+  "rozsah_zasahu": "stoky 716 m (DN 315) + 12 m (DN 160); 35 prípojok v celkovej dĺžke 289 m; výtlak 169 m; elektrická prípojka (prívod z ER do RS1) cca 150 m",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "26 ods. 1",
+        "61 písm. c)",
+        "73 ods. 5, 6"
+      ]
+    },
+    {
+      "nazov": "Zákon o územnom plánovaní a stavebnom poriadku (stavebný zákon)",
+      "cislo": "50/4976 Zb.",
+      "paragrafy": [
+        "66",
+        "68"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "84 ods. 5, 8",
+        "61 ods. 2",
+        "61 ods. 4",
+        "120"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "5"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "18",
+        "26",
+        "33 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Oznámenie o začatí konania o povolení zmeny stavby „Rekreačné chaty – Máčkovo II“ pred dokončením, ktorá sa týka úpravy trasy splaškovej kanalizácie, umiestnenia čerpacej stanice odpadových vôd a elektrickej prípojky NN na pozemkoch v k. ú. Veľký Bysterec mimo zastavaného územia mesta Dolný Kubín. Zmena predĺži stoky na 716 m, prípojky na 35 ks v dĺžke 289 m a výtlak na 169 m. Dokument neuvádza, či územie zasahuje do chráneného územia."
+}

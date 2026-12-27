@@ -171,3 +171,71 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:14:16] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582575'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582575/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§16a' zákona 'vodného zákona              Na Okresný úrad Nitra, odbor starostlivosti o životné prostredie, oddelenie štátnej správy vôd  a vybraných zložiek životn'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16 ods. 6  písm. b)' zákona '364/2004 Z.z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch  v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 1 ods. 1 písm. b)' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých  zákonov v znení neskorších predpisov a ustanoveni'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 4 ods. 1' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých  zákonov v znení neskorších predpisov a ustanoveni'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 1 písm. e)' zákona '180/2013 Z. z.  o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších  predpisov, orgán štátnej vodnej sprá'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 58 písm. b)' zákona 'vodného zákona a v súlade  s ustanovením'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 60 ods. 1 písm. i)' zákona 'vodného zákona  na základe údajov z predložených dokladov  a súhlasného stanoviska SVP pre navrhovanú činnosť podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a ods. 1' zákona 'vydáva toto    záväzné stanovisko:      Z predloženej žiadosti a podkladov vyplýva, že navrhovanou činnosťou nedôjde k nesplneniu  environmentálnych c'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a ods. 4' zákona 'vydáva toto    záväzné stanovisko:      Z predloženej žiadosti a podkladov vyplýva, že navrhovanou činnosťou nedôjde k nesplneniu  environmentálnych c'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16 ods. 6 písm. b)' zákona 'vodného zákona. Povaha činnosti si  nevyžaduje jej posúdenie odborným stanoviskom poverenej osoby – Výskumným ústavom vodného  hospodárstva, Bratislav'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16 ods. 10' zákona 'vodného zákona.       Odôvodnenie záväzného stanoviska:     Účelom projektu je obstaranie a inštalácia piatich pivotových závlahových zariadení  2. st'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a ods. 4' zákona 'vodného zákona: orgán štátnej vodnej správy môže vydať  záväzné stanovisko aj bez odborného stanoviska poverenej osoby, ak z predloženej žiadosti  a p'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16 ods. 10' zákona 'vodného zákona, žiadateľ je oprávnený podať návrh na začatie konania  o povolení činnosti'.
+No law excerpts found.
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.002276}
+LLM_tokens: {"input": 7960, "output": 2960, "total": 10920, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582575/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582575/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Nitriansky kraj', 'okres': 'Nitra', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Hron', 'nazov_lokality_norm': 'Hron'}
+data: {'kraj': 'Nitriansky kraj', 'okres': 'Nitra', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Hron', 'nazov_lokality_norm': 'Hron'}
+No geometries were found.
+nazov_lokality: Hron
+get_geometry_of_a_geoname nazov_lokality: Hron
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Nitra, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Nitriansky kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Slovensko
+response: <Response [200]>
+normalized: {'lat': 48.3061414, 'lon': 18.076376, 'formatted_address': 'Nitra, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Slovakia
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((18.0007 48.28351, 18.00075 48.28341,...  ...     Nitra, okres Nitra, Nitriansky kraj, Slovensko
+1  POLYGON ((19.75874 48.30925, 19.75912 48.30873...  ...  Nitra nad Ipľom, okres Lučenec, Banskobystrick...
+
+[2 rows x 11 columns]
+geoname_query: Nitra, Slovakia
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((18.0007 48.28351, 18.00075 48.28341,...  ...     Nitra, okres Nitra, Nitriansky kraj, Slovensko
+1  POLYGON ((19.75874 48.30925, 19.75912 48.30873...  ...  Nitra nad Ipľom, okres Lučenec, Banskobystrick...
+
+[2 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582575/gis.geojson...
+Intersections with protected areas...
+Found 14 intersecting parcels with '5st_konsUEV'.
+Found 4 intersecting parcels with 'UEV'.
+Found 5 intersecting parcels with 'MCHU'.
+Found 1 intersecting parcels with 'CHVU'.
+intersections: {'5st_konsUEV': [{'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NAZOV_UEV': 'Zobor', 'KOD_UEV': 'SKUEV0130'}], 'UEV': [{'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NATIONALSI': 'SKUEV0176', 'SITETITLE_': 'Dvorčiansky les'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NATIONALSI': 'SKUEV0130', 'SITETITLE_': 'Zobor'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NATIONALSI': 'SKUEV0879', 'SITETITLE_': 'Lupka'}, {'parcel_label': 'Nitra nad Ipľom, okres Lučenec, Banskobystrický kraj, Slovensko', 'NATIONALSI': 'SKUEV0816', 'SITETITLE_': 'Horný tok Ipľa'}], 'MCHU': [{'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NATIONALSI': '174', 'SITETITLE_': 'PP Nitriansky dolomitový lom'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NATIONALSI': '1378', 'SITETITLE_': 'Nitrianska hradná jaskyňa'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NATIONALSI': '95', 'SITETITLE_': 'PR Lupka'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NATIONALSI': '1155', 'SITETITLE_': 'PP Svoradova jaskyňa'}, {'parcel_label': 'Nitra, okres Nitra, Nitriansky kraj, Slovensko', 'NATIONALSI': '196', 'SITETITLE_': 'NPR Zoborská lesostep'}], 'CHVU': [{'parcel_label': 'Nitra nad Ipľom, okres Lučenec, Banskobystrický kraj, Slovensko', 'NATIONALSI': 'SKCHVU021', 'SITETITLE_': 'Poiplie'}]}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582575/analysis.json...
+
+--- Časy spracovania dokumentu 582575 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  11.61 s
+  gis_processing      :   1.47 s
+  CELKOVÝ ČAS         :  13.08 s
+------------------------------------------
+Dokument 582575 bol úspešne spracovaný.

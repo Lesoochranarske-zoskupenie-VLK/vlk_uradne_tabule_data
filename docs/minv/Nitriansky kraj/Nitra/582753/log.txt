@@ -171,3 +171,82 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:13:59] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582753'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582753/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§16a' zákona 'vodného  zákona              Na Okresný úrad Nitra, odbor starostlivosti o životné prostredie, oddelenie štátnej správy vôd  a vybraných zložiek život'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16 ods. 6 písm. b)' zákona '364/2004 Z.z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení  neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 1 ods. 1 písm. b)' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých  zákonov v znení neskorších predpisov a ustanoveni'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 4 ods. 1' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých  zákonov v znení neskorších predpisov a ustanoveni'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 1 písm. e)' zákona '180/2013 Z. z.  o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších  predpisov, orgán štátnej vodnej sprá'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 58 písm. b)' zákona 'vodného zákona a v súlade  s ustanovením'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 60 ods. 1 písm. i)' zákona 'vodného zákona  na základe údajov z predložených dokladov  a súhlasného stanoviska SVP pre navrhovanú činnosť podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a ods. 1' zákona 'vydáva toto    záväzné stanovisko:      Z predloženej žiadosti a podkladov vyplýva, že navrhovanou činnosťou nedôjde k nesplneniu  environmentálnych c'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a ods. 4' zákona 'vydáva toto    záväzné stanovisko:      Z predloženej žiadosti a podkladov vyplýva, že navrhovanou činnosťou nedôjde k nesplneniu  environmentálnych c'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16 ods. 6 písm. b)' zákona 'vodného zákona. Povaha činnosti si  nevyžaduje jej posúdenie odborným stanoviskom poverenej osoby – Výskumným ústavom vodného  hospodárstva, Bratislav'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16 ods. 10' zákona 'vodného zákona.       Odôvodnenie záväzného stanoviska:   2. strana stanoviska č. OU-NR-OSZP2-2026/065272 zo dňa 22.12.2026      Účelom projektu je re'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a ods. 4' zákona 'vodného zákona: orgán štátnej vodnej správy môže vydať  záväzné stanovisko aj bez odborného stanoviska poverenej osoby, ak z predloženej žiadosti  a p'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16 ods. 10' zákona 'vodného zákona, žiadateľ je oprávnený podať návrh na začatie konania  o povolení činnosti'.
+No law excerpts found.
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0027207}
+LLM_tokens: {"input": 8252, "output": 3791, "total": 12043, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582753/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582753/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Nitriansky kraj', 'okres': 'Nové Zámky', 'obec': 'Bánov', 'katastralne_uzemia': [{'nazov': 'Bánov', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'štrkovisko Bánov', 'nazov_lokality_norm': 'Bánov'}
+data: {'kraj': 'Nitriansky kraj', 'okres': 'Nové Zámky', 'obec': 'Bánov', 'katastralne_uzemia': [{'nazov': 'Bánov', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'štrkovisko Bánov', 'nazov_lokality_norm': 'Bánov'}
+ku_name:Bánov obec:Bánov okres:Nové Zámky kraj:Nitriansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: nitriansky norm_okres: nove zamky norm_obec: banov norm_ku: banov
+_get_nationalCadastralZoningReferences() found_ids: {'800724'}
+nationalCadastralZoningReferences: ['800724']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.25 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+Fallback to OBEC: Bánov
+_get_nationalCadastralZoningReferences() norm_kraj: nitriansky norm_okres: nove zamky norm_obec: banov norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'800724', '800732'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.26 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.25 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Bánov
+get_geometry_of_a_geoname nazov_lokality: Bánov
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Bánov, Slovensko
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((18.13546 48.04081, 18.13645 48.04024...  ...  Bánov, okres Nové Zámky, Nitriansky kraj, 941 ...
+
+[1 rows x 11 columns]
+geoname_query: Bánov, Bánov, Slovensko
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((18.13546 48.04081, 18.13645 48.04024...  ...  Bánov, okres Nové Zámky, Nitriansky kraj, 941 ...
+
+[1 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582753/gis.geojson...
+Intersections with protected areas...
+Found 1 intersecting parcels with 'UEV'.
+Found 1 intersecting parcels with 'MCHU'.
+Found 1 intersecting parcels with 'CHVU'.
+intersections: {'UEV': [{'parcel_label': 'Bánov, okres Nové Zámky, Nitriansky kraj, 941 01, Slovensko', 'NATIONALSI': 'SKUEV0084', 'SITETITLE_': 'Zátoň'}], 'MCHU': [{'parcel_label': 'Bánov, okres Nové Zámky, Nitriansky kraj, 941 01, Slovensko', 'NATIONALSI': '137', 'SITETITLE_': 'PP Potok Chrenovka'}], 'CHVU': [{'parcel_label': 'Bánov, okres Nové Zámky, Nitriansky kraj, 941 01, Slovensko', 'NATIONALSI': 'SKCHVU005', 'SITETITLE_': 'Dolné Považie'}]}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582753/analysis.json...
+
+--- Časy spracovania dokumentu 582753 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  15.33 s
+  gis_processing      :   1.51 s
+  CELKOVÝ ČAS         :  16.84 s
+------------------------------------------
+Dokument 582753 bol úspešne spracovaný.

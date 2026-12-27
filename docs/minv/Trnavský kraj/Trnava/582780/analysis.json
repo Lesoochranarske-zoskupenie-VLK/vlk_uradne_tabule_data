@@ -1,0 +1,98 @@
+{
+  "cislo_konania_spisu": "OU-TT-OSZP2-2026/119195-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "Účastníci konania môžu svoje pripomienky uplatniť písomne na ústnom pojednávaní."
+  },
+  "ziadatel_navrhovatel": null,
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Dunajská Streda",
+    "obec": "Zlaté Klasy",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Rastice",
+        "parcely": [
+          {
+            "typ": null,
+            "cisla": [
+              "208/1",
+              "1208/2",
+              "1208/3",
+              "1207/1",
+              "1209/1",
+              "1209/3",
+              "835/5",
+              "1207/14",
+              "1210",
+              "1211/2",
+              "1207/13"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "DS (025)/Zlaté Klasy – skládka PO a TKO SK/EZ/DS/206",
+    "nazov_lokality_norm": "Zlaté Klasy"
+  },
+  "typ_dokumentu": "Pozvánka na ústne pojednávanie spojené s miestnou ohliadkou (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "ukončenie realizácie plánu prác podľa § 9 zákona o EZ"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 4 ods. 1"
+      ]
+    },
+    {
+      "nazov": "zákon o niektorých opatreniach na úseku environmentálnej záťaže",
+      "cislo": "409/2011 Z. z.",
+      "paragrafy": [
+        "§ 9",
+        "§ 12",
+        "§ 14 ods. 11"
+      ]
+    },
+    {
+      "nazov": "zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 21",
+        "§ 26",
+        "§ 38",
+        "§ 45 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Trnava, odbor starostlivosti o životné prostredie, zvoláva verejnou vyhláškou ústne pojednávanie spojené s miestnou ohliadkou na 21.1.2027 o 09:30 hod. v Obecnom úrade Zlaté Klasy vo veci ukončenia realizácie plánu prác pre environmentálnu záťaž skládky PO a TKO SK/EZ/DS/206. Dokument sa týka katastrálneho územia Rastice (obec Zlaté Klasy, okres Dunajská Streda) a v texte nie je uvedené, či zasahuje chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Zlaté Klasy, okres Dunajská Streda, Trnavský kraj, 930 39, Slovensko",
+          "NATIONALSI": "SKUEV0822",
+          "SITETITLE_": "Malý Dunaj"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

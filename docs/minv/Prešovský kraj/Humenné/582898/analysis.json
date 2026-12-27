@@ -1,0 +1,75 @@
+{
+  "cislo_konania_spisu": "OU-HE-OSZP-2026/013023",
+  "cislo_rozhodnutia": "OU-HE-OSZP-2026/013023-022",
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "ANDRITZ Slovakia s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Humenné",
+    "obec": "Humenné",
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Chemlonská 1, Humenné",
+    "nazov_lokality_norm": "Chemlonská, Humenné"
+  },
+  "typ_dokumentu": "Rozhodnutie o prerušení zisťovacieho konania",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "obnova existujúceho objektu",
+    "prístavba k halám",
+    "premiestnenie existujúcich technológií do haly č. 428",
+    "balotinovanie"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 4 ods. 1",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov",
+      "cislo": "180/2013 Z.z.",
+      "paragrafy": [
+        "§ 3 ods. 1 písm. e)"
+      ]
+    },
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov (zákon EIA)",
+      "cislo": "24/2006 Z.z.",
+      "paragrafy": [
+        "§ 3 písm. l)",
+        "§ 20 ods. 1",
+        "§ 29 ods. 3",
+        "§ 29 ods. 5",
+        "§ 29 ods. 17",
+        "§ 30 ods. 9 písm. b)",
+        "§ 56 písm. b)",
+        "príloha č. 10"
+      ]
+    },
+    {
+      "nazov": "Zákon, ktorým sa mení a dopĺňa zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "350/2024 Z.z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Humenné prerušil zisťovacie konanie na 90 dní k zmene navrhovanej činnosti „ANDRITZ Slovakia s.r.o. Humenné – Obnova existujúceho objektu a prístavby k halám“ na adrese Chemlonská 1 v Humennom. Dôvodom je doplnenie odborných podkladov k emisiám z balotinovania, hluku pri premiestnení technológií a vyhodnoteniu kritérií podľa prílohy č. 10 zákona EIA po odvolacom rozhodnutí. Dokument neuvádza žiadne chránené územie ani zásah do prírody."
+}

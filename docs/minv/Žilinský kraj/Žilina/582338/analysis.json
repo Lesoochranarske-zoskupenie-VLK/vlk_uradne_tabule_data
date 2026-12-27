@@ -1,0 +1,122 @@
+{
+  "cislo_konania_spisu": "OU-ZA-OSZP3-2026/004540",
+  "cislo_rozhodnutia": "OU-ZA-OSZP3-2026/004540-025",
+  "datum_dokumentu": "2026-12-11",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "SEVAK a.s., Bôrická cesta 1960, Žilina",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Žilina",
+    "obec": "Dlhé Pole, Svederník, Divina",
+    "katastralne_uzemia": [
+      {
+        "nazov": null,
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1283/3",
+              "15/12",
+              "1177/7",
+              "1871/2",
+              "220/12",
+              "220/10",
+              "153/2",
+              "3371/26",
+              "3371/27",
+              "3371/1",
+              "3355/3",
+              "3477/12",
+              "3538/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie o oprave chyby v písaní vo vydanom stavebnom rozhodnutí (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE",
+    "VYSTAVBA_V_PRIRODE"
+  ],
+  "typ_zasahu": [
+    "odkanalizovanie",
+    "kanalizácia",
+    "výtlak kanalizácie",
+    "vodná stavba",
+    "dočasná úprava vozovky"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 2",
+        "§ 4"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61 písm. c)",
+        "§ 73 ods. 9"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 84",
+        "§ 80 ods. 4",
+        "§ 82 ods. 6"
+      ]
+    },
+    {
+      "nazov": "zákon o územnom plánovaní a stavebnom poriadku (stavebný zákon)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 47 ods. 6",
+        "§ 3 ods. 6",
+        "§ 26 ods. 2"
+      ]
+    },
+    {
+      "nazov": "zákon o dôveryhodných službách",
+      "cislo": "272/2016 Z. z.",
+      "paragrafy": [
+        "§ 9 ods. 2 písm. a)"
+      ]
+    }
+  ],
+  "zhrnutie": "Verejná vyhláška Okresného úradu Žilina opravuje zrejmú chybu v písaní v stavebnom povolení na vodnú stavbu „Odkanalizovanie obcí Dlhé Pole, Svederník, Divina“ pre SEVAK a.s. (spis OU-ZA-OSZP3-2026/004540-025 zo dňa 10.11.2026). Oprava sa týka názvov stavebných objektov, čísel parciel KN-C, dátumu predĺženia územného rozhodnutia a stanoviska obce, pričom samotný zásah (kanalizácia a výtlaky) sa nemení. Dokument nespomína chránené územie ani konkrétny rozsah zásahu."
+}

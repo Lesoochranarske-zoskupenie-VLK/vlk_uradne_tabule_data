@@ -1,0 +1,63 @@
+{
+  "cislo_konania_spisu": "OU-MI-OSZP-2026/025303",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-21",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 5 pracovných dní od zverejnenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "Husnaj Marek (podiel 1/2) a Škultéty Tomáš (podiel 1/2)",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Michalovce",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Vinné",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2459/13",
+              "2526/6"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Informácia o začatí správneho konania (žiadosť o súhlas na výrub drevín)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub 4 ks drevín",
+    "výrub divých ovocných stromov"
+  ],
+  "rozsah_zasahu": "4 ks divých ovocných stromov (obvody kmeňa 131 cm, 118 cm, 143 cm a 76 cm)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": null,
+  "dotknute_zivocichy_rastliny": [
+    "divé ovocné dreviny"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "82",
+        "82 ods. 3",
+        "82 ods. 7"
+      ]
+    }
+  ],
+  "zhrnutie": "Žiadatelia Marek Husnaj a Tomáš Škultéty žiadajú o súhlas na výrub 4 ks divých ovocných stromov rastúcich na parcelách C-KN 2459/13 a 2526/6 v k. ú. Vinné, odôvodnené zhoršeným stavom drevín a rizikom poškodenia okolia. Dokument je oznámením o začatí konania, v ktorom sa záujemcovia z radov združení na ochranu prírody môžu prihlásiť do 5 pracovných dní od zverejnenia. Z textu nie je zrejmé, či sa výrub týka chráneného územia."
+}

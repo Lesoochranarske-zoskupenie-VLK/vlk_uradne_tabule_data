@@ -1,0 +1,263 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-18",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "v lehote 5 pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": "Správa Národného parku Muránska planina",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Brezno",
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": "JPRL č. 257/a/1 na lesnom celku Závadka nad Hronom",
+    "nazov_lokality_norm": "Závadka nad Hronom"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "asanačná ťažba"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "Národný park"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 19 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Správa Národného parku Muránska planina ohlásila asanačnú ťažbu zo dňa 21.10.2026 v JPRL č. 257/a/1 na lesnom celku Závadka nad Hronom v okrese Brezno, na základe čoho Okresný úrad Brezno začal správne konanie. Informácia bola zverejnená 18.12.2026 s lehotou na potvrdenie účasti 5 pracovných dní; rozsah ťažby nie je v dokumente uvedený. Dokument sa týka územia Národného parku Muránska planina.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NAZOV_UEV": "Muránska planina",
+          "KOD_UEV": "SKUEV0225"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NATIONALSI": "SKUEV0225",
+          "SITETITLE_": "Muránska planina"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NATIONALSI": "SKUEV0303",
+          "SITETITLE_": "Alúvium Hrona"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NATIONALSI": "SKUEV4074",
+          "SITETITLE_": "Lúky pod Pribylinkou"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NATIONALSI": "SKUEV4083",
+          "SITETITLE_": "Pod úbočou"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NATIONALSI": "SKUEV4077",
+          "SITETITLE_": "Lúky pod Volchovom"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NATIONALSI": "SKUEV0310",
+          "SITETITLE_": "Kráľovohoľské Tatry"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NATIONALSI": "SKCHVU017",
+          "SITETITLE_": "Muránska planina - Stolica"
+        },
+        {
+          "parcel_label": "Závadka nad Hronom, okres Brezno, Banskobystrický kraj, 976 67, Slovensko",
+          "NATIONALSI": "SKCHVU018",
+          "SITETITLE_": "Nízke Tatry"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

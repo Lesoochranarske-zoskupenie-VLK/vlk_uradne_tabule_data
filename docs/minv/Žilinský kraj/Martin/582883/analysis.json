@@ -1,0 +1,68 @@
+{
+  "cislo_konania_spisu": "OU-MT-OSZP-2026/025370",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-23",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Možnosť prihlásenia sa do konania je ukončená termínom zverejňovania (4. 1. 2027). Po tomto termíne nie je možné sa do konania prihlásiť."
+  },
+  "ziadatel_navrhovatel": "Miroslav R. a spol.",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Martin",
+    "obec": "Vrútky",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Vrútky",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3235/224",
+              "3235/225",
+              "3235/226",
+              "3535/236-240"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 3",
+        "§ 82 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 15a"
+      ]
+    }
+  ],
+  "zhrnutie": "Žiadateľ Miroslav R. a spol. žiada o rozhodnutie podľa § 47 ods. 3 zákona o ochrane prírody a krajiny na výrub drevín na pozemkoch parc. č. KN C 3235/224, 3235/225, 3235/226 a 3535/236-240 v k. ú. Vrútky. Rozsah výrubu nie je v dokumente uvedený a dokument neuvádza, či ide o chránené územie. Možnosť prihlásenia sa do konania trvá do 4. 1. 2027."
+}

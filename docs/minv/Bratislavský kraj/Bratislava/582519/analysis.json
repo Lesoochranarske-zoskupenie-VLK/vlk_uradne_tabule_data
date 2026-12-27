@@ -1,0 +1,75 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/444053/MAA",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-17",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "v lehote nie dlhšej ako 5 pracovných dní od zverejnenia upovedomenia o podaní žiadosti na elektronickom sídle správneho orgánu (tabuľka: Lehota na potvrdenie záujmu byť účastníkom v konaní: 5 pracovných dní)"
+  },
+  "ziadatel_navrhovatel": null,
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Dúbravka",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2406/31",
+              "2406/32",
+              "2406/33",
+              "2406/74",
+              "2406/76",
+              "2406/78",
+              "2411/28",
+              "2411/80"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "3286/102"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí správneho konania (obnovené konanie vo veci výrubu drevín)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín",
+    "výrub stromov"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 2 ods. 1",
+        "§ 47 ods. 3",
+        "§ 82 ods. 3",
+        "§ 82 ods. 6",
+        "§ 82 ods. 7"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Bratislava oznámil začatie obnoveného správneho konania vo veci výrubu drevín podľa § 47 ods. 3 zákona č. 543/2002 Z. z., pôvodné rozhodnutie o výrube z 16.12.2024 bolo obnovené po nadobudnutí právoplatnosti nového rozhodnutia z 25.11.2026. Výrub sa týka parciel C KN č. 2406/31, /32, /33, /74, /76, /78, 2411/28, /80 a E KN č. 3286/102 v katastrálnom území Dúbravka, počet stromov nie je v dokumente uvedený. Dokument neuvádza, či ide o chránené územie."
+}

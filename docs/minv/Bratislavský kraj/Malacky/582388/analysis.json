@@ -1,0 +1,158 @@
+{
+  "cislo_konania_spisu": "OU-MA-OSZP-2026/038051-005",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-15",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Ing. Karel Baják a Ing. Jarmila Bajáková (spolu s ďalšími stavebníkmi; v zastúpení: Skvelé domy s.r.o.)",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Malacky",
+    "obec": "Stupava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Stupava",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "835/19",
+              "835/23",
+              "324/11",
+              "324/20",
+              "324/21",
+              "895/2"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "895"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Mást",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "835/19",
+              "835/23",
+              "324/11",
+              "324/20",
+              "324/21",
+              "895/2"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "895"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "ul. Mariánska",
+    "nazov_lokality_norm": "Mariánska, Stupava"
+  },
+  "typ_dokumentu": "Rozhodnutie o stavebnom zámere – povolenie na uskutočnenie vodnej stavby",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "kanalizačná prípojka",
+    "tlaková kanalizácia",
+    "HDPE potrubie DN 50 a DN 40",
+    "merná šachta",
+    "ukľudňujúca šachta DN 1000"
+  ],
+  "rozsah_zasahu": "Vetva K1 HDPE DN 50 – 201,0 m; vetva K2 HDPE DN 40 – 113,5 m",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 61",
+        "§ 26 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z.z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 60",
+        "§ 60 ods. 1 písm. h)",
+        "§ 18 ods. 2",
+        "§ 26 ods. 2",
+        "§ 27 ods. 2",
+        "§ 30 ods. 3 písm. a)",
+        "§ 30 ods. 3 písm. b)",
+        "§ 41",
+        "§ 42 ods. 1",
+        "§ 42 ods. 2",
+        "§ 42 ods. 3",
+        "§ 21",
+        "§ 32 ods. 1",
+        "§ 32 ods. 2 písm. b)",
+        "§ 32 ods. 2 písm. g)",
+        "§ 44 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Vyhláška o štruktúre a prevádzke informačného systému územného plánovania a výstavby, o obsahu podaní a obsahu a rozsahu dokumentácie stavby",
+      "cislo": "60/2025 Z. z.",
+      "paragrafy": [
+        "§ 14"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 46",
+        "§ 47"
+      ]
+    },
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška MPSVaR SR o bezpečnosti a ochrane zdravia pri práci s technickými zariadeniami",
+      "cislo": "508/2009 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": null,
+      "paragrafy": [
+        "§ 79",
+        "§ 80"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Malacky vydal rozhodnutie o povolení vodnej stavby – areálovej tlakovej splaškovej kanalizačnej prípojky (vetva K1 201,0 m, vetva K2 113,5 m) pre súbor rodinných domov Mariánska v Stupave na pozemkoch v k. ú. Stupava a Mást. Dokument sa netýka výrubu ani ťažby a neuvádza žiadne chránené územie ani chránené druhy."
+}

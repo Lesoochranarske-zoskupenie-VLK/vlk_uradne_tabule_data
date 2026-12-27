@@ -1,7 +1,12 @@
 [
   {
-    "date": "2026-11-10 22:42:04",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 579876 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=579876): Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/579876/orig.bin"
+    "date": "2026-12-27 19:38:30",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['17085', '11695', '11696/1', '17086', '12068', '12070/2', '12064', '12065', '12045/3', '12045/1', '12034', '12035', '17061', '12023/2']}' v KU 'Terchová' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:38:32",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
   }
 ]

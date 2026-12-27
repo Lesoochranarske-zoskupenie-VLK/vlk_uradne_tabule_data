@@ -1,0 +1,101 @@
+{
+  "cislo_konania_spisu": "OU-KS-OSZP-2026/018575-010",
+  "cislo_rozhodnutia": "OU-KS-OSZP-2026/018575-0071574/2026",
+  "datum_dokumentu": "2026-12-21",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu sa možno odvolať do 15 dní odo dňa oznámenia tohto rozhodnutia"
+  },
+  "ziadatel_navrhovatel": "Slovenské Štrkopiesky, s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Košice-okolie",
+    "obec": "Peder",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Peder",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "324",
+              "326/1",
+              "325/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": "Pederské Dlhé",
+    "nazov_lokality_norm": "Pederské Dlhé"
+  },
+  "typ_dokumentu": "Rozhodnutie o povolení na odkrytie hladiny podzemných vôd a osobitné užívanie vôd",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "odkrytie hladiny podzemných vôd v dôsledku ťažby štrkopieskov",
+    "ťažba štrkopieskov (vodná ťažba)",
+    "skrývkové práce",
+    "osobitné užívanie vôd (odber podzemných vôd pri úprave štrkopieskov)",
+    "sedimentačné pole",
+    "technická rekultivácia"
+  ],
+  "rozsah_zasahu": "Celková plocha ťažby 34,47 ha (z toho vodná plocha 26,13 ha), využiteľné zásoby cca 3 800 000 m3, spracovanie 200 000 t suroviny ročne, odber podzemnej vody Q = 50 l/s, skrývka humusu 60 928 m3 a ostatnej skrývky 124 465 m3",
+  "typ_uzemia": [],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "živočíchy viazané na vodné prostredie vzniknutej vodnej plochy"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 23 ods. 1 písm. d)",
+        "§ 21 ods. 1 písm. i)",
+        "§ 21 ods. 4 písm. c)",
+        "§ 73",
+        "§ 73 ods. 5",
+        "§ 61 písm. a)",
+        "§ 39 ods. 4 písm. a)",
+        "§ 16a ods. 1",
+        "§ 20 ods. 5",
+        "§ 3 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 38 ods. 2",
+        "§ 38 ods. 4"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 46",
+        "§ 53"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Košice-okolie povolil spoločnosti Slovenské Štrkopiesky, s.r.o. odkrytie hladiny podzemných vôd pri ťažbe štrkopieskov na parcelách KN-C 324, 326/1 a 325/1 v k. ú. Peder a osobitné užívanie podzemných vôd (Q = 50 l/s) na dobu 6 rokov. Ťažba sa plánuje na ploche 34,47 ha v extraviláne cca 950 m severozápadne od obce Peder (Pederské Dlhé) s ročným spracovaním 200 000 t suroviny. Dokument neuvádza zásah do chráneného územia, len konštatuje absenciu vodárenských zdrojov a chránených vodohospodárskych oblastí v lokalite."
+}

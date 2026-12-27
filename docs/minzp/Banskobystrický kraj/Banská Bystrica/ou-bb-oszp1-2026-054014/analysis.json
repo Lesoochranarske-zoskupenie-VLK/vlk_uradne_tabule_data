@@ -1,0 +1,62 @@
+{
+  "cislo_konania_spisu": "OU-BB-OSZP1-2026/054014",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do piatich pracovných dní od zverejnenia tejto informácie"
+  },
+  "ziadatel_navrhovatel": "Lesy SR, š. p., OZ Poľana",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Banská Bystrica",
+    "obec": "Selce",
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Lesná cesta Selce – Píla",
+    "nazov_lokality_norm": "Selce – Píla"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania o vydanie súhlasu podľa § 6 ods. 5 zákona (v hlavičke označené ako Súhlas)",
+  "kategorie_vlk": [
+    "VYSTAVBA_V_PRIRODE",
+    "INE"
+  ],
+  "typ_zasahu": [
+    "rekonštrukcia lesnej cesty",
+    "zmena stavu mokrade"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": null,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 6 ods. 5",
+        "§ 82 ods. 2",
+        "§ 82 ods. 6",
+        "§ 2 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 19",
+        "§ 15a"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Banská Bystrica začal konanie o vydanie súhlasu na zmenu stavu mokrade pre Lesy SR, š. p., OZ Poľana v súvislosti s rekonštrukciou lesnej cesty Selce – Píla. Dokument je oznámením o začatí konania, v ktorom sa združenia na ochranu prírody môžu prihlásiť ako zúčastnené osoby do piatich pracovných dní od zverejnenia. Dokument neuvádza rozsah zásahu ani katastrálne územia a nie je z neho zrejmé, či zasahuje chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

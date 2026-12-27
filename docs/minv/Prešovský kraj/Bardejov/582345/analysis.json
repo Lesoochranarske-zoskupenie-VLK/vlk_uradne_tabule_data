@@ -1,0 +1,97 @@
+{
+  "cislo_konania_spisu": "OU-BJ-OSZP-2026/004338-014",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-10",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "do 8 dní odo dňa doručenia tohto listu"
+  },
+  "ziadatel_navrhovatel": "Východoslovenská vodárenská spoločnosť, a.s., Komenského 50, 042 48 Košice, IČO: 36570460",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Bardejov",
+    "obec": "Raslavice",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Nižné Raslavice",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "813/1",
+              "825",
+              "619/1",
+              "619/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Raslavice, ul. Sekčovská",
+    "nazov_lokality_norm": "Sekčovská, Raslavice"
+  },
+  "typ_dokumentu": "Oboznámenie s podkladom pre vydanie rozhodnutia (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rekonštrukcia vodovodného potrubia",
+    "vodná stavba - stavebný zámer"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Vodný zákon (zákon o vodách)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 58 písm. c)",
+        "§ 61 písm. a)",
+        "§ 71",
+        "§ 61 písm. c)",
+        "§ 26",
+        "§ 26 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 2 ods. 3",
+        "§ 3 ods. 1 písm. e)"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 50"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 33 ods. 2",
+        "§ 26"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Bardejov oznamuje verejnou vyhláškou podklad pre vydanie rozhodnutia o stavebnom zámere vodnej stavby „Raslavice, ul. Sekčovská - rekonštrukcia vodovodného potrubia“, ktorú navrhuje Východoslovenská vodárenská spoločnosť, a.s. Zásah sa týka rekonštrukcie vodovodného potrubia na pozemkoch v katastrálnom území Nižné Raslavice v intraviláne obce Raslavice. Dokument neuvádza, či zasahuje chránené územie, ani rozsah zásahu."
+}

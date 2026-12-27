@@ -1,0 +1,80 @@
+{
+  "cislo_konania_spisu": "OU-KN-OSZP-2026/023177-003",
+  "cislo_rozhodnutia": "OU-KN-OSZP-2026/023177-0063115/2026",
+  "datum_dokumentu": "2026-12-10",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "v lehote do 15 dní odo dňa jeho doručenia (odvolanie)"
+  },
+  "ziadatel_navrhovatel": "Obec Zemianska Olča, Hlavná 26, 946 14 Zemianska Olča (IČO 00306720), zastúpená starostom obce Ivanom Válekom",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Komárno",
+    "obec": "Zemianska Olča",
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Rozhodnutie o predĺžení stavebného povolenia a verejná vyhláška",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "vodná stavba – kanalizácia a ČOV",
+    "predĺženie platnosti povolenia na uskutočnenie vodnej stavby"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 61 písm. a)",
+        "§ 73 ods. 4"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 67",
+        "§ 69",
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok (správny zákon)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 53",
+        "§ 54",
+        "§ 3 ods. 6",
+        "§ 26 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z.z.",
+      "paragrafy": [
+        "§ 4"
+      ]
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z.z.",
+      "paragrafy": [
+        "§ 177"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Komárno rozhodol o predĺžení platnosti stavebného povolenia na vodnú stavbu „Kanalizácia a ČOV Zemianska Olča“ pre obec Zemianska Olča. Ide o administratívne predĺženie platnosti povolenia z roku 2016 bez nových zásahov v rozsahu stavby, pričom dokument neuvádza konkrétne pozemky ani rozsah. Dokument neobsahuje informáciu o zasahovaní chránených území."
+}

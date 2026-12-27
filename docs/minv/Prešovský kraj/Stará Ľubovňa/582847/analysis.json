@@ -1,0 +1,60 @@
+{
+  "cislo_konania_spisu": "OU-SL-OSZP-2026/013699",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": "2026-12-23",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "5 pracovných dní"
+  },
+  "ziadatel_navrhovatel": "Miestna organizácia SRZ Stará Ľubovňa",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Stará Ľubovňa",
+    "obec": "Stará Ľubovňa",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Stará Ľubovňa",
+        "parcely": [
+          {
+            "typ": "E",
+            "cisla": [
+              "5012"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí správneho konania (upovedomenie podľa § 82 ods. 7 zákona č. 543/2002 Z. z.)",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INE"
+  ],
+  "typ_zasahu": [
+    "výrub drevín",
+    "vybudovanie štrkoviska"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 47 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Miestna organizácia SRZ Stará Ľubovňa žiada o súhlas na výrub drevín na pozemku KN-E parc. č. 5012 (ostatná plocha) v k. ú. Stará Ľubovňa na účely vybudovania štrkoviska pre športový rybolov a chov rýb. Rozsah výrubu nie je v dokumente uvedený a dokument neuvádza, či ide o chránené územie. Účasť v konaní je možná po potvrdení záujmu do 5 pracovných dní od zverejnenia."
+}

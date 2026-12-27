@@ -1,0 +1,112 @@
+{
+  "cislo_konania_spisu": "OU-ZA-OSZP3-2026/098722-005",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-08",
+  "datum_zverejnenia": "2026-12-15",
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu je možno podať podľa § 54 zákona č. 71/1967 Zb. odvolanie v lehote 15 dní odo dňa oznámenia rozhodnutia"
+  },
+  "ziadatel_navrhovatel": "Združenie IBV Budatín-Machov",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Žilina",
+    "obec": "Žilina",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Budatín",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "610/3",
+              "1000/13",
+              "611/3",
+              "612/22",
+              "612/8"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "ul. Slovenských dobrovoľníkov",
+    "nazov_lokality_norm": "Slovenských dobrovoľníkov, Žilina"
+  },
+  "typ_dokumentu": "Rozhodnutie – povolenie zmeny stavby pred dokončením (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rozšírenie verejnej kanalizácie",
+    "pripojenie na verejnú kanalizáciu",
+    "zmena termínu dokončenia stavby"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 2",
+        "§ 4"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 120",
+        "§ 68 ods. 1",
+        "§ 68 ods. 2",
+        "§ 66"
+      ]
+    },
+    {
+      "nazov": "vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61 písm. c)",
+        "§ 26"
+      ]
+    },
+    {
+      "nazov": "zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 33 ods. 2",
+        "§ 54"
+      ]
+    },
+    {
+      "nazov": "správny poriadok",
+      "cislo": null,
+      "paragrafy": [
+        "§ 3 ods. 6",
+        "§ 26 ods. 2"
+      ]
+    },
+    {
+      "nazov": "zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": [
+        "Položka 60a písm. i) Sadzobníka správnych poplatkov"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Žilina povolil zmenu nedokončenej stavby Obytný súbor IBV Budatín (5 RD) zahŕňajúcej rozšírenie verejnej kanalizácie a pripojenie na verejnú kanalizáciu na ul. Slovenských dobrovoľníkov v Žiline, k.ú. Budatín. Termín dokončenia stavby sa predlžuje do 31. 12. 2028. Dokument nespomína žiadne chránené územie."
+}

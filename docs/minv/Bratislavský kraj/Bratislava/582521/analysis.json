@@ -1,0 +1,66 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/313784/MAA",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-17",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Potvrdenie záujmu byť zúčastnenou osobou je možné oznámiť v lehote nie dlhšej ako 5 pracovných dní od zverejnenia upovedomenia o podaní žiadosti na elektronickom sídle správneho orgánu. Lehota začína plynúť dňom nasledujúcim po dni, kedy bola informácia zverejnená."
+  },
+  "ziadatel_navrhovatel": null,
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Dúbravka",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2406/63",
+              "2406/74",
+              "2406/76",
+              "2406/78",
+              "2406/80"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín",
+    "obnova konania vo veci výrubu stromov"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 2 ods. 1",
+        "§ 47 ods. 3",
+        "§ 82 ods. 3",
+        "§ 82 ods. 6",
+        "§ 82 ods. 7"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Bratislava obnovil konanie vo veci výrubu drevín podľa § 47 ods. 3 zákona č. 543/2002 Z. z. na parcelách C KN č. 2406/63, /74, /76, /78 a /80 v katastrálnom území Dúbravka, na základe rozhodnutia nadobudnutého právoplatnosťou 26.11.2026. Rozsah výrubu dokument neuvádza a nespomína, či ide o chránené územie. Združenia na ochranu prírody môžu potvrdiť záujem byť zúčastnenou osobou do 5 pracovných dní od zverejnenia."
+}

@@ -1,0 +1,76 @@
+{
+  "cislo_konania_spisu": "OU-BR-OSZP-2026/013512-007",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-15",
+  "datum_zverejnenia": "2026-12-16",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Ing. Gustáv Harcinik",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Brezno",
+    "obec": "Valaská",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Valaská",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2660/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie o začatí konania vo veci žiadosti o vydanie súhlasu na výrub drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": "4 stromy: smrek obyčajný (130 cm), topoľ osikový (130 cm), 2 ks borovice (90 cm)",
+  "typ_uzemia": [
+    "CHKO Poľana",
+    "1. stupeň ochrany"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 47 ods. 3",
+        "§ 68",
+        "§ 84 ods. 6"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 21",
+        "§ 26 ods. 1",
+        "§ 33 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Brezno upovedomuje o začatí konania o žiadosti Ing. Gustáva Harcinika o súhlas na výrub 4 drevín (smrek, topoľ osikový, 2 ks borovice) na parcele KN-C 2660/1 v k.ú. Valaská. Pozemok sa nachádza v CHKO Poľana, v území s prvým (všeobecným) stupňom ochrany prírody a krajiny. Ústne pojednávanie spojené s miestnym zisťovaním je nariadené na 11.01.2027 o 09:00 hod."
+}

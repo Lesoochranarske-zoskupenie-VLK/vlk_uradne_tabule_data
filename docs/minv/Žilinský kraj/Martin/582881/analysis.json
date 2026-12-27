@@ -1,0 +1,98 @@
+{
+  "cislo_konania_spisu": "OU-MT-OSZP-2026/025081",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-23",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Slovenský vodohospodársky podnik, š. p., Povodie horného Váhu, OZ Ružomberok",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Martin",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Turčianska Štiavnička",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Kantorský potok v rkm 1,800 – 2,200",
+    "nazov_lokality_norm": "Kantorský"
+  },
+  "typ_dokumentu": "Oznámenie o výrube drevín (zverejnenie informácie)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín z dôvodov podľa osobitných predpisov"
+  ],
+  "rozsah_zasahu": "úsek toku rkm 1,800 – 2,200; počet a druh drevín nie je v dokumente uvedený",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 8"
+      ]
+    }
+  ],
+  "zhrnutie": "Slovenský vodohospodársky podnik, š. p., OZ Ružomberok oznámil výrub drevín z dôvodov podľa osobitných predpisov na toku Kantorský potok v rkm 1,800 – 2,200 v k. ú. Turčianska Štiavnička. Rozsah výrubu nie je v dokumente špecifikovaný a dokument neuvádza, či ide o chránené územie. Zverejnenie má informatívny charakter, do konania sa nemožno prihlásiť a zverejňovanie trvá do 4. 1. 2027.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Martin, okres Martin, Žilinský kraj, Slovensko",
+          "NAZOV_UEV": "Lúčanská Fatra",
+          "KOD_UEV": "SKUEV0930"
+        },
+        {
+          "parcel_label": "Martin, okres Martin, Žilinský kraj, Slovensko",
+          "NAZOV_UEV": "Lúčanská Fatra",
+          "KOD_UEV": "SKUEV0930"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Martin, okres Martin, Žilinský kraj, Slovensko",
+          "NATIONALSI": "SKUEV0382",
+          "SITETITLE_": "Turiec a Blatnický potok"
+        },
+        {
+          "parcel_label": "Martin, okres Martin, Žilinský kraj, Slovensko",
+          "NATIONALSI": "SKUEV0930",
+          "SITETITLE_": "Lúčanská Fatra"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Martin, okres Martin, Žilinský kraj, Slovensko",
+          "NATIONALSI": "458",
+          "SITETITLE_": "OP NPR Turiec"
+        },
+        {
+          "parcel_label": "Martin, okres Martin, Žilinský kraj, Slovensko",
+          "NATIONALSI": "458",
+          "SITETITLE_": "NPR Turiec"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Martin, okres Martin, Žilinský kraj, Slovensko",
+          "NATIONALSI": "SKCHVU013",
+          "SITETITLE_": "Malá Fatra"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

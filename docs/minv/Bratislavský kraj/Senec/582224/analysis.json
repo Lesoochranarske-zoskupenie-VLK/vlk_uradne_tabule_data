@@ -1,0 +1,91 @@
+{
+  "cislo_konania_spisu": "OU-SC-OSZP-2026/030270",
+  "cislo_rozhodnutia": "OU-SC-OSZP-2026/030270-023",
+  "datum_dokumentu": "2026-12-14",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "KLM Senec PD s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Senec",
+    "obec": "Senec",
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Retail Park Senec",
+    "nazov_lokality_norm": "Retail Park Senec"
+  },
+  "typ_dokumentu": "Upovedomenie o oprave zrejmej nesprávnosti v písomnom vyhotovení záväzného stanoviska zo zisťovacieho konania",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE",
+    "INE"
+  ],
+  "typ_zasahu": [
+    "výstavba obchodnej zóny Retail Park",
+    "cestná infraštruktúra a zastávky MHD",
+    "napojenie na verejný vodovod a verejnú kanalizáciu",
+    "dažďová kanalizácia, retenčné prvky a vsakovací systém",
+    "výsadba stromovej a kríkovej zelene",
+    "turbo-okružná križovatka na ceste I/62"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 47 ods. 6"
+      ]
+    },
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 29"
+      ]
+    },
+    {
+      "nazov": "Zákon o pozemných komunikáciách",
+      "cislo": "135/1961 Zb.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 37",
+        "§ 39"
+      ]
+    },
+    {
+      "nazov": "Vyhláška o zaobchádzaní s nebezpečnými znečisťujúcimi látkami a náležitostiach havarijného plánu",
+      "cislo": "200/2018 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o verejných vodovodoch a verejných kanalizáciách",
+      "cislo": "442/2002 Z. z.",
+      "paragrafy": [
+        "§ 22 ods. 1",
+        "§ 23 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Nariadenie vlády o požiadavkách na dosiahnutie dobrého stavu vôd",
+      "cislo": "269/2010 Z. z.",
+      "paragrafy": [
+        "§ 9"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Senec upovedomil o oprave zrejmej nesprávnosti vo výrokovej časti záväzného stanoviska zo zisťovacieho konania č. OU-SC-OSZP-2026/030270-023 k zámeru „Retail Park Senec“ pre žiadateľa KLM Senec PD s.r.o. Oprava doplnila úplné znenie opatrení č. 1 až 22, ktoré pri technickom spracovaní vypadli (napr. zastávky MHD, cestná infraštruktúra, napojenie na vodovod a kanalizáciu, dažďové hospodárenie a výsadba zelene). Oprava nemení záver, že zámer sa ďalej nebude posudzovať podľa zákona o posudzovaní vplyvov, a dokument nespomína chránené územie."
+}

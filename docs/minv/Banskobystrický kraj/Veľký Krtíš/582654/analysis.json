@@ -1,0 +1,124 @@
+{
+  "cislo_konania_spisu": "OU-VK-OSZP-2026/010171-007",
+  "cislo_rozhodnutia": "OU-VK-OSZP-2026/010171-0039265/2026",
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu možno podať odvolanie podľa § 53 a § 54 správneho zákona, do 15 dní odo dňa jeho doručenia"
+  },
+  "ziadatel_navrhovatel": "obec Balog nad Ipľom",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Veľký Krtíš",
+    "obec": "Balog nad Ipľom",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Balog nad Ipľom",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1371",
+              "1374/1",
+              "4905",
+              "4904",
+              "4616",
+              "549",
+              "554",
+              "1384/2",
+              "1385/1"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "2119/13",
+              "2119/17",
+              "2116/16",
+              "2234/2",
+              "428/5",
+              "2234/1",
+              "2258/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "ulica Hlavná, ulica Športová",
+    "nazov_lokality_norm": "Hlavná, Balog nad Ipľom"
+  },
+  "typ_dokumentu": "Rozhodnutie o povolení zmeny stavby pred jej dokončením (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "zmena vodnej stavby pred dokončením",
+    "zmena termínu ukončenia vodnej stavby",
+    "splašková kanalizácia"
+  ],
+  "rozsah_zasahu": "Zmena termínu dokončenia líniovej vodnej stavby na 31.12.2030 (dôvod: nedostatok finančných prostriedkov); rozsah trasy ani dĺžka kanalizácie v rozhodnutí nie sú uvedené.",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 61 písm. c)",
+        "§ 73",
+        "§ 73 ods. 9"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 120",
+        "§ 68",
+        "§ 68 ods. 2",
+        "§ 61 ods. 2",
+        "§ 69 ods. 2",
+        "§ 70"
+      ]
+    },
+    {
+      "nazov": "Nový stavebný zákon",
+      "cislo": "25/2025 Z.z.",
+      "paragrafy": [
+        "§ 84 ods. 5"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 46",
+        "§ 26 ods. 2",
+        "§ 53",
+        "§ 54"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z.z.",
+      "paragrafy": [
+        "§ 4 ods. 1 písm. a)"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Veľký Krtíš povolil obci Balog nad Ipľom zmenu termínu dokončenia líniovej vodnej stavby Splašková kanalizácia na ulicách Hlavná a Športová, a to do 31.12.2030 z dôvodu nedostatku finančných prostriedkov. Stavba je umiestnená na pozemkoch v katastrálnom území Balog nad Ipľom, pričom dokument nespomína žiadne chránené územie. Rozhodnutie nemení rozsah ani technické parametre stavby, len časový harmonogram."
+}

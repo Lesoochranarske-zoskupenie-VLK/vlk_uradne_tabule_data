@@ -1,0 +1,72 @@
+{
+  "cislo_konania_spisu": "OU-NR-OSZP1-2026/065293",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-22",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 5 pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": "Levické rybníky, s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Nitra",
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "CHA Levické rybníky",
+    "nazov_lokality_norm": "Levické rybníky"
+  },
+  "typ_dokumentu": "Zverejnenie informácie o začatí správneho konania",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "vypúšťanie vodnej nádrže alebo rybníka"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "CHA",
+    "2. stupeň"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 14 ods. 2 písm. a)",
+        "§ 13 ods. 2 písm. o)"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 19 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Spoločnosť Levické rybníky, s.r.o. žiada o súhlas orgánu ochrany prírody na vypúšťanie vodnej nádrže alebo rybníka v sústave rybníkov v CHA Levické rybníky, ktoré spadá pod druhý stupeň ochrany. Dokument oznamuje začiatok konania a výzvu na potvrdenie záujmu byť účastníkom do 5 pracovných dní od zverejnenia. Rozsah zásahu ani obec nie sú v dokumente uvedené.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "MCHU": [
+        {
+          "parcel_label": "Levické rybníky, Levice, okres Levice, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "89",
+          "SITETITLE_": "CHA Levické rybníky"
+        },
+        {
+          "parcel_label": "Levické rybníky, Levice, okres Levice, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "89",
+          "SITETITLE_": "CHA Levické rybníky"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

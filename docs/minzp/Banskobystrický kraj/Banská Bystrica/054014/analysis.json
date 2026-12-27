@@ -1,0 +1,57 @@
+{
+  "cislo_konania_spisu": "OU-BB-OSZP1-2026/054014",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "v lehote do piatich pracovných dní od zverejnenia tejto informácie"
+  },
+  "ziadatel_navrhovatel": "Lesy SR, š. p., OZ Poľana",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Banská Bystrica",
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": "Selce – Píla",
+    "nazov_lokality_norm": "Selce – Píla"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania vo veci žiadosti o súhlas na zmenu stavu mokrade",
+  "kategorie_vlk": [
+    "VYSTAVBA_V_PRIRODE"
+  ],
+  "typ_zasahu": [
+    "rekonštrukcia lesnej cesty",
+    "zmena stavu mokrade"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 82 ods. 2",
+        "§ 6 ods. 5",
+        "§ 82 ods. 6",
+        "§ 2 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 19",
+        "§ 15a"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Banská Bystrica oznamuje začatie konania o žiadosti Lesov SR, š. p., OZ Poľana o súhlas na zmenu stavu mokrade pri rekonštrukcii lesnej cesty Selce – Píla. Rozsah zásahu ani konkrétne katastrálne územia nie sú v dokumente uvedené. Dokument neuvádza, či ide o chránené územie, a združenia na ochranu prírody sa môžu do konania prihlásiť v lehote piatich pracovných dní od zverejnenia."
+}

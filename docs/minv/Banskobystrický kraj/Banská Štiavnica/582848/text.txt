@@ -1,0 +1,78 @@
+Kraj: Banskobystrický kraj
+Okres: Banská Štiavnica
+
+OCR_accurracy: HIGH
+
+# OKRESNÝ ÚRAD BANSKÁ ŠTIAVNICA
+
+ODBOR STAROSTLIVOSTI O ŽIVOTNÉ PROSTREDIE
+Orgán štátnej správy ochrany prírody a krajiny
+Križovatka 4, 969 01 Banská Štiavnica
+
+Okresný úrad Žiar nad Hronom
+informatika
+Námestie Matice slovenskej 8
+965 01 Žiar nad Hronom
+Slovenská republika
+
+| Váš list číslo/zo dňa | Naše číslo | Vybavuje/linka | Banská Štiavnica |
+|---|---|---|---|
+| | OU-BS-OSZP-2026/001955-002 | Ing. Soňa Jaďuďová / 0961 64 5779 | 22. 12. 2026 |
+
+**Vec**
+
+Zverejnenie informácie o začatí konania v zmysle § 47 ods. 7 zákona č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov (ďalej len „zákon o ochrane prírody")
+
+Okresný úrad Banská Štiavnica, odbor starostlivosti o životné prostredie, orgán štátnej správy ochrany prírody a krajiny (ďalej len „orgán ochrany prírody") zaevidoval dňa 22.12.2026 žiadosť doručenú Slovenským vodohospodárskym podnikom, š.p., OZ Povodie Hrona, Partizánska cesta 69, 974 98 Banská Bystrica, IČO: 36 022 047 (ďalej len „žiadateľ"), ktorou ako správca vodného toku oznamuje podľa § 47 ods.7 zákona o ochrane prírody plánovaný výrub drevín na toku Beliansky potok, pozemok parcely EKN č.6755/1, katastrálne územie Banská Štiavnica, r. km 0,630 – 0,730.
+
+„V rámci údržby koryta toku bude odstránené 7 kusov dreviny (1 kus vŕba priemeru 68cm a 6 kus jelša lepkavá od priemeru 28 cm až 36 cm) vyrastajúce priamo z prietočného profilu koryta vodného toku, čím ohrozujú majetok a plot susediacich pozemkov v danom úseku. Tvaro miestnu obhliadku sme vykonali 02.12.2026 za prítomnosti zamestnanca OÚ ŽP BŠ Ing. Valér Brigant. Práce na vykonaní výrubu drevín sa plánujú začať cez mimovegetačné obdobie v priebehu roka 2027 a v prípade nepriaznivých poveternostných podmienok v roku 2028."
+
+Podľa § 47 ods. 7 druhej vety zákona o ochrane prírody orgán ochrany prírody je povinný zverejniť oznámenie na svojom webovom sídle, a to najneskôr do troch pracovných dní od doručenia oznámenia.
+
+Podľa § 47 ods. 8 zákona o ochrane prírody výrub drevín podľa odseku 7 možno vykonať len na základe súhlasného stanoviska orgánu ochrany prírody podľa odseku 8 písm. a) alebo v rozsahu obmedzenia alebo podmienok uskutočnenia výrubu určených podľa odseku 8 písm. b); to neplatí, ak orgán vydá upozornenie podľa odseku 8 písm. c).
+
+Ing. Lukáš Dominik Lalo
+vedúci odboru
+
+Telefón: +421961645772 | E-mail: oszp.bs@minv.sk | Internet: www.minv.sk | IČO: 00151866
+
+---
+
+Informatívna poznámka - tento dokument bol vytvorený elektronicky
+
+---
+
+# Doložka o autorizácii
+
+Tento listinný rovnopis elektronického úradného dokumentu bol vyhotovený podľa vyhlášky č. 85/2018 Z. z. Úradu podpredsedu vlády Slovenskej republiky pre investície a informatizáciu z 12. marca 2018, ktorou sa ustanovujú podrobnosti o spôsobe vyhotovenia a náležitostiach listinného rovnopisu elektronického úradného dokumentu.
+
+**Údaje elektronického dokumentu**
+
+| | |
+|---|---|
+| Názov: | [Zverejnenie informácie o začatí konania v zmysle § 47 ods. 7 zákona č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov (ďalej len „zákon o ochrane prírody")] |
+| Identifikátor: | OU-BS-OSZP-2026/001955-0009142/2026 |
+
+**Autorizácia elektronického dokumentu**
+
+| | |
+|---|---|
+| Dokument autorizoval: | Lukáš Dominik Lalo |
+| Oprávnenie: | 1109, podľa (§ 9 ods. 2 písm. a) zákona č. 272/2016 Z. z. |
+| Zastúpená osoba: | Ministerstvo vnútra Slovenskej republiky, SK IČO 00151866 |
+| Spôsob autorizácie: | kvalifikovaný elektronický podpis vyhotovený s použitím mandátneho certifikátu s pripojenou kvalifikovanou elektronickou časovou pečiatkou |
+| Deklarovaný dátum a čas autorizácie: | 22.12.2026 11:09:28 časové pásmo +01:00 |
+| Dátum a čas vystavenia kvalifikovanej časovej pečiatky: | 22.12.2026 11:11:08 časové pásmo +01:00 |
+| Označenie listov, na ktoré sa autorizácia vzťahuje: | OU-BS-OSZP-2026/001955-0009142/2026 |
+
+**Informácia o vyhotovení doložky o autorizácii**
+
+| | |
+|---|---|
+| Doložku vyhotovil: | Ing. Soňa Jaďuďová |
+| Funkcia alebo pracovné zaradenie: | radca |
+| Označenie orgánu verejnej moci: | Okresný úrad Banská Štiavnica, IČO: 00151866 |
+| Dátum vytvorenia doložky: | 22.12.2026 |
+| Podpis a pečiatka: | |
+
+*Identifikátor elektronického formulára: 50349287.Dolozka_o_autorizacii.sk, Jazyk: SK, Verzia: 1.4*

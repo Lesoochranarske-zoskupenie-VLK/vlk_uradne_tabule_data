@@ -1,0 +1,129 @@
+Kraj: Žilinský kraj
+Okres: Martin
+
+OCR_accurracy: HIGH
+
+# OKRESNÝ ÚRAD MARTIN
+
+ODBOR STAROSTLIVOSTI O ŽIVOTNÉ PROSTREDIE
+
+Námestie SNP 5, 036 01 Martin
+
+---
+
+**Číslo spisu:** OU-MT-OSZP-2026/015164-Va  **Martin:** 15. 12. 2026
+
+# Rozhodnutie
+
+o užívaní vodnej stavby
+
+**Výrok**
+
+Okresný úrad Martin, odbor starostlivosti o životné prostredie, ako príslušný orgán štátnej správy podľa § 5 zákona č. 525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, orgán štátnej vodnej správy § 61 zák. č. 364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov (vodný zákon) v platnom znení a ako špeciálny stavebný úrad podľa § 120 zák. č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku v znení neskorších právnych predpisov, v zmysle § 26 ods. 4 vodného zákona a § 82 zák. č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku v znení neskorších predpisov a v súlade s ustanoveniami zák. č. 71/1967 Zb. o správnom konaní v znení neskorších predpisov,
+
+povoľuje užívanie
+
+vodnej stavby, zrealizovanej podľa projektovej dokumentácie „Šútovo - kanalizácia" v rozsahu stavebných objektov SO 02 Vedľajšie zberače Krpeľany – Ratkovo (Zberač A 3, Zberač A 3-1, Zberač A 3-2, Zberač A 3-2-1, Zberač A 4, Zberač A 5, Zberač A 6), SO 01 Hlavný kanalizačný zberač „A" Krpeľany – Ratkovo (kanalizačné odbočenia v počte 41 ks) na pozemkoch parc. č. KN-C 231/1 (KN-E 140/2), 205, 207, 208, 212 (KN-E 216/1), 209/9 (KN-E 140/1, 216/1, 8/5), 229/38, 229/39, 229/46, 229/47, 229/57, 229/58, 229/56, 229/82, 229/83, 229/84, 229/85, 229/86, 206/1, 206/3 k. ú. Ratkovo; KN-C 3632/1, 3632/2 k. ú. Turany, k jej určenému účelu – na odvedenie splaškových odpadových vôd z obce Ratkovo do ČOV vo Vrútkach,
+
+vlastníkovi vodnej stavby: Obec Ratkovo, Ratkovo č. 63, 038 54 Krpeľany, IČO: 00316865.
+
+**Stavba pozostáva:**
+
+SO 01 Hlavný kanalizačný zberač „A" Krpeľany – Ratkovo
+
+- na kanalizačnom potrubí je zrealizovaných 38 ks kanalizačných zaústení z materiálu PVC DN 160 v zmysle zákona č. 442/2022 Z.z. o verejných vodovodoch a verejných kanalizáciách a o zmene a doplnení zákona č. 276/2001 Z. z. o regulácii v sieťových odvetviach v platnom znení.
+
+SO 02 Vedľajšie zberače Krpeľany – Ratkovo
+
+- Zberač A-3 je zrealizovaný z materiálu PVC-U DN 300 SN 12 v celkovej dĺžke 274,05 m, na kanalizačnom potrubí je osadených 6 ks kanalizačných šácht DN 1000,
+- Zberač A-3-1 je zrealizovaný z materiálu PVC-U DN 300 SN 12 v celkovej dĺžke 222,70 m, na kanalizačnom potrubí je osadených 5 ks kanalizačných šácht DN 1000,
+- Zberač A-3-2 je zrealizovaný z materiálu PVC-U DN 300 SN 12 v celkovej dĺžke 542,97 m, na kanalizačnom potrubí je osadených 18 ks kanalizačných šácht DN 1000 a zrealizovaných je 8 ks kanalizačných zaústení z materiálu PVC SN 8 DN 160 v zmysle zákona č. 442/2022 Z.z. o verejných vodovodoch a verejných kanalizáciách a o zmene a doplnení zákona č. 276/2001 Z. z. o regulácii v sieťových odvetviach v platnom znení,
+- Zberač A-3-2-1 je zrealizovaný z materiálu PVC-U DN 300 SN 12 v celkovej dĺžke 100,02 m, na kanalizačnom potrubí sú osadené 3 ks kanalizačných šácht DN 1000,
+- Zberač A-4 je zrealizovaný z materiálu PVC-U DN 300 SN 12 v celkovej dĺžke 313,09 m, na kanalizačnom potrubí je osadených 9 ks kanalizačných šácht DN 1000 a zrealizovaných je 17 ks kanalizačných zaústení z materiálu PVC SN 8 DN 160 v zmysle zákona č. 442/2022 Z.z. o verejných vodovodoch a verejných kanalizáciách a o zmene a doplnení zákona č. 276/2001 Z. z. o regulácii v sieťových odvetviach v platnom znení,
+- Zberač A-5 je zrealizovaný z materiálu PVC-U DN 300 SN 12 v celkovej dĺžke 193,95 m, na kanalizačnom potrubí je osadených 7 ks kanalizačných šácht DN 1000 a zrealizovaných je 12 ks kanalizačných zaústení z materiálu PVC SN 8 DN 160 v zmysle zákona č. 442/2022 Z.z. o verejných vodovodoch a verejných kanalizáciách a o zmene a doplnení zákona č. 276/2001 Z. z. o regulácii v sieťových odvetviach v platnom znení,
+- Zberač A-6 je zrealizovaný z materiálu PVC-U DN 300 SN 12 v celkovej dĺžke 164,23 m, na kanalizačnom potrubí sú osadené 4 ks kanalizačných šácht DN 1000 a zrealizovaných je 7 ks kanalizačných zaústení z materiálu PVC SN 8 DN 160 v zmysle zákona č. 442/2022 Z.z. o verejných vodovodoch a verejných kanalizáciách a o zmene a doplnení zákona č. 276/2001 Z. z. o regulácii v sieťových odvetviach v platnom znení.
+
+**Podmienky povolenia:**
+
+1. Vodnú stavbu užívať iba na účel uvedený v tomto rozhodnutí. V prípade zmeny užívania stavby, prípadne jej časti, je vlastník stavby povinný požiadať príslušný stavebný úrad o povolenie v zmysle ustanovení vodného a stavebného zákona.
+2. Udržiavať vodnú stavbu v dobrom stavebno-technickom stave tak, aby jej užívaním nedochádzalo k znečisťovaniu životného prostredia, ku vzniku hygienických, požiarnych alebo bezpečnostných nedostatkov, aby nedošlo k jej znehodnoteniu a aby sa čo najviac predĺžila jej užívateľnosť. Vykonávať pravidelnú údržbu a revízie v zmysle platných noriem a vyhlášok.
+3. Vodná stavba zrealizovaná podľa projektovej dokumentácie „Šútovo - kanalizácia" v rozsahu stavebných objektov SO 02 Vedľajšie zberače Krpeľany – Ratkovo (Zberač A 3, Zberač A 3-1, Zberač A 3-2, Zberač A 3-2-1, Zberač A 4, Zberač A 5, Zberač A 6), SO 01 Hlavný kanalizačný zberač „A" Krpeľany – Ratkovo (kanalizačné odbočenia v počte 41 ks) nesmie byť prevádzkovaná bez oprávneného prevádzkovateľa. Prevádzkovateľ verejnej kanalizácie musí mať oprávnenie prevádzkovať verejnú kanalizáciu v zmysle § 5 zák. č. 442/2002 Z. z. o verejných vodovodoch a verejných kanalizáciách a o zmene a doplnení zákona č. 276/2001 Z. z. o regulácii v sieťových odvetviach v znení neskorších predpisov.
+4. Vodná stavba musí byť prevádzkovaná podľa prevádzkového poriadku zaškolenou osobou. Viesť evidenciu o vykonaných úkonoch, činnostiach, zisteniach a opatreniach a zaznamenávať ich v prevádzkovom denníku.
+5. Vlastník stavby je povinný projektovú dokumentáciu vodnej stavby a predmetné právoplatné rozhodnutie uchovávať po celý čas jej užívania. Ak dôjde k zmene vlastníka stavby, odovzdá ju novému nadobúdateľovi a pri odstránení stavby špeciálnemu stavebnému úradu (§ 103 stavebného zákona).
+6. Odstrániť nedostatky uvedené vo vyjadrení Turčianskej vodárenskej spoločnosti, a.s., Martin zo dňa 26.11.2026 – prevádzkovateľ vodnej stavby: Prečistiť stoku A-6 a sprístupniť šachty na stokách A-3-2 a A-3-2-1 t.j. zdvihnúť poklopy do úrovne nivelety cesty. Revíznu šachtu Š 4 na stoke A-3-2 vytesniť proti vnikaniu spodnej vody a vymeniť poškodenú skruž.
+
+Termín: do 30.04.2027
+
+**Rozhodnutie o námietkach účastníkov konania:**
+
+V kolaudačnom konaní účastníci konania nevzniesli žiadne námietky a pripomienky.
+
+**Odôvodnenie**
+
+Obec Ratkovo, Ratkovo č. 63, 038 54 Krpeľany, IČO: 00316865, podaním doručeným dňa 22.06.2026, predložila orgánu štátnej vodnej správy návrh na vydanie kolaudačného rozhodnutia na predmetnú stavbu podľa § 82 stavebného zákona.
+
+Stavba bola povolená rozhodnutím Okresného úradu Martin, OSŽP, č. OU-MT-OSZP-2017/000504/3 zo dňa 06.07.2017. Platnosť stavebného povolenia bola predĺžená rozhodnutím č. OU-MT-OSZP-2019/007737 zo dňa 27.05.2019, rozhodnutím č. OU-MT-OSZP-2021/008545-Va zo dňa 14.07.2021 a rozhodnutím č. OU-MT-OSZP-2023/005275-Va zo dňa 15.03.2023.
+
+Okresný úrad Martin, odbor starostlivosti o životné prostredie po preštudovaní spisového materiálu rozhodnutím č. OU-MT-OSZP-2026/015164-002-Va zo dňa 17.07.2026 prerušil konanie a zároveň vyzval žiadateľa o doplnenie podania o podklady, ktoré sú nevyhnutné ako podklad pre vydanie kolaudačného rozhodnutia. Podanie bolo doplnené dňa 17.09.2026.
+
+Podľa § 80 stavebného zákona stavebný úrad oznámil začatie konania všetkým účastníkom konania a dotknutým orgánom dňa 29.10.2026 a nariadil ústne konanie spojené s miestnym zisťovaním, ktoré sa uskutočnilo dňa 26.11.2026. Súčasne ich upozornil, že svoje námietky a pripomienky môžu uplatniť najneskôr pri ústnom konaní, inak sa na ne neprihliadne. Z kolaudačného konania stavebný úrad spísal protokol podľa § 81a ods. 1 stavebného zákona.
+
+Špeciálny stavebný úrad má za to, že ostatní pozvaní účastníci konania a dotknuté orgány, ktorí sa konania nezúčastnili, súhlasia s vydaním rozhodnutia.
+
+Pri miestnej ohliadke bolo zistené, že kolaudovaná stavba je ukončená a na stavbe neboli zistené žiadne nedostatky, ktoré by bránili vydaniu kolaudačného rozhodnutia na vyššie uvedenú stavbu. Odchýlky oproti schválenej projektovej dokumentácii, uvedené v projekte skutočného vyhotovenia, vzal stavebný úrad na vedomie.
+
+Na ústnom pojednávaní bolo zistené, že na geodetickom zameraní chýba podpis a pečiatka geodeta, ktorý ho vypracoval. Stavebník autorizované geodetické zameranie doložil dňa 03.12.2026.
+
+Skutočné realizovanie stavby a jej užívanie nebude ohrozovať verejný záujem, nebude ohrozený život a zdravie osôb, ani životné prostredie, pri užívaní bude zachovaná bezpečnosť práce a technických zariadení.
+
+Z predložených dokladov o výsledkoch predpísaných skúšok vyplýva, že kolaudovaná stavba je schopná užívania.
+
+Ku kolaudačnému konaniu stavebník predložil fotokópiu stavebného povolenia; projektovú dokumentáciu overenú v stavebnom konaní; Zmluvu o úhrade nákladov na vyvolané úpravy kanalizačného a vodovodného vedenia v cestnom telese/cestných pomocných pozemkoch uzavretú dňa 04.02.2026 so Žilinským samosprávnym krajom, Ul. Komenského 48, Žilina; Zmluvu o zabezpečení odborného výkonu prevádzky verejnej kanalizácie „Šútovo – kanalizácia, SO 02 Vedľajší zberač Krpeľany - Ratkovo" – O-79/2026-II + Dodatok č. 1 zo dňa 27.07.2026 uzavretú s Turčianskou vodárenskou spoločnosťou, a.s., Martin; zápis o odovzdaní a prevzatí diela; zápis o vodotesnosti kanalizačného potrubia; geodetické výškové a polohopisné zamerania stavby; geometrický plán zamerania stavby a certifikáty; dokumentáciu skutočného vyhotovenia, vyhlásenia o zhode od použitých stavebných materiálov a stavebný denník.
+
+K vydaniu kolaudačného rozhodnutia stavby predložili svoje stanoviská dotknuté orgány: Turčianska vodárenská spoločnosť, a.s., Martin; Inšpektorát práce Žilina; Okresný úrad Martin, OSŽP – odpadové hospodárstvo; Správa ciest ŽSK, Závod Turiec; Stredoslovenská distribučná, a.s., Žilina; SPP - distribúcia, a.s., Bratislava; Slovak Telekom, a.s., Bratislava; Energotel, a.s. Bratislava; Okresný úrad Martin, odbor cestnej dopravy a pozemných komunikácií; Spoločenstvo vlastníkov URBÁR Ratkovo; Hydromeliorácie, š.p., Bratislava.
+
+Žiadateľ je v zmysle § 4 ods.1 písm. a) ustanovenia zák. NR SR č. 145/1995 Z. z. o správnych poplatkoch v znení neskorších predpisov oslobodený od platenia správnych poplatkov.
+
+Na základe výsledkov konania Okresný úrad Martin, odbor starostlivosti o životné prostredie skonštatoval, že za podmienok uvedených vo výrokovej časti tohto rozhodnutia je predmetná vodná stavba spôsobilá užívania na určený účel a rozhodol tak, ako je uvedené vo výrokovej časti tohto rozhodnutia.
+
+**Poučenie**
+
+Proti tomuto rozhodnutiu je možné do 15 dní odo dňa jeho oznámenia v zmysle ustanovenia § 53 a § 54 zákona č. 71/1967 Zb. o správnom konaní v znení neskorších predpisov podať odvolanie na Okresný úrad Martin, odbor starostlivosti o životné prostredie.
+
+Toto rozhodnutie nie je možné preskúmať súdom, pokiaľ nebol vyčerpaný riadny opravný prostriedok.
+
+---
+
+Oznámenie sa doručuje formou verejnej vyhlášky:
+
+1. Vlastníci pozemkov dotknutých stavbou formou verejnej vyhlášky
+
+Toto rozhodnutie má charakter verejnej vyhlášky, musí byť vyvesené po dobu 15 dní na úradných tabuliach Obce Ratkovo, Mesta Turany a Okresného úradu Martin podľa ustanovenia § 26 ods. 2 správneho poriadku. Posledný deň lehoty vyvesenia je dňom doručenia. Zároveň žiadame o zverejnenie verejnej vyhlášky aj iným spôsobom v mieste obvyklým podľa § 26 ods. 2 Správneho poriadku.
+
+**Potvrdenie dátumu vyvesenia a zvesenia verejnej vyhlášky:**
+
+Vyvesené dňa: ........................................  Zvesené dňa: ........................................
+
+.......................................................  .......................................................
+
+Pečiatka a podpis oprávnenej osoby  Pečiatka a podpis oprávnenej osoby
+
+Po uplynutí doby určenej na vyvesenie žiadame, aby bola verejná vyhláška vrátená späť s vyznačením uvedených údajov.
+
+Ing. Miroslav Matula
+vedúci odboru
+
+*Informatívna poznámka - tento dokument bol vytvorený elektronicky orgánom verejnej moci*
+*IČO: 00151866 Sufix: 10116*
+
+**Doručuje sa**
+Obec Ratkovo, Ratkovo, 038 54 Ratkovo, Slovenská republika
+Mesto Turany, Osloboditeľov 83, 038 53 Turany, Slovenská republika
+
+**Na vedomie**
+Turčianska vodárenská spoločnosť, a.s., Kuzmányho 25, 036 80 Martin 1
+Slovak Telekom, a.s., Bajkalská 28, Bratislava
+SPP - distribúcia, a.s., Plátennícka 2, 821 09 Bratislava 2
+Stredoslovenská distribučná, a.s., Pri Rajčianke 2927/8, 010 47 Žilina 1
+
+Originál tohto dokumentu obsahuje ďalších 1 strán, ktoré ale neboli prevedené do textu.

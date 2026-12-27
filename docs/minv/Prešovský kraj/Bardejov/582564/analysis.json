@@ -1,0 +1,126 @@
+{
+  "cislo_konania_spisu": "OU-BJ-OSZP-2026/000658",
+  "cislo_rozhodnutia": "OU-BJ-OSZP-2026/000658-008",
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Východoslovenská vodárenská spoločnosť a.s.",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Bardejov",
+    "obec": "Snakov",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Snakov",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "513",
+              "516",
+              "540/1",
+              "521"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "3000"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Snakov-rekonštrukcia vodovodu",
+    "nazov_lokality_norm": "Snakov"
+  },
+  "typ_dokumentu": "Rozhodnutie o prerušení konania",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rekonštrukcia vodovodu",
+    "povolenie užívania vodnej stavby"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 58 písm. c)",
+        "§ 61 písm. a)",
+        "§ 61 písm. c)",
+        "§ 71",
+        "§ 26 ods. 3",
+        "§ 73 ods. 1",
+        "§ 73 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 2 ods. 3",
+        "§ 3 ods. 1 písm. e)"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 84 ods. 4"
+      ]
+    },
+    {
+      "nazov": "Zákon o územnom plánovaní a stavebnom poriadku (stavebný zákon)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 120",
+        "§ 81 ods. 3",
+        "§ 81b"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 46",
+        "§ 19 ods. 3",
+        "§ 29 ods. 1",
+        "§ 29 ods. 3",
+        "§ 29 ods. 4",
+        "§ 29 ods. 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Bardejov prerušil konanie o povolení užívania vodnej stavby „Snakov-rekonštrukcia vodovodu“ žiadateľa VVS, a.s., na pozemkoch v k.ú. Snakov, kvôli nedostatkom návrhu (chýba preukázanie zriadenia vecného bremena). Ide o administratívne rozhodnutie bez priameho zásahu do prírody a dokument neuvádza žiadne chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

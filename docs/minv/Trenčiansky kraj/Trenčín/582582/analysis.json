@@ -1,0 +1,97 @@
+{
+  "cislo_konania_spisu": "OU-TN-OSZP3-2026/054042",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Námietky a stanoviská možno uplatniť najneskôr na ústnom pojednávaní dňa 11.01.2027"
+  },
+  "ziadatel_navrhovatel": "PH Konzulta, s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Trenčín",
+    "obec": "Trenčín",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Záblatie",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1135/1",
+              "873/24",
+              "49/29",
+              "49/23",
+              "49/20"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "IBV Ku Kyselke 3",
+    "nazov_lokality_norm": "Ku Kyselke, Trenčín"
+  },
+  "typ_dokumentu": "Oznámenie o začatí kolaudačného konania (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "predĺženie verejného vodovodu",
+    "predĺženie verejnej kanalizácie",
+    "kolaudácia vodnej stavby"
+  ],
+  "rozsah_zasahu": "vodovodné potrubie HDPE DN100 v dĺžke 87,19 m, kanalizačné potrubie DN300 v dĺžke 86,36 m",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Stavebný zákon (zákon o územnom plánovaní a stavebnom poriadku)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 79",
+        "§ 80 ods. 1",
+        "§ 80 ods. 2",
+        "§ 81",
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 84"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1",
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18",
+        "§ 21 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Trenčín oznamuje začatie kolaudačného konania pre vodnú stavbu IBV Ku Kyselke 3, SO 03 predĺženie verejného vodovodu (DN100, 87,19 m) a SO 04 predĺženie verejnej kanalizácie (DN300, 86,36 m) na pozemkoch v k.ú. Záblatie v Trenčíne. Dokument sa netýka lesa ani chráneného územia, pričom sa v ňom o chránených územiach nehovorí. Ústne pojednávanie spojené s miestnym zisťovaním sa uskutoční 11.01.2027 na mieste stavby."
+}

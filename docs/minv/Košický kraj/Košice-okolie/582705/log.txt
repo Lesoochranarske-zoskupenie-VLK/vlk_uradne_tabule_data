@@ -184,3 +184,91 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:07:33] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice-okolie/582705'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice-okolie/582705/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61 písm. a)' zákona '364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 73' zákona 'vodného zákona a na základe'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 46' zákona 'a nasl. zákona č. 71/1967 Zb. o správnom konaní'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23 ods. 1 písm. d)' zákona 'vodného zákona odkrytie hladiny podzemných vôd v dôsledku ťažby štrkopieskov v k. ú. Peder podľa „Plánu využívania ložiska nevyhradeného nerastu štrko'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 21 ods. 1 písm. i)' zákona 'vodného zákona osobitné užívanie vôd - Požívanie odkrytých podzemných vôd pri úprave štrkopieskov v množstve'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 39 ods. 4 písm. a)' zákona 'vodného zákona plán preventívnych opatrení na zamedzenie vzniku neovládateľného úniku znečisťujúcich látok do životného prostredia a na postup v prípa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23 ods. 1 písm. d)' zákona '364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a ods.1' zákona 'vodného zákona. Orgán štátnej vodnej správy listom č. OU-KS-OSZP-2026/018575-004 zo dňa 23. 09. 2026 oznámil podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 73 ods. 5' zákona 'vodného zákona začatie vodoprávneho konania vo veci vydania povolenia na odkrytie hladiny podzemných vôd v dôsledku ťažby štrku podľa „Plánu využívani'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 38 ods. 2)' zákona '24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov) a listom č. OU-KS-OSZP'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 38 ods. 4' zákona '24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov o záväzné stanovisko k'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23 ods. 1 písm. d)' zákona 'vodného zákona v dôsledku ťažby štrku podľa „Plánu využívania ložiska nevyhradeného nerastu štrkopieskov Peder“ vypracovaného v máji 2026. Navrhovaná'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16' zákona 'a) vodného zákona. Taktiež správny orgán vyžiadal doplnenie hydrogeologického posudku, ktorého predmetom je návrh monitorovania podzemnej vody počas ť'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 21 ods. 4 písm. c)' zákona 'vodného zákona, nakoľko sa jedná o vody s obsahom prioritných nebezpečných látok. 3 / 7 OU-KS-OSZP-2026/018575-0071574/2026 3 Dobývanie ložiska nevyhr'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a ods. 1' zákona 'vodného zákona). Lokalita navrhovanej činnosti sa dotýka dvoch útvarov podzemnej vody, a to útvar kvartérnych sedimentov SK1001200PMedzizrnové podzemn'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a ods. 1' zákona 'vodného zákona'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 38 ods. 4' zákona '24/2006 Z. z.) k vydaniu povolenia na odkrytie hladiny podzemných vôd v dôsledku ťažby štrkopieskov Peder v k. ú. Peder podľa predloženého „Plánu využ'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 20 ods. 5)' zákona 'vodného zákona podzemné vody odkryté činnosťou vykonávanou banským spôsobom nie sú banskými vodami. Podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 3' zákona ') vodného zákona podzemnými vodami zostávajú podzemné vody aj po ich 5 / 7 OU-KS-OSZP-2026/018575-0071574/2026 5 odkrytí činnosťou vykonávanou banským'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 21 ods. 1 písm. i)' zákona 'vodného zákona na používanie povrchových vôd alebo podzemných vôd pri ťažbe alebo úprave piesku, štrku alebo iných nevyhradených nerastov. Vzhľadom na'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23 ods. 1 písm. d)' zákona 'vodného zákona neoprávňuje SLOVENSKÉ ŠTRKOPIESKY, s.r.o., na realizáciu ťažby štrkopieskov v Peder. Cieľom vodoprávneho konania vo veci povolenia odkr'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 16a ods. 1' zákona 'vodného zákona a výsledku vodoprávneho konania. Po zhodnotení všetkých rozhodujúcich okolností rozhodol tak, ako je uvedené vo výrokovej časti tohto r'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 38 ods. 2' zákona '24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Poučenie Proti tomuto'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 53' zákona 'a nasl. zákona č.71/1967 Zb. o správnom konaní v znení neskorších predpisov možno odvolať do 15 dní odo dňa oznámenia tohto rozhodnutia na Okresný úra'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 9 ods. 2 písm. a)' zákona '272/2016 Z. z. Zastúpená osoba: Ministerstvo vnútra Slovenskej republiky SK IČO 00151866 Spôsob autorizácie: kvalifikovaný elektronický podpis vyhotov'.
+No law excerpts found.
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0043873}
+LLM_tokens: {"input": 20298, "output": 4715, "total": 25013, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice-okolie/582705/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice-okolie/582705/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Košický kraj', 'okres': 'Košice-okolie', 'obec': 'Peder', 'katastralne_uzemia': [{'nazov': 'Peder', 'parcely': [{'typ': 'C', 'cisla': ['324', '326/1', '325/1']}]}], 'lokalita_zastavane_uzemie': False, 'nazov_lokality': 'Pederské Dlhé', 'nazov_lokality_norm': 'Pederské Dlhé'}
+data: {'kraj': 'Košický kraj', 'okres': 'Košice-okolie', 'obec': 'Peder', 'katastralne_uzemia': [{'nazov': 'Peder', 'parcely': [{'typ': 'C', 'cisla': ['324', '326/1', '325/1']}]}], 'lokalita_zastavane_uzemie': False, 'nazov_lokality': 'Pederské Dlhé', 'nazov_lokality_norm': 'Pederské Dlhé'}
+ku_name:Peder obec:Peder okres:Košice-okolie kraj:Košický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: kosice-okolie norm_obec: peder norm_ku: peder
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: kosice-okolie norm_obec: None norm_ku: peder
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: None norm_obec: None norm_ku: peder
+_get_nationalCadastralZoningReferences() found_ids: {'845884'}
+nationalCadastralZoningReferences: ['845884']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.27 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['324', '326/1', '325/1']}' v KU 'Peder' sa nenašli dáta.
+Fallback to OBEC: Peder
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: kosice-okolie norm_obec: peder norm_ku: None
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: None norm_obec: peder norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'845884'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.26 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Pederské Dlhé
+get_geometry_of_a_geoname nazov_lokality: Pederské Dlhé
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Dlhé, Peder, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Dlhé, Košice-okolie, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Dlhé, Košický kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Dlhé, Slovensko
+response: <Response [200]>
+normalized: {'lat': 48.5799896, 'lon': 20.9524496, 'formatted_address': '044 05 Peder, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** 05 Peder, Slovakia
+response: <Response [200]>
+gdf_geoname: None
+geoname_query: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582705 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  17.49 s
+  gis_processing      :   2.32 s
+  CELKOVÝ ČAS         :  19.81 s
+------------------------------------------
+Dokument 582705 bol úspešne spracovaný.

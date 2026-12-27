@@ -1,7 +1,22 @@
 [
   {
-    "date": "2026-12-21 23:58:46",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582676 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=15&odbor=10&sekcia=uradna-tabula&subor=582676): Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+    "date": "2026-12-27 19:24:17",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['849/2', '909/11', '910/12', '910/13', '913/8', '1009/9']}' v KU 'Dolný Moštenec' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:24:17",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['1009']}' v KU 'Dolný Moštenec' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:24:17",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['3859/26', '3859/63', '6040/17', '6110/10']}' v KU 'Považská Bystrica' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:24:17",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['6110']}' v KU 'Považská Bystrica' sa nenašli dáta."
   }
 ]

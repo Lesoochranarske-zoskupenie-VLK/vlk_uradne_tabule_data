@@ -1,7 +1,27 @@
 [
   {
-    "date": "2026-12-18 21:27:06",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582588 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=21&odbor=10&sekcia=uradna-tabula&subor=582588): Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+    "date": "2026-12-27 19:13:14",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['1725/3', '2231/12']}' v KU 'Slatina' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:13:14",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['2269', '2261/1', '2266/2', '2231', '2262/2', '2257/2', '1725', '2233/2', '2284/2', '2232/1', '885/104']}' v KU 'Slatina' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:13:14",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['343', '622/10']}' v KU 'Merovce' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:13:15",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['243', '248/2', '250']}' v KU 'Merovce' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:13:15",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
   }
 ]

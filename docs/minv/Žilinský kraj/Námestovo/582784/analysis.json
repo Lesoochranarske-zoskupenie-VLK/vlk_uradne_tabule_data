@@ -1,0 +1,79 @@
+{
+  "cislo_konania_spisu": "OU-NO-OSZP-2026/029430",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-22",
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "JPRL s.r.o. Vranov nad Topľou, M. R. Štefánika 2465, 093 01 Vranov nad Topľou",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Námestovo",
+    "obec": "Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Beňadovo",
+        "parcely": []
+      },
+      {
+        "nazov": "Oravská Polhora",
+        "parcely": []
+      },
+      {
+        "nazov": "Sihelné",
+        "parcely": []
+      },
+      {
+        "nazov": "Rabča",
+        "parcely": []
+      },
+      {
+        "nazov": "Mútne",
+        "parcely": []
+      },
+      {
+        "nazov": "Oravské Veselé",
+        "parcely": []
+      },
+      {
+        "nazov": "Oravská Jasenica",
+        "parcely": []
+      },
+      {
+        "nazov": "Vavrečka",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o výrube",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "výrub drevín v ochrannom pásme 22 kV vedenia"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "ochranné pásmo VN vedenia"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7"
+      ]
+    }
+  ],
+  "zhrnutie": "Správca JPRL s.r.o. oznámil podľa § 47 ods. 7 zákona č. 543/2002 Z. z. výrub drevín v ochrannom pásme 22 kV vedenia na viacerých katastrálnych územiach okresu Námestovo (Beňadovo, Oravská Polhora, Sihelné, Rabča, Mútne, Oravské Veselé, Oravská Jasenica, Vavrečka). Rozsah výrubu nie je v dokumente uvedený. Dokument výslovne uvádza, že ide o ochranné pásmo vedenia, nie o chránené územie v zmysle zákona o ochrane prírody."
+}

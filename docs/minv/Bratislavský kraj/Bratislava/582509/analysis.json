@@ -1,0 +1,152 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/453649-017",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-16",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Bratislavská vodárenská spoločnosť, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Petržalka",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2843/92",
+              "2843/29",
+              "2843/83",
+              "2843/67",
+              "2843/75",
+              "2843/81",
+              "2843/30",
+              "2843/93",
+              "2843/302",
+              "2843/303",
+              "2843/57",
+              "2843/119",
+              "2843/202",
+              "2843/203",
+              "2843/204",
+              "2843/205",
+              "2843/206",
+              "2843/207",
+              "2843/208",
+              "2843/209",
+              "2843/210",
+              "2843/211",
+              "2843/212",
+              "2843/213",
+              "2843/214",
+              "2843/215",
+              "2843/216",
+              "2843/217",
+              "2843/218",
+              "2843/116",
+              "2843/188",
+              "2843/187",
+              "2843/103",
+              "2843/105",
+              "2843/106",
+              "2843/107",
+              "2843/108",
+              "2843/109",
+              "2843/111",
+              "2843/118",
+              "2843/94",
+              "2845/8",
+              "2845/25"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "9-6080/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Tematínska ulica – Antolská ulica",
+    "nazov_lokality_norm": "Tematínska, Bratislava"
+  },
+  "typ_dokumentu": "Rozhodnutie o povolení zhotovenia vodnej stavby (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "zhotovenie vodnej stavby – zokruhovanie vodovodu",
+    "pokládka potrubia TLT DN 150",
+    "pretláčanie oceľovej chráničky pod Antolskou ulicou",
+    "napojenie na jestvujúci vodovod DN 400",
+    "osadenie hydrantov a uzáverov",
+    "vybudovanie prípojok k vodomerným šachtám"
+  ],
+  "rozsah_zasahu": "trasa vodovodu dlhá 600,00 m; pretláčaná chránička D 273/10 mm dĺžky 13 m; stavebné jamy 6,00x2,00 m a 2,00x2,00 m",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61 písm. a)",
+        "§ 26 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 60",
+        "§ 66"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 4 ods. 1, 5 a 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 46",
+        "§ 47"
+      ]
+    },
+    {
+      "nazov": "Zákon o stavebných výrobkoch",
+      "cislo": "133/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Bratislava povoľuje spoločnosti Bratislavská vodárenská spoločnosť, a.s. zhotovenie vodnej stavby „Zokruhovanie vodovodu DN 150 Tematínska – DN 400 Antolská“ v k.ú. Petržalka v dĺžke 600 m vrátane pretláčania chráničky pod Antolskou ulicou. Stavba sa realizuje v zastavanom území Bratislavy, najmä pod komunikáciami, spevnenými plochami a v zelenom záhone, pričom dokument neuvádza, že by zasahovala chránené územie."
+}

@@ -1,0 +1,200 @@
+{
+  "cislo_konania_spisu": "OU-NR-OSZP2-2026/062813",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-10",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "EQUUS a.s.",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Nitra",
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Hron",
+    "nazov_lokality_norm": "Hron"
+  },
+  "typ_dokumentu": "Záväzné stanovisko orgánu štátnej vodnej správy",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "odber povrchových vôd na závlahu",
+    "obstaranie a inštalácia pivotových závlahových zariadení",
+    "závlahy poľnohospodárskej pôdy"
+  ],
+  "rozsah_zasahu": "5 pivotových závlahových zariadení",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 6 písm. b)",
+        "§ 16 ods. 10",
+        "§ 16a ods. 1",
+        "§ 16a ods. 4",
+        "§ 58 písm. b)",
+        "§ 60 ods. 1 písm. i)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. b)",
+        "§ 4 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 3 ods. 1 písm. e)"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Nitra vydal záväzné stanovisko k žiadosti spoločnosti EQUUS a.s. v rámci výzvy na produktívne investície do rozširovania a budovania nových závlah, ktorým potvrdil, že navrhovanou činnosťou nedôjde k nesplneniu environmentálnych cieľov a pred povolením sa nevyžaduje výnimka. Činnosť zahŕňa inštaláciu piatich pivotových závlahových zariadení s odberom povrchových vôd z rieky Hron. Dokument neuvádza, či sa činnosť týka chráneného územia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NAZOV_UEV": "Zobor",
+          "KOD_UEV": "SKUEV0130"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "SKUEV0176",
+          "SITETITLE_": "Dvorčiansky les"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "SKUEV0130",
+          "SITETITLE_": "Zobor"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "SKUEV0879",
+          "SITETITLE_": "Lupka"
+        },
+        {
+          "parcel_label": "Nitra nad Ipľom, okres Lučenec, Banskobystrický kraj, Slovensko",
+          "NATIONALSI": "SKUEV0816",
+          "SITETITLE_": "Horný tok Ipľa"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "174",
+          "SITETITLE_": "PP Nitriansky dolomitový lom"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "1378",
+          "SITETITLE_": "Nitrianska hradná jaskyňa"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "95",
+          "SITETITLE_": "PR Lupka"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "1155",
+          "SITETITLE_": "PP Svoradova jaskyňa"
+        },
+        {
+          "parcel_label": "Nitra, okres Nitra, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "196",
+          "SITETITLE_": "NPR Zoborská lesostep"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Nitra nad Ipľom, okres Lučenec, Banskobystrický kraj, Slovensko",
+          "NATIONALSI": "SKCHVU021",
+          "SITETITLE_": "Poiplie"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "cislo_konania_spisu": "OU-NR-OSZP3-2026/064941-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "najneskôr do 7 pracovných dní odo dňa doručenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "LDmax s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Nitra",
+    "obec": "Šurianky",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Šurianky",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "241/5"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Bývanie Šurianky - Perkovce",
+    "nazov_lokality_norm": "Šurianky"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania o dodatočnom povolení vodnej stavby a upustení od ústneho konania a miestneho šetrenia (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "dodatočné povolenie vodnej stavby (studňa HP-1)",
+    "povolenie na osobitné užívanie vôd - odber podzemných vôd na zdroj pitnej vody",
+    "určenie pásma ochrany vodnej stavby",
+    "oplotenie pásma ochrany vodnej stavby"
+  ],
+  "rozsah_zasahu": "Studňa HP-1 s ponorným čerpadlom výdatnosti 1,5 l/s, prepojenie s ATS (HDPE D40, 8,42 m); oplotené pásmo ochrany rozmery 13,0 - 10,0 - 14,0 - 9,0 bm, plocha 128 m2, obvod 46 bm",
+  "typ_uzemia": [
+    "ochranné pásmo vodárenského zdroja"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26",
+        "§ 21 ods. 1 písm. b) bod 1",
+        "§ 55 ods. 2",
+        "§ 61",
+        "§ 61 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o územnom plánovaní a stavebnom poriadku (stavebný zákon)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 88a",
+        "§ 88a ods. 1",
+        "§ 61 ods. 2",
+        "§ 61 ods. 4",
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "Zákon o územnom plánovaní",
+      "cislo": "200/2022 Z. z.",
+      "paragrafy": [
+        "§ 24"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 84"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 3 ods. 6",
+        "§ 26 ods. 2",
+        "§ 33 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Spoločnosť LDmax s.r.o. žiada o dodatočné povolenie vodnej stavby – studne HP-1 slúžiacej ako zdroj pitnej vody pre bytovú výstavbu „Bývanie Šurianky - Perkovce“ na parcele č. 241/5 v k.ú. Šurianky, spolu s povolením osobitného užívania vôd a určením pásma ochrany s oplotením (128 m2). Dokument je oznámením o začatí konania v režime verejnej vyhlášky, pripomienky účastníkov je možné podať do 7 pracovných dní od doručenia. Dokument neuvádza zásah do chráneného prírodného územia, zasahuje však ochranné pásmo vodárenského zdroja.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "MCHU": [
+        {
+          "parcel_label": "Šurianky, okres Nitra, Nitriansky kraj, 951 26, Slovensko",
+          "NATIONALSI": "976",
+          "SITETITLE_": "CHA Šuriansky park"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

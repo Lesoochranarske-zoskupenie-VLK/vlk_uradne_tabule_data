@@ -1,0 +1,67 @@
+{
+  "cislo_konania_spisu": "OU-SA-OSZP-2026/011314-2",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-22",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 5 pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": "Obec Diakovce",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Šaľa",
+    "obec": "Diakovce",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Diakovce",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1318/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Areál futbalového ihriska v obci Diakovce",
+    "nazov_lokality_norm": "Futbalové ihrisko, Diakovce"
+  },
+  "typ_dokumentu": "Zverejnenie informácie o začatí správneho konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín rastúcich mimo les",
+    "výrub 2 ks topoľov"
+  ],
+  "rozsah_zasahu": "2 ks topoľov, obvod kmeňov 80 cm meraný vo výške 130 cm nad zemou",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "topoľ"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 19 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Diakovce žiada o súhlas na výrub 2 ks topoľov s obvodom kmeňov 80 cm rastúcich na areáli futbalového ihriska v obci Diakovce (pozemok parc. č. 1318/1, k.ú. Diakovce) z dôvodu zlého zdravotného stavu a ohrozenia bezpečnosti susednej nehnuteľnosti. Dokument je oznámením o začatí konania a v texte sa nespomína, či ide o chránené územie."
+}

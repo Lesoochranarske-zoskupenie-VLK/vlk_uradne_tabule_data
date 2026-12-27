@@ -1,0 +1,103 @@
+{
+  "cislo_konania_spisu": "OU-NM-OSZP-2026/020036",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-16",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "EURO Financ s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Nové Mesto nad Váhom",
+    "obec": "Kálnica",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Kálnica",
+        "parcely": [
+          {
+            "typ": null,
+            "cisla": [
+              "3534/1",
+              "3489/1",
+              "3489/27",
+              "3489/21",
+              "4163/10",
+              "4163/13"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "areál bike & ski Kálnica",
+    "nazov_lokality_norm": "bike & ski Kálnica"
+  },
+  "typ_dokumentu": "Informácia pre verejnosť o začatí zisťovacieho konania k zámeru",
+  "kategorie_vlk": [
+    "VYSTAVBA_V_PRIRODE",
+    "INE"
+  ],
+  "typ_zasahu": [
+    "rozšírenie jestvujúceho areálu bike & ski parku",
+    "vybudovanie nových vlekov pre bajkerov a lyžiarov",
+    "výstavba ubytovne apartmánového typu",
+    "vybudovanie nového parkoviska s 107 stojiskami",
+    "vybudovanie kempu",
+    "vybudovanie požičovne bicyklov s čistiarňou odpadových vôd"
+  ],
+  "rozsah_zasahu": "záber plochy viac ako 5 000 m2; kapacita vlekov viac ako 2500 osôb/hod; ubytovňa pre 45 ľudí; kemp s plochou 1800 m2; parkovisko so 107 stojiskami",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia-sea/informacny-system",
+  "zakony": [
+    {
+      "nazov": "zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 24 ods. 1",
+        "§ 18 ods. 2 písm. b)",
+        "§ 3 písm. l)",
+        "§ 56 písm. b)",
+        "§ 64 ods. 1 písm. f)",
+        "§ 29 ods. 3",
+        "§ 29",
+        "§ 30 ods. 1",
+        "§ 38 ods. 4"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Navrhovateľ EURO Financ s.r.o. zamýšľa rozšíriť areál bike & ski Kálnica o nové vleky, ubytovňu pre 45 osôb, kemp s plochou 1800 m2, parkovisko so 107 stojiskami a požičovňu bicyklov s čistiarňou odpadových vôd, na zábere plochy viac ako 5 000 m2. Dokument oznamuje začatie zisťovacieho konania k zámeru v k. ú. Kálnica (parcely č. 3534/1, 3489/1, 3489/27, 3489/21, 4163/10, 4163/13). Dokument neuvádza, či sa lokalita nachádza v chránenom území.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

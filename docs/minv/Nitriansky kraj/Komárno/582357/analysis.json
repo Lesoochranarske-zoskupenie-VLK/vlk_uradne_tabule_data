@@ -1,0 +1,80 @@
+{
+  "cislo_konania_spisu": "OU-KN-OSZP-2026/026309-002-ZF",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-15",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Potvrdenie záujmu byť účastníkom je potrebné doručiť v lehote 5 pracovných dní od zverejnenia informácie (písomne, elektronicky s autorizáciou alebo na nikolett.zifcakova@minv.sk bez autorizácie; pri elektronickom podaní bez autorizácie je potrebné doplniť podanie v lehote 3 pracovných dní)."
+  },
+  "ziadatel_navrhovatel": "Villem&Forró, s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Komárno",
+    "obec": "Patince",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Patince",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3928/62",
+              "3928/102"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "areál dvora Potkanovo",
+    "nazov_lokality_norm": "Potkanovo"
+  },
+  "typ_dokumentu": "Informácia o začatí správneho konania (žiadosť o súhlas orgánu ochrany prírody na výrub dreviny)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub 18 ks dreviny topoľ biely (Populus alba)"
+  ],
+  "rozsah_zasahu": "18 ks dreviny topoľ biely (Populus alba)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "topoľ biely (Populus alba)"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 47 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Žiadosť spoločnosti Villem&Forró, s.r.o. o súhlas na výrub 18 ks topoľa bieleho na pozemkoch parc. č. 3928/62 a 3928/102 v k. ú. Patince, v areáli dvora Potkanovo, z dôvodu zlého zdravotného stavu stromov a ohrozenia osôb a majetku. Dokument neuvádza, že by výrub zasahoval chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Patince, okres Komárno, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "SKUEV0393",
+          "SITETITLE_": "Dunaj"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Patince, okres Komárno, Nitriansky kraj, Slovensko",
+          "NATIONALSI": "SKCHVU007",
+          "SITETITLE_": "Dunajské luhy"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

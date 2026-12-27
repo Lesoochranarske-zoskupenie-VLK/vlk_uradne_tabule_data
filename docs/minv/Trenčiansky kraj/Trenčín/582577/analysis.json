@@ -1,0 +1,64 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 5 pracovných dní od zverejnenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "FO",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Trenčín",
+    "obec": "Trenčín",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Trenčín",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3678/518"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie o začatí správneho konania na vydanie súhlasu na výrub drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub 3 ks dreviny smrek obyčajný",
+    "výrub 1 ks dreviny borovica čierna"
+  ],
+  "rozsah_zasahu": "4 stromy: 3 ks smrek obyčajný (obvod kmeňov 140 cm, 100 cm a 107 cm) a 1 ks borovica čierna (obvod kmeňa 110 cm)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "smrek obyčajný",
+    "borovica čierna",
+    "podkôrny hmyz"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 82 ods. 7",
+        "§ 82 ods. 3",
+        "§ 47 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Trenčín začal správne konanie o vydanie súhlasu na výrub 4 drevín (3 ks smrek obyčajný a 1 ks borovica čierna) na parcele KN-C č. 3678/518 v k. ú. Trenčín, mimo zastavaného územia obce. Dôvodom výrubu je zhoršený zdravotný stav drevín a prevencia šírenia podkôrneho hmyzu. Dokument neuvádza, či sa lokalita nachádza v chránenom území."
+}

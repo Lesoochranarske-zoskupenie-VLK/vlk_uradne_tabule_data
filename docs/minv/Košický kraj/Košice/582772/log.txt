@@ -103,3 +103,83 @@ RuntimeError: Error extracting text from PDF: litellm.APIConnectionError: Gemini
   }
 }
 
+[2026-12-27 19:06:31] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice/582772'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice/582772/orig.pdf
+Converting document to text...
+Info: Fitz extracted text is too short (0 chars). Falling back to LLM OCR.
+Info: Sending 2 page images to anthropic/claude-haiku-5-5 for OCR.
+LLM_cost: {"cost": 0.0014849}
+LLM_tokens: {"input": 5794, "output": 1811, "total": 7605, "cached": 0}
+Info: Received OCR text from LLM.
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice/582772/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 48 ods. 5' zákona '364/2008 Z. z. o vodách a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'písm. c)' zákona '364/2008 Z. z. o vodách a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 49 ods. 1 písm. b)' zákona '364/2008 Z. z. o vodách a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 4 ods. 2 písm. e)' zákona '7/2010 Z. z. o ochrane pred povodňami.  <u>Plánovaný termín výrubu</u>: v období vegetačného pokoja v roku 2027 - 2028  <u>Oznámenie doručené dňa</u>:'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 82 ods. 8' zákona 'sa do predmetného konania nie je možné prihlásiť.  Ing. Richard Jakubišin vedúci oddelenia  ---  2'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice/582772/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0027102999999999997}
+LLM_tokens: {"input": 7778, "output": 3865, "total": 11643, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice/582772/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Košice/582772/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Košický kraj', 'okres': 'Košice', 'obec': 'Košice', 'katastralne_uzemia': [{'nazov': 'Terasa', 'parcely': [{'typ': 'C', 'cisla': ['4356/1', '5667/1', '5667/6', '5667/7', '5667/8']}]}, {'nazov': 'Severné Mesto', 'parcely': [{'typ': 'C', 'cisla': ['8358/2']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'vodný tok Rači potok, ID 4-32-03-1401, úsek 1,280 – 2,250 rkm', 'nazov_lokality_norm': 'Rači potok'}
+data: {'kraj': 'Košický kraj', 'okres': 'Košice', 'obec': 'Košice', 'katastralne_uzemia': [{'nazov': 'Terasa', 'parcely': [{'typ': 'C', 'cisla': ['4356/1', '5667/1', '5667/6', '5667/7', '5667/8']}]}, {'nazov': 'Severné Mesto', 'parcely': [{'typ': 'C', 'cisla': ['8358/2']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'vodný tok Rači potok, ID 4-32-03-1401, úsek 1,280 – 2,250 rkm', 'nazov_lokality_norm': 'Rači potok'}
+ku_name:Terasa obec:Košice okres:Košice kraj:Košický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: kosice norm_obec: kosice norm_ku: terasa
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: kosice norm_obec: None norm_ku: terasa
+_get_nationalCadastralZoningReferences() found_ids: {'827207'}
+nationalCadastralZoningReferences: ['827207']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.25 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['4356/1', '5667/1', '5667/6', '5667/7', '5667/8']}' v KU 'Terasa' sa nenašli dáta.
+ku_name:Severné Mesto obec:Košice okres:Košice kraj:Košický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: kosice norm_obec: kosice norm_ku: severne mesto
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: kosice norm_obec: None norm_ku: severne mesto
+_get_nationalCadastralZoningReferences() found_ids: {'827312'}
+nationalCadastralZoningReferences: ['827312']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.24 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['8358/2']}' v KU 'Severné Mesto' sa nenašli dáta.
+Fallback to OBEC: Košice
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: kosice norm_obec: kosice norm_ku: None
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: None norm_obec: kosice norm_ku: None
+_get_nationalCadastralZoningReferences() norm_kraj: None norm_okres: None norm_obec: kosice norm_ku: None
+Fallback to OBEC failed: Nenašlo sa žiadne katastrálne uzemie pre zadané parametre kraj:None, okres:None, obec:Košice, katastralneUzemie:None
+No geometries were found.
+nazov_lokality: Rači potok
+get_geometry_of_a_geoname nazov_lokality: Rači potok
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** potok, Košice, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** potok, Košice, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** potok, Košický kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** potok, Slovensko
+response: <Response [200]>
+normalized: {'lat': 48.7258142, 'lon': 21.2325928, 'formatted_address': 'Račí potok, 040 01 Košice-Sever, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** potok, 040 01 Košice-Sever, Slovakia
+response: <Response [200]>
+gdf_geoname: None
+geoname_query: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582772 ---
+  download_and_text   :   7.95 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  14.65 s
+  gis_processing      :   2.05 s
+  CELKOVÝ ČAS         :  24.65 s
+------------------------------------------
+Dokument 582772 bol úspešne spracovaný.

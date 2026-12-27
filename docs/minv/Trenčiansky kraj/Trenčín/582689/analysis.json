@@ -1,0 +1,208 @@
+{
+  "cislo_konania_spisu": "OU-TN-OSZP3-2026/047498",
+  "cislo_rozhodnutia": "OU-TN-OSZP3-2026/047498-006",
+  "datum_dokumentu": "2026-12-21",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Proti rozhodnutiu možno podať odvolanie do 15 dní odo dňa oznámenia rozhodnutia; dňom oznámenia verejnou vyhláškou je 15. deň odo dňa vyvesenia."
+  },
+  "ziadatel_navrhovatel": "Pavol Urbanovský a Blažena Urbanovská",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Trenčín",
+    "obec": "Trenčianske Jastrabie",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Trenčianske Jastrabie",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2128/11",
+              "2128/14",
+              "3983/8"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "IBV Trenčianske Jastrabie",
+    "nazov_lokality_norm": "IBV Trenčianske Jastrabie"
+  },
+  "typ_dokumentu": "Rozhodnutie o stavebnom zámere",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "líniová vodná stavba",
+    "rozšírenie verejného vodovodu",
+    "prípojky vody",
+    "osadenie šupátka DN 100",
+    "osadenie hydrantu DN 80"
+  ],
+  "rozsah_zasahu": "predĺženie vodovodnej siete o 170 m (PE 100 SDR 17 D 110), 11 prípojok (LDPE D 32) pre novostavby rodinných domov",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26 ods. 1",
+        "§ 61 písm. c)",
+        "§ 73",
+        "§ 39"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 60",
+        "§ 61",
+        "§ 62",
+        "§ 65",
+        "§ 66",
+        "§ 41",
+        "§ 42",
+        "§ 43",
+        "§ 51",
+        "§ 53",
+        "§ 18 ods. 2",
+        "§ 21",
+        "§ 27 ods. 2",
+        "§ 30 ods. 3",
+        "§ 32",
+        "§ 44"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 46",
+        "§ 26",
+        "§ 53",
+        "§ 54"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o verejných vodovodoch a verejných kanalizáciách",
+      "cislo": "442/2002 Z. z.",
+      "paragrafy": [
+        "§ 15",
+        "§ 16",
+        "§ 17",
+        "§ 18",
+        "§ 19 ods. 2 a 5",
+        "§ 22 ods. 1",
+        "§ 23 ods. 1",
+        "§ 27 ods. 4"
+      ]
+    },
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o odpadoch",
+      "cislo": null,
+      "paragrafy": [
+        "§ 13",
+        "§ 14",
+        "§ 77",
+        "§ 97",
+        "§ 99"
+      ]
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": null,
+      "paragrafy": [
+        "§ 43",
+        "§ 79",
+        "§ 80"
+      ]
+    },
+    {
+      "nazov": "Pamiatkový zákon",
+      "cislo": null,
+      "paragrafy": [
+        "§ 40 ods. 2 a 3"
+      ]
+    },
+    {
+      "nazov": "Zákon o stavebných výrobkoch",
+      "cislo": "133/2013 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Rozhodnutie o stavebnom zámere pre líniovú vodnú stavbu „IBV Trenčianske Jastrabie“ (rozšírenie verejného vodovodu o 170 m a 11 prípojok vody pre novostavby rodinných domov) na parcelách C-KN 2128/11, 2128/14 a 3983/8 v k. ú. Trenčianske Jastrabie. Stavba sa nachádza v zástavbe rodinných domov v obci, dokument nespomína žiadne chránené územie. Účastníci môžu podať odvolanie do 15 dní od oznámenia rozhodnutia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Trenčianske Jastrabie, okres Trenčín, Trenčiansky kraj, Slovensko",
+          "NAZOV_UEV": "Považský Inovec",
+          "KOD_UEV": "SKUEV0569"
+        },
+        {
+          "parcel_label": "Trenčianske Jastrabie, okres Trenčín, Trenčiansky kraj, Slovensko",
+          "NAZOV_UEV": "Považský Inovec",
+          "KOD_UEV": "SKUEV0569"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Trenčianske Jastrabie, okres Trenčín, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "SKUEV0569",
+          "SITETITLE_": "Považský Inovec"
+        },
+        {
+          "parcel_label": "Trenčianske Jastrabie, okres Trenčín, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "SKUEV0569",
+          "SITETITLE_": "Považský Inovec"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Trenčianske Jastrabie, okres Trenčín, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "140",
+          "SITETITLE_": "PR Považsky Inovec"
+        },
+        {
+          "parcel_label": "Trenčianske Jastrabie, okres Trenčín, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "162",
+          "SITETITLE_": "PP Svinica"
+        },
+        {
+          "parcel_label": "Trenčianske Jastrabie, okres Trenčín, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "140",
+          "SITETITLE_": "PR Považsky Inovec"
+        },
+        {
+          "parcel_label": "Trenčianske Jastrabie, okres Trenčín, Trenčiansky kraj, Slovensko",
+          "NATIONALSI": "162",
+          "SITETITLE_": "PP Svinica"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

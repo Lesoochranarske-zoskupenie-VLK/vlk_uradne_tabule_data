@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "gis",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "place_id": 186774040, "osm_type": "way", "osm_id": 403379051, "place_rank": 30, "category": "amenity", "type": "school", "importance": 5.4998855573312234e-05, "addresstype": "amenity", "name": "Základná škola s materskou školou Jozefa Murgaša", "display_name": "Základná škola s materskou školou Jozefa Murgaša, 22, Horná, Šaľa, okres Šaľa, Nitriansky kraj, 927 01, Slovensko" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 17.8701776, 48.1576212 ], [ 17.8703917, 48.1573991 ], [ 17.8704169, 48.1573774 ], [ 17.8707, 48.1571584 ], [ 17.8710394, 48.1569381 ], [ 17.8712598, 48.156795 ], [ 17.8712529, 48.1567372 ], [ 17.8717741, 48.1564174 ], [ 17.8719082, 48.1564014 ], [ 17.8728564, 48.1570647 ], [ 17.8714911, 48.1578694 ], [ 17.8717785, 48.1580737 ], [ 17.8713481, 48.1583386 ], [ 17.8713313, 48.1583257 ], [ 17.8711123, 48.1584577 ], [ 17.8706268, 48.1580618 ], [ 17.8701776, 48.1576212 ] ] ] } }
+]
+}

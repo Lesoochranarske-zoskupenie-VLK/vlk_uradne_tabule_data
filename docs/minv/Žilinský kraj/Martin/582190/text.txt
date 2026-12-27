@@ -1,0 +1,184 @@
+Kraj: Žilinský kraj
+Okres: Martin
+
+OCR_accurracy: HIGH
+
+# OKRESNÝ ÚRAD MARTIN
+ODBOR STAROSTLIVOSTI O ŽIVOTNÉ PROSTREDIE
+Námestie SNP 5, 036 01 Martin
+
+**Číslo spisu:** OU-MT-OSZP-2026/016544-Va
+**Martin:** 14. 12. 2026
+
+*[Štátny znak]*
+
+# Rozhodnutie
+o zmene stavby pred dokončením
+
+**Výrok**
+
+Okresný úrad Martin, odbor starostlivosti o životné prostredie, ako príslušný orgán štátnej správy podľa § 5 zákona č. 525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, orgán štátnej vodnej správy podľa § 61 zák. č. 364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov (vodný zákon) v platnom znení (ďalej „vodný zákon") a ako špeciálny stavebný úrad podľa § 120 zák. č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku v znení neskorších právnych predpisov (ďalej len „stavebný zákon"), v súlade s ustanoveniami zák. č. 71/1967 Zb. o správnom konaní v znení neskorších predpisov, povoľuje
+
+v zmysle § 26 ods.1 vodného zákona a § 68 stavebného zákona
+
+zmenu stavby pred dokončením
+
+na stavbu „NORTH GATE T42 „Veľká obrobňa" – OSI „E-J/1-15" SO 100 HELGEHEIM" v rozsahu stavebných objektov E2-4 SO 400 Jednotná kanalizácia, E2-5 SO 401 Dažďová kanalizácia – zo striech a spevnených plôch, prečistených cez ORL, E2-5 SO 401 Dažďová kanalizácia – zo spevnených plôch,
+
+spoločnosti: NORTH GATE IV, s.r.o., Sládkovičova 6, 010 01 Žilina, IČO: 54 669 961.
+
+Stavba, ktorá je predmetom tejto zmeny, bude realizovaná na pozemkoch parc. č. KN-C 3400/1, 3400/70, 3400/433, 3400/364, 3400/574, 3400/710, 3400/712, 3400/714 v k.ú. Martin.
+
+Stavba bola povolená rozhodnutím Okresného úradu Martin, odboru starostlivosti o životné prostredie, č. OU-MT-OSZP-2020/004707-008 zo dňa 08.04.2020, ktoré nadobudlo právoplatnosť dňa 03.06.2020.
+
+Zmena stavby pred jej dokončením v tomto konaní oproti pôvodnej projektovej dokumentácii sa povoľuje v tomto rozsahu:
+
+**E2-4 SO 400 Jednotná kanalizácia**
+
+Projektová dokumentácia rieši vybudovanie kanalizácie na odvádzanie splaškových, technologických a dažďových vôd. Navrhované rozšírenie jednotnej kanalizácie bude napojené na existujúci areálový kanalizačný zberač DN 600. Jednotná kanalizácia je navrhnutá z materiálu PVC/PP SN8/10 DN 250 dĺ. 14,7 m a DN 300 dĺ. 126,9 m. Z hlavných kanalizačných stôk budú vysadené odbočky z materiálu PVC/PP SN 8/10 DN 150 v dĺ. 24,8 m pre jednotlivé objekty a vstavky. Na kanalizačnej stoke sú navrhnuté revízne a lomové kanalizačné šachty DN 600 vo vzdialenosti max. 50,0 m.
+
+Technologické odpadové vody vyššej teploty ako 50 stupňov budú vypúšťané do ochladzovacích nádrží ON1 o objeme 45 m3 a ON2 o objeme 65 m3. V rámci ochladzovacích nádrží bude na výstupe osadený snímač teploty s prepojením na vodovod a v prípade vyššej teploty ako 50 stupňov bude do nádrže dopúšťaná voda. Potrubie technologickej kanalizácie bude vyhotovené z materiálu PVC/PP SN 8/10 DN 200 v dĺ. 11,1 m a nerez (typu AISI 304) DN 150 dĺ. 36,6 m. Veľká ochladzovacích nádrží bude zrealizovaná šachta, do ktorej bude privedený prívod vody. V rámci šachty sa bude nachádzať zostava armatúr vrátane elektromagnetického ventilu, ktorý bude prepojený cez MaR a bude zabezpečovať spúšťanie vody na základe snímania teploty v nádržiach. Prívod vody bude meraný vodomernou zostavou s diaľkovým odpočtom spotreby vody.
+
+**E2-5 SO 401 Dažďová kanalizácia – zo striech a spevnených plôch, prečistených cez ORL**
+
+Projektová dokumentácia rieši vybudovanie dažďovej kanalizácie, ktorá bude odvádzať vody z povrchového odtoku (dažďové vody) zo strechy navrhovaného objektu a zo spevnených plôch a bude zaústená do jednotnej kanalizácie. Časť vôd z povrchového odtoku (dažďové vody) zo strechy navrhovaného objektu bude zvedená do retenčnej nádrže s objemom 45 m3, ktorá bude osadená na JV strane objektu. Tieto vody z povrchového odtoku (dažďové vody) sú určené na závlahu sadových úprav a zelene. V rámci retenčnej nádrže bude osadená technologická šachta pre potreby technológie závlahového systému. Z retenčnej nádrže je navrhnutý regulovaný odtok (15 l/s) s napojením na existujúcu jednotnú areálovú kanalizáciu. Potrubie dažďovej kanalizácie bude vyhotovené z materiálu PVC/PP SN 8/10 DN 250 v dĺ. 80,9 m, DN 300 v dĺ. 45,1 m.
+
+Súčasne projektová dokumentácia rieši vybudovanie dažďovej kanalizácie, ktorá bude odvádzať vody z povrchového odtoku (dažďové vody) z komunikácií a parkovacích plôch do areálovej jednotnej kanalizácie. Potrubie dažďovej kanalizácie bude vyhotovené z materiálu PVC/PP SN 8/10 DN 150 v dĺ. 24,6 m, DN 200 v dĺ. 107,8 m a DN 200 v dĺ. 80,9 m. Pred zaústením do jednotnej kanalizácie budú vody z povrchového odtoku (dažďové vody) prečistené na odlučovacích ropných látok ORL č. 1 s prietokom 25 l/s a s výstupnou hodnotou NEL do 0,1 mg/l a ORL č. 2 s prietokom 30 l/s a s výstupnou hodnotou NEL do 0,1 mg/l.
+
+**E2-5 SO 401 Dažďová kanalizácia – zo spevnených plôch**
+
+Projektová dokumentácia rieši vybudovanie dažďovej kanalizácie, ktorá bude odvádzať vody z povrchového odtoku (dažďové vody) z navrhovanej zásobovacej komunikácie. Dažďová kanalizácia je navrhnutá z materiálu PVC/PP SN 8/10 DN 200 v dĺ. 2,1 m, DN 300 v dĺ. 67,5 m a DN 300 v dĺ. 24,6 m (úsek od RŠd1 po RN) a bude zaústená do existujúcej kanalizačnej šachty, ktorá je osadená na existujúcej jednotnej kanalizácii DN 1000. Na kanalizačnej stoke sú navrhnuté revízne a lomové kanalizačné šachty DN 600 vo vzdialenosti max. 50,0 m.
+
+**Pre zmenu stavby sa určujú tieto podmienky:**
+
+1. Stavebné objekty sú realizované podľa projektovej dokumentácie zmeny stavby pred dokončením „NORTH GATE T42 „Veľká obrobňa" – OSI „E-J/1-15" SO 100 HELGEHEIM" v rozsahu stavebných objektov E2-4 SO 400 Jednotná kanalizácia, E2-5 SO 401 Dažďová kanalizácia – zo striech a spevnených plôch, prečistených cez ORL, E2-5 SO 401 Dažďová kanalizácia – zo spevnených plôch, overenej Okresným úradom Martin, odborom starostlivosti o životné prostredie.
+2. Projektová dokumentácia bola vypracovaná v 08/2025, zodpovedný projektant: Ing. Patrik Deák, autorizovaný stavebný inžinier, č. osvedčenia 5083*A2.
+3. Spravovateľom a prevádzkovateľom povolenej vodnej stavby bude spoločnosť NORTH GATE IV, s.r.o., Sládkovičova 6, 010 01 Žilina, IČO: 54 669 961.
+4. Dodržať podmienky z vyjadrenia ESCO DISTRIBUČNÉ SÚSTAVY, a.s., Trnava, č. LDŠ MT zo dňa 20.07.2026:
+
+V záujmovom území sa nachádza STL plynovod vedený na západnej strane realizovaného objektu popri ceste vedľa chodníka. S realizáciou zmeny stavby pred dokončením súhlasíme za dodržania nasledovných podmienok:
+
+- dodržanie ochranného a bezpečnostného pásma STL plynovodu,
+- súbeh a križovanie STL plynovodu s ostatnými sieťami a komunikáciami musí spĺňať požiadavky normy STN 73 6005,
+- výkopové práce vo vzdialenosti menšej ako 2 metre na každú stranu od obrysu existujúcich plynárenských zariadení vykonávať výhradne ručne, v súlade s STN 73 3050,
+- stavebne zabezpečiť trasu STL plynovodu proti mechanickému poškodeniu a nadmernému tlaku vplyvom prejazdu ťažkých mechanizmov,
+- prizvať zástupcu prevádzkovateľa LDS ku kontrole STL plynovodu po jeho odkrytí a pred jeho opätovným zasypaním.
+
+5. Dodržať podmienky zo stanoviska ZTS servis, s.r.o., Martin, zo dňa 17.07.2026:
+
+- kanalizačná prípojka v celom rozsahu musí byť vybudovaná tak, aby vyhovovala podmienkam vodotesnosti, mechanickej, chemickej a biologickej odolnosti a iným vplyvom pri odvádzaní odpadových vôd, a bola odolná proti účinkom od okolitého prostredia a namáhaniu a odolná proti namáhaniu pri čistení, pri jej výstavbe budú dodržané STN EN 476, STN 75 6101 (Stokové siete a kanalizačné prípojky) a ustanovenia vyhlášky č. 684/2006 Z. z., ktorou sa ustanovujú podrobnosti o technických požiadavkách na návrh, projektovú dokumentáciu a výstavbu verejných vodovodov a verejných kanalizácií;
+- cez kanalizačnú prípojku možno do kanalizačnej siete odvádzať iba odpadové vody, ktoré množstvom a mierou znečistenia zodpovedajú požiadavkám platných predpisov;
+- počas realizácie vonkajšej kanalizácie pred zakrytím potrubia prizvať pri napojení dažďovej a splaškovej kanalizácie zástupcu ZTS Servis ako vlastníka kanalizácie ku kontrole napojenia, k vykonaniu tlakových skúšok, resp. skúšok tesnosti kanalizačnej prípojky (Ing. Kabatier 0915 957 513), doklady o vykonaní týchto skúšok budú predložené ku kolaudácii;
+- ku kolaudácii musí byť uzatvorená a podpísaná zmluva o odkanalizovaní dažďových a splaškových vôd s vlastníkom kanalizácie, t.j. ZTS Servis s.r.o.
+
+6. Podmienky z rozhodnutia vydaného v zisťovacom konaní č.j. OU-MT-OSZP-2025/004153-No zo dňa 24.07.2025 (§ 38 ods. 6 zák. č. 24/2006 Z.z.):
+
+Okresný úrad Martin, odbor starostlivosti o životné prostredie vydal dňa 24.07.2025 rozhodnutie zo zisťovacieho konania pod č. OU-MT-OSZP-2025/004153-No, právoplatné 09.08.2025, v ktorom určil podmienky, ktoré eliminujú alebo zmierňujú vplyv stavby „NORTH GATE T42 „Veľká obrobňa" – osi „E-J" HELGEHEIM" a ktoré je potrebné rešpektovať pri spracovaní ďalšieho stupňa projektovej dokumentácie a v ďalšom procese konania o povolení činnosti:
+
+1) Rešpektovať skutočnosť, že riešená lokalita sa nachádza v ochrannom pásme II. stupňa prírodných minerálnych zdrojov v Martine (FATRA), kde je zakázané vykonávať všetky činnosti, ktoré by mohli ovplyvniť fyzikálne, chemické, mikrobiologické a biologické vlastnosti prírodnej minerálnej vody, jej využiteľné množstvo, zdravotnú bezchybnosť alebo výdatnosť prírodných minerálnych zdrojov v zmysle vyhlášky MZ SR č. 341/2010 Z.z. v platnom znení.
+2) Navrhovať a použiť také technické postupy, riešenia, materiály a výrobky, aby sa zamedzilo prípadnému úniku ropných látok zo strojných mechanizmov a aby sa zabezpečila ochrana životného prostredia s dôrazom na úsek ochrany vôd.
+3) Rešpektovať obmedzenia § 26 a § 28 zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov a zakázané činnosti podľa bodu B. prílohy č. 5 vyhlášky č. 341/2010 Z. z. v znení neskorších predpisov.
+4) V prípade, že by si realizácia predmetného zámeru vyžiadala vykonanie niektorej z činností podľa § 40 ods. 2 písm. e) zákona č. 538/2005 Z. z. (inžinierskogeologický prieskum, realizácia studne, realizácia tepelného čerpadla typu zem-voda, voda-voda), bude potrebné vyžiadať si stanovisko Ministerstva zdravotníctva SR, s priložením príslušnej projektovej dokumentácie.
+5) V rámci ďalších stupňov schvaľovacieho procesu plánovanej stavby doplniť projektovú dokumentáciu o: - hydrogeologické posúdenie vplyvu realizácie a následného využívania a prevádzky navrhovanej činnosti na prírodné minerálne zdroje v Martine, - návrh opatrení na minimalizovanie dopadu znečistenia celého komplexu v plnej prevádzke na podzemné vody.
+6) Z hľadiska orgánu verejného zdravotníctva dodržať nasledovné podmienky a opatrenia:
+6.1) zabezpečiť dodržanie denných, večerných a nočných prípustných hodnôt určujúcich veličín hluku v dotknutých častiach územia a na príjazdových komunikáciách,
+6.2) dodržať všetky podmienky z hľadiska ochrany zdravia pred hlukom a emisiami vypúšťanými do ovzdušia, príp. inými faktormi životného a pracovného prostredia,
+6.3) riešiť vetranie/odvod vzdušniny z výrobných častí prevádzky vzduchotechnickými jednotkami do vonkajšieho prostredia so zabudovanými filtrami na zachytenie možného úniku škodlivín do vonkajšieho ovzdušia, ktoré vznikajú (môžu vzniknúť) pri/počas/po ukončení výrobného farmakologického procesu, vrátane všetkých následných činností (vrátane havarijných stavov);
+6.4) riešiť/zabezpečiť dispozično - technicko - prevádzkové podmienky predmetného zariadenia/prevádzky v súlade s požiadavkami platných právnych úprav v oblasti ochrany, podpory a rozvoja verejného zdravia, verejného zdravotníctva a zdravia pri práci (zákon č. 355/2007 Z.z., jeho vykonávacie predpisy, aproximačné nariadenia vlády SR,...), predovšetkým:
+a) pre zamestnancov/pracovníkov zabezpečiť vyhovujúce pracovné podmienky a podmienky sociálno – hygienického zázemia (denná miestnosť s dostatočným denným osvetlením, vybavenú kuchynským drezom s prívodom tečúcej pitnej studenej a teplej vody; šatňu s nadväznosťou na sprchy, WC, umývadlá,... podľa počtu pracovníkov a pohlavia podľa NV SR č. 391/2006 Z.z. o minimálnych bezpečnostných a zdravotných požiadavkách na pracovisko v platnom znení;
+b) vo všetkých priestoroch a miestnostiach, kde je to potrebné/nevyhnutné a v priestoroch, kde takáto povinnosť vyplýva z charakteru vykonávanej činnosti, spôsobu vykonávania práce alebo platnej legislatívy, zabezpečiť vyhovujúci a účinný spôsob výmeny vzduchu – prirodzené vetranie/nútenú výmenu vzduchu s deklarovanými parametrami (miestnosť číslo, názov; projektovaný prívod vzduchu v m3/h; (ku kolaudácii skutočný prívod vzduchu v m3/h.); projektovaný odvod vzduchu v m3/h; (ku kolaudácii skutočný odvod vzduchu v m3/h); objem miestnosti v m3; násobnosť takejto výmeny vzduchu; prevádzka (kontinuálna, diskontinuálna - podmienky); trieda filtrácie (čistoty) privádzaného vzduchu; trieda filtrácie odvádzaného vzduchu; prívod vzduchu počet výustiek; rýchlosť prúdenia vzduchu na pracovnom mieste; odvod vzduchu počet výustiek, so zabezpečením núteného prívodu vzduchu, núteného odvodu vzduchu, požiadavky na zabezpečenie tepelno-vlhkostnej mikroklímy a vetrania z hľadiska špecificky vykonávaných činností v jednotlivých priestoroch prevádzky;
+c) zjednotiť NVV na 10 násobnú NVV (s podielom čerstvého vzduchu min. 15%), okrem havarijného odvetrávania/núte­nej výmeny vzduchu (NVV);
+d) podiel vonkajšieho vzduchu pri nútenom vetraní a klimatizácií s čiastočným obehom vzduchu nesmie klesnúť ani za najnepriaznivejších podmienok pod 15 % celkového množstva vymieňaného vzduchu;
+e) havarijné odvetrávanie/nútenú výmenu vzduchu min. 15 x/hod.
+7) Zabezpečiť všestrannú ochranu povrchových a podzemných vôd a vytvoriť podmienky pre trvalo udržateľné využívanie vodných zdrojov.
+8) Zabezpečiť skladovanie odpadov a nakladanie s nimi tak, aby nedochádzalo k ohrozeniu povrchových a podzemných vôd, obdobne aj účinných látok a chemikálií.
+9) Na závlahu sadových úprav a zelene nepoužívať vodu z ochladzovacích nádrží, ale len z retenčnej nádrže, do ktorej sú zvedené dažďové vody z časti strechy objektu.
+10) Teplota vody z ochladzovacích nádrží, vypúšťaná do jednotnej kanalizácie, musí byť vopred odsúhlasená s vlastníkom a prevádzkovateľom kanalizácie a ČOV.
+11) Dopravné napojenie počas výstavby, aj počas prevádzky upraviť tak, aby príjazd a vjazd vozidiel nebol trasovaný z cesty I/65 cez okružnú križovatku ulíc Mládeže a Gorkého severne od navrhovanej stavby. Navrhovanú činnosť napojiť na nadradenú cestnú sieť - cestu I/65D (preložka) južne od navrhovanej stavby cez komunikáciu ulice Kalnô (komunikácia vedená súbežne s ľavým brehom rieky Turiec) a časť ulice Robotnícka - (cez premostenie rieky Turiec a svetelnú dopravnú križovatku).
+
+**Záväzné stanovisko Okresného úradu Martin, odboru starostlivosti o životné prostredie, orgánu štátnej správy na posudzovanie vplyvov na životné prostredie, č. OU-MT-OSZP-2026/021312-Ha zo dňa 24.11.2026:**
+
+Pri porovnávaní údajov stanovených vo vydanom rozhodnutí Okresného úradu Martin, odboru starostlivosti o životné prostredie pod č. OU-MT-OSZP-2025/004153-No zo dňa 24.07.2025, ktoré nadobudlo právoplatnosť dňa 09.08.2025, v konaní na vydanie povolenia na zmenu stavby pred dokončením „NORTH GATE T42 „VEĽKÁ OBROBŇA" – osi E_J/1-15", časť dokumentácie E2 Vonkajšie objekty vodohospodárske, stavebné objekty: E2-4 SO 400 Jednotná kanalizácia, E2-5 Dažďová kanalizácia – zo striech a spevnených plôch – prečistená cez ORL, E2-5 401 Dažďová kanalizácia – zo spevnených plôch" žiadateľa NORTH GATE IV, s.r.o., Sládkovičova 6, 010 01 Žilina, IČO 54 669 961 a s údajmi uvedenými vo vyššie uvedených podkladoch pre vydanie stavebného povolenia stavby je možné konštatovať, že predložený projekt „NORTH GATE T42 „VEĽKÁ OBROBŇA" – osi E_J/1-15", časť dokumentácie E2 Vonkajšie objekty vodohospodárske, stavebné objekty: E2-4 SO 400 Jednotná kanalizácia, E2-5 Dažďová kanalizácia – zo striech a spevnených plôch – prečistená cez ORL, E2-5 401 Dažďová kanalizácia – zo spevnených plôch" je v súlade so zákonom o posudzovaní vplyvov na ŽP a rozhodnutím zo zisťovacieho konania vydaným Okresným úradom Martin, odborom starostlivosti o životné prostredie pod č. OU-MT-OSZP-2025/004153-No zo dňa 24.07.2025, ktoré nadobudlo právoplatnosť dňa 09.08.2025 a jeho podmienkami.
+
+7. Ostatné podmienky rozhodnutia Okresného úradu Martin, odboru starostlivosti o životné prostredie zo dňa 08.04.2020 pod č. OU-MT-OSZP-2020/004707-008, ktoré nadobudlo právoplatnosť dňa 03.06.2020, ostávajú nezmenené v platnosti a zároveň toto rozhodnutie tvorí jeho neoddeliteľnú súčasť.
+8. Okresný úrad Martin, odbor starostlivosti o životné prostredie môže udelené povolenie zrušiť v novom konaní, alebo pozmeniť v zmysle ustanovenia § 26 vodného zákona.
+
+**Rozhodnutie o námietkach účastníkov konania:**
+Účastníci konania voči predmetnej stavbe neuplatnili námietky.
+
+# Odôvodnenie
+
+Stavebník NORTH GATE IV, s.r.o., Sládkovičova 6, 010 01 Žilina, IČO: 54 669 961, podaním zo dňa 23.07.2026, požiadal o vydanie povolenia na zmenu stavby pred dokončením na vodnú stavbu podľa projektovej dokumentácie „NORTH GATE T42 „Veľká obrobňa" – OSI „E-J/1-15" SO 100 HELGEHEIM" v rozsahu stavebných objektov E2-4 SO 400 Jednotná kanalizácia, E2-5 SO 401 Dažďová kanalizácia – zo striech a spevnených plôch, prečistených cez ORL, E2-5 SO 401 Dažďová kanalizácia – zo spevnených plôch, vypracovanej v 08/2025, zodpovedný projektant: Ing. Patrik Deák, autorizovaný stavebný inžinier, č. osvedčenia 5083*A2, na pozemkoch s parc. č. KN-C 3400/1, 3400/70, 3400/433, 3400/364, 3400/574, 3400/710, 3400/712, 3400/714 v k.ú. Martin.
+
+Okresný úrad Martin, odbor starostlivosti o životné prostredie listom č. OU-MT-OSZP-2026/016544-003-Va zo dňa 04.08.2026 vyzval žiadateľa v zmysle ustanovenia § 8 zákona č. 145/1995 Z.z. o správnych poplatkoch v znení neskorších predpisov o uhradenie správneho poplatku. K výzve bol priložený Platobný predpis na zaplatenie správneho poplatku č. M01-040826-0690. Správny poplatok bol uhradený bankovým prevodom dňa 06.08.2026.
+
+V súvislosti so stavbou bolo v zmysle zákona č. 24/2006 Z.z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v platnom znení (ďalej ako „zákon o posudzovaní") Okresným úradom Martin, odborom starostlivosti o životné prostredie, orgánom štátnej správy na posudzovanie vplyvov na životné prostredie vykonané posudzovanie vplyvov navrhovanej činnosti „NORTH GATE T42 „Veľká obrobňa" – OSI „E-J" HELGEHEIM" na životné prostredie s vydaním rozhodnutia zo zisťovacieho konania č. OU-MT-OSZP-2025/004153-No zo dňa 24.07.2025, právoplatným dňa 09.08.2025, v ktorom bolo rozhodnuté, že zmena navrhovanej činnosti sa nebude posudzovať a na eliminovanie alebo zmiernenie vplyvu zmeny navrhovanej činnosti boli určené podmienky.
+
+Stavebník doručil špeciálnemu stavebnému úradu Vyhodnotenie spôsobu zapracovania podmienok určených v rozhodnutí vydanom v zisťovacom konaní č. OU-MT-OSZP-2025/004153-No zo dňa 24.07.2025, právoplatným dňa 09.08.2025, podľa zákona o posudzovaní, pre účely stavebného povolenia. Vo vyhodnotení boli primerane stupňu prípravy, druhu a rozsahu prác v etape prípravy zohľadnené konkrétne požiadavky vo vzťahu k navrhovanej činnosti, ktoré vyplynuli z procesu posudzovania vplyvov navrhovanej činnosti na životné prostredie.
+
+Útvar hlavného architekta mesta Martin, poverený zastupovať Mesto Martin ako orgán územného plánovania v územnoplánovacej činnosti, vrátane posudzovania stavieb z hľadiska územného plánu v zmysle Zriaďovacej listiny schválenej uznesením Mestského zastupiteľstva v Martine dňa 19.12.1996 pod č. 139/6 a Dodatku č. 1 schváleného uznesením Mestského zastupiteľstva v Martine dňa 15.12.2020 pod č. 261/20, vydal záväzné stanovisko č. ÚHAM/1428/2026-Lup/173 zo dňa 05.08.2026 pre špeciálny stavebný úrad, že stavba „NORTH GATE T42 „VEĽKÁ OBROBŇA"" je v súlade s platným ÚPN-SÚ Martin a jeho záväznými časťami.
+
+Špeciálny stavebný úrad listom zo dňa 29. 10. 2026 oznámil začatie stavebného konania verejnou vyhláškou a súčasne v zmysle § 61 ods. 2 zák. č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku v znení neskorších predpisov upustil od ústneho pojednávania, nakoľko sú mu dobre známe všetky okolnosti majúce vplyv na vydanie rozhodnutia. Na uplatnenie námietok a pripomienok stanovil lehotu 7 pracovných dní odo dňa prevzatia oznámenia. V oznámení špeciálny stavebný úrad riadne poučil dotknuté orgány a účastníkov konania o skutočnosti, že svoje námietky a pripomienky môžu uplatniť najneskôr do termínu, inak sa na ne neprihliadne.
+
+Špeciálny stavebný úrad podľa ustanovenia § 61 ods. 1 stavebného zákona, v súlade s § 38 ods. 2 zákona o posudzovaní, zverejnil dňa 29. 10. 2026 na úradnej tabuli Okresného úradu Martin, odboru starostlivosti o životné prostredie a na svojom webovom sídle Okresné úrady / Klientske centrá / Martin / Životné prostredie, Ministerstvo vnútra SR - Miestna štátna správa kópiu žiadosti o začatie povoľovacieho konania a zároveň zverejnil na úradnej tabuli Okresného úradu Martin, na svojom webovom sídle Okresné úrady / Klientske centrá / Martin / Životné prostredie, Ministerstvo vnútra SR - Miestna štátna správa a Elektronickej úradnej tabuli kópiu oznámenia o začatí stavebného konania.
+V súlade s § 58a ods. 4 stavebného zákona špeciálny stavebný úrad zverejnil kópiu žiadosti o stavebné povolenie a údaje o sprístupnení právoplatného rozhodnutia vydaného v zisťovacom konaní č. OU-MT-OSZP-2025/004153-No zo dňa 24.07.2025, na úradnej tabuli Okresného úradu Martin, odboru starostlivosti o životné prostredie a na jeho webovom sídle Okresné úrady / Klientske centrá / Martin / Životné prostredie, Ministerstvo vnútra SR - Miestna štátna správa.
+
+Špeciálny stavebný úrad zaslal listom č. OU-MT-OSZP-2026/016544-009-Va zo dňa 29.10.2026 Okresnému úradu Martin, odboru starostlivosti o životné prostredie, ako príslušnému orgánu, ktorý vydal rozhodnutie zo zisťovacieho konania v procese posudzovania vplyvov na životné prostredie, návrh na začatie konania v zmysle § 140c stavebného zákona. V zmysle §140c ods. 2 stavebného zákona zaslal príslušnému orgánu Oznámenie o začatí stavebného konania, písomné vyhodnotenie spôsobu zapracovania podmienok určených v rozhodnutí vydanom v zisťovacom konaní, kópiu žiadosti o stavebné povolenie a projektovú dokumentáciu stavby.
+
+Okresný úrad Martin, odbor starostlivosti o životné prostredie, orgán št. správy na posudzovanie vplyvov na životné prostredie, vydal záväzné stanovisko č. OU-MT-OSZP-2026/021312-Ha zo dňa 24.11.2026, v zmysle ktorého návrh na vydanie povolenia na zmenu stavby pred dokončením na vodnú stavbu podľa projektovej dokumentácie „NORTH GATE T42 „Veľká obrobňa" – OSI „E-J/1-15" SO 100 HELGEHEIM v rozsahu stavebných objektov E2-4 SO 400 Jednotná kanalizácia, E2-5 SO 401 Dažďová kanalizácia – zo striech a spevnených plôch, prečistených cez ORL, E2-5 SO 401 Dažďová kanalizácia – zo spevnených plôch" je z koncepčného hľadiska v súlade so zákonom o posudzovaní a s rozhodnutím vydaným v zisťovacom konaní č. OU-MT-OSZP-2025/004153-No zo dňa 24.07.2025 a s jeho podmienkami.
+
+V stanovenej lehote neboli správnemu orgánu doručené žiadne námietky a pripomienky k predmetnému konaniu.
+
+Ku konaniu boli predložené zmluvy:
+Zmluva o práve uložiť a prevádzkovať prípojku dažďovej kanalizácie uzavretá dňa 17.07.2026 medzi vlastníkom pozemku spoločnosťou Business Park Martin, s.r.o., Sládkovičova 6, 010 01 Žilina, IČO: 46 566 791 a stavebníkom stavby NORTH GATE IV, s.r.o., Sládkovičova 6, 010 01 Žilina, IČO: 54 669 961.
+Zmluva o práve stavby – v súvislosti s realizáciou stavebných objektov SO 201 Úprava existujúcich komunikácií a parkovísk, SO 400 Jednotná kanalizácia, SO 401 Dažďová kanalizácia uzavretá dňa 24.08.2026 spoločnosťou ZTS servis, s.r.o., Čsl. armády 3, 036 01 Martin, IČO: 51 287 111 a stavebníkom stavby NORTH GATE IV, s.r.o., Sládkovičova 6, 010 01 Žilina, IČO: 54 669 961.
+
+Špeciálny stavebný úrad, ako správny orgán, v priebehu stavebného konania preskúmal predloženú žiadosť z hľadísk uvedených v § 62 stavebného zákona a zistil, že stavba nie je v rozpore s verejnými záujmami chránenými stavebným zákonom a osobitnými predpismi, ani neprimerane nie sú obmedzené alebo ohrozené práva a oprávnené záujmy účastníkov konania, stavba je v súlade so zákonom o posudzovaní a s rozhodnutím vydaným v zisťovacom konaní č. OU-MT-OSZP-2025/004153-No zo dňa 24.07.2025 a s jeho podmienkami. Stavebný úrad v priebehu správneho konania nezistil dôvody, ktoré by bránili povoleniu stavby. Stanoviská účastníkov konania a dotknutých orgánov a správcov sietí boli zahrnuté do rozhodnutia.
+
+K stavebnému konaniu zaujali písomné stanoviská: Mesto Martin; OÚ Martin, OSŽP - odd. ŠVS, EIA; Útvar hlavného architekta mesta Martin; ESCO DISTRIBUČNÉ SÚSTAVY, a.s., Trnava; ZTS servis, s.r.o., Martin; GAYA s.r.o., Martin; OR HaZZ v Martine.
+
+Zo záväzných stanovísk dotknutých orgánov nevyplynuli žiadne negatívne alebo protichodné závery k povoleniu stavby. Dotknuté orgány vyslovili súhlas s realizáciou stavby a ich závery nie sú protirečivé ani navzájom sa vylučujúce.
+Stanoviská účastníkov konania a dotknutých organizácií boli zahrnuté do podmienok rozhodnutia.
+
+V zmysle § 8 ustanovenia zák. NR SR č. 145/1995 Z. z. o správnych poplatkoch v znení neskorších predpisov, položky č. 60 písm. g) sadzobníka správnych poplatkov, žiadateľ uhradil správny poplatok vo výške 800,- € bankovým prevodom.
+
+Na základe vyššie uvedených skutočností rozhodol Okresný úrad Martin, odbor starostlivosti o životné prostredie tak, ako je uvedené vo výroku tohto rozhodnutia.
+
+# Poučenie
+
+Proti tomuto rozhodnutiu je možné do 15 dní odo dňa jeho oznámenia v zmysle ustanovenia § 53 a § 54 zákona č. 71/1967 Zb. o správnom konaní v znení neskorších predpisov podať odvolanie na Okresný úrad Martin, odbor starostlivosti o životné prostredie.
+Toto rozhodnutie nie je možné preskúmať súdom, pokiaľ nebol vyčerpaný riadny opravný prostriedok.
+
+Doručuje sa formou verejnej vyhlášky:
+
+1. Účastníci konania, právnické osoby a fyzické osoby, ktorých vlastnícke práva alebo iné práva k pozemkom alebo stavbám, ako aj susedným pozemkom a stavbám môžu byť rozhodnutím priamo dotknuté.
+2. Zainteresovaná verejnosť podľa § 24 ods. 2 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov v zmysle rozhodnutia vydaného v zisťovacom konaní č. OU-MT-OSZP-2025/004153-No zo dňa 24.07.2025.
+
+Toto rozhodnutie má charakter verejnej vyhlášky, musí byť vyvesené po dobu 15 dní na úradných tabuliach Mesta Martin a Okresného úradu Martin podľa ustanovenia § 26 ods. 2 správneho poriadku. Posledný deň lehoty vyvesenia je dňom doručenia. Zároveň žiadame o zverejnenie verejnej vyhlášky aj iným spôsobom v mieste obvyklým podľa § 26 ods. 2 Správneho poriadku.
+
+Vyvesené dňa: ........................................ Zvesené dňa: ..................................................
+
+............................................................. ..................................................................
+Pečiatka a podpis oprávnenej osoby Pečiatka a podpis oprávnenej osoby
+
+Po uplynutí doby určenej na vyvesenie žiadame, aby bola verejná vyhláška vrátená späť s vyznačením uvedených údajov.
+
+Ing. Miroslav Matula
+vedúci odboru
+
+*Informatívna poznámka - tento dokument bol vytvorený elektronicky orgánom verejnej moci*
+IČO: 00151866 Sufix: 10116
+
+**Doručuje sa**
+NORTH GATE IV, s. r. o., Sládkovičova 6, 010 01 Žilina, Slovenská republika
+Mesto Martin, Nám. S. H. Vajanského 1, 036 49 Martin, Slovenská republika
+AVA architecture s.r.o., Slovenských partizánov 5033/73, 017 01 Považská Bystrica, Slovenská republika
+
+**Na vedomie**
+ZTS servis, s.r.o., Čsl. armády 3, Martin
+Turčianska vodárenská spoločnosť, a.s., Kuzmányho 25, 036 80 Martin 1
+Stredoslovenská distribučná, a.s., Pri Rajčianke 2927/8, 010 47 Žilina 1
+Slovak Telekom, a.s., Bajkalská 28, Bratislava
+ESCO Distribučné sústavy a.s., Františkánska, Trnava
+
+Originál tohto dokumentu obsahuje ďalších 1 strán, ktoré ale neboli prevedené do textu.

@@ -1,0 +1,97 @@
+{
+  "cislo_konania_spisu": "OU-SC-OSZP/2026/003486-VY-70-Ry (2025/017594)",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Podmienky, vyjadrenie a námietky možno podať písomne alebo ústne najneskôr 8 dní od doručenia, inak sa na ne nebude prihliadať."
+  },
+  "ziadatel_navrhovatel": "Obec Bernolákovo",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Senec",
+    "obec": "Bernolákovo",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Bernolákovo",
+        "parcely": [
+          {
+            "typ": "E",
+            "cisla": [
+              "2739/17",
+              "2739/18",
+              "2740",
+              "2741/1"
+            ]
+          },
+          {
+            "typ": "C",
+            "cisla": [
+              "2741/698"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Nálepkova ulica",
+    "nazov_lokality_norm": "Nálepkova, Bernolákovo"
+  },
+  "typ_dokumentu": "Oznámenie o začatí vodoprávneho konania - verejnou vyhláškou",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "predĺženie splaškovej kanalizácie",
+    "vodná stavba"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 73 ods. 4",
+        "§ 73 ods. 6"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z.z.",
+      "paragrafy": [
+        "§ 2 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon (zákon o územnom plánovaní a stavebnom poriadku)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 61 ods. 4",
+        "§ 61 ods. 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 26 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Bernolákovo žiada o povolenie vodnej stavby – predĺženie splaškovej kanalizácie (vetva D) na Nálepkovej ulici v Bernolákove na parcelách KN E a C v k.ú. Bernolákovo. Dokument oznamuje začatie vodoprávneho konania verejnou vyhláškou, pripomienky možno podať do 8 dní od doručenia. Dokument sa nezmieňuje o zasahovaní do chráneného územia."
+}

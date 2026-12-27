@@ -1,7 +1,17 @@
 [
   {
-    "date": "2026-12-15 13:36:49",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582186 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=50&odbor=10&sekcia=uradna-tabula&subor=582186): Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Revúca/582186/orig.bin"
+    "date": "2026-12-27 18:46:26",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['2280', '2279', '2277', '2276', '2274', '2273', '2275', '2282', '2284', '2283', '2288', '2290', '2264', '2259/1', '2292', '2291']}' v KU 'Tornaľa' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:46:26",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['451/3', '451/2', '451/6', '451/5', '451/9', '451/10', '451/13', '451/12', '21/3', '24/3', '24/2', '452/5', '452/10', '452/16', '557/1', '1/2', '734', '452/18', '557/2']}' v KU 'Tornaľa' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:46:28",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
   }
 ]

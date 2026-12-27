@@ -1,0 +1,72 @@
+{
+  "cislo_konania_spisu": "OU-MT-OSZP-2026/019933-016-Ad",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Hplus, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Martin",
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "IBV Role koncom V3 Tomčany",
+    "nazov_lokality_norm": "Tomčany"
+  },
+  "typ_dokumentu": "Informácia pre verejnosť podľa § 24 ods. 1 písm. i) zákona o posudzovaní vplyvov na ŽP o podanom odvolaní proti záväznému stanovisku zo zisťovacieho konania",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "individuálna bytová výstavba"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia/detail/ibv-role-koncom-v3-tomcany",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 24 ods. 1 písm. i)",
+        "§ 3 písm. l)",
+        "§ 56 písm. b)",
+        "§ 30 ods. 1",
+        "§ 30 ods. 3 písm. a)",
+        "§ 30 ods. 3 písm. c)",
+        "§ 30 ods. 4",
+        "§ 30 ods. 8",
+        "§ 30 ods. 15"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 1 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Martin informuje verejnosť o podanom odvolaní pána Juraja Lipku proti záväznému stanovisku zo zisťovacieho konania č. OU-MT-OSZP-2026/019933-016-Ad zo dňa 30.11.2026 k navrhovanej individuálnej bytovej výstavbe „IBV Role koncom V3 Tomčany“ navrhovateľa Hplus, a.s. Dokument sa netýka lesných zásahov ani chránených území a neuvádza rozsah zásahu, lokalitu ani dotknuté druhy. Odvolací orgán o odvolaní rozhodne v lehote do 21 dní od jeho postúpenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

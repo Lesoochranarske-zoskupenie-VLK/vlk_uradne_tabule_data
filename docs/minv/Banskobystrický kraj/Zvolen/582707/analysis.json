@@ -1,0 +1,131 @@
+{
+  "cislo_konania_spisu": "OU-ZV-OSZP-2026/026306-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "Účastníci konania môžu svoje námietky uplatniť najneskôr do 8 dní odo dňa doručenia tohto oznámenia, inak sa na ne neprihliadne."
+  },
+  "ziadatel_navrhovatel": "Mesto Sliač, ul. Letecká č. 1, 962 31 Sliač, IČO 00320277",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Zvolen",
+    "obec": "Sliač",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Rybáre",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "842/7",
+              "34/3",
+              "40",
+              "840",
+              "841",
+              "823/1",
+              "17/1",
+              "18"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "1833",
+              "29/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Továrenská ulica, Mlynská ulica",
+    "nazov_lokality_norm": "Továrenská, Sliač"
+  },
+  "typ_dokumentu": "Verejná vyhláška - Upovedomenie o začatí vodoprávneho konania o predĺžení termínu ukončenia vodnej stavby",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "predĺženie termínu ukončenia vodnej stavby",
+    "splašková kanalizácia"
+  ],
+  "rozsah_zasahu": "Kanalizačný zberač A DN 300 z PVC, dĺžka 344,78 m (SO 02 Továrenská ulica) a kanalizačný zberač A-1 DN 300 z PVC, dĺžka 72,15 m (SO 03 Mlynská ulica); predĺženie termínu dokončenia do konca 12/2028.",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 26 ods. 1",
+        "§ 61 písm. c)",
+        "§ 73 ods. 4",
+        "§ 73 ods. 5",
+        "§ 73 ods. 6"
+      ]
+    },
+    {
+      "nazov": "stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 61 ods. 2",
+        "§ 68 ods. 1",
+        "§ 69 ods. 1"
+      ]
+    },
+    {
+      "nazov": "zákon o územnom plánovaní a stavebnom poriadku (zmena stavebného zákona)",
+      "cislo": "25/2025 Z.z.",
+      "paragrafy": [
+        "§ 84 ods. 6"
+      ]
+    },
+    {
+      "nazov": "správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 17",
+        "§ 18 ods. 3",
+        "§ 26 ods. 1",
+        "§ 26 ods. 2",
+        "§ 33 ods. 2"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z.z.",
+      "paragrafy": [
+        "§ 4 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Obchodný zákonník",
+      "cislo": "513/1991 Zb.",
+      "paragrafy": [
+        "§ 269 ods. 2"
+      ]
+    },
+    {
+      "nazov": "zákon o e-Governmente",
+      "cislo": null,
+      "paragrafy": [
+        "§ 34 ods. 2 písm. a)"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Zvolen upovedomuje o začatí vodoprávneho konania o predĺžení termínu dokončenia kanalizácie Továrenská a Mlynská ulica v Sliači do konca 12/2028, pričom ústne pojednávanie a miestne zisťovanie sú upustené. Ide o zásah v intraviláne obce na pozemkoch v k.ú. Rybáre, bez zásahu do drevín a bez zmienky o chránenom území. Námietky účastníci konania môžu podať do 8 dní od doručenia oznámenia."
+}

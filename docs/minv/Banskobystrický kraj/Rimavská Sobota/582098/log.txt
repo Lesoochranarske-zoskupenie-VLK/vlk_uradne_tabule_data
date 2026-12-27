@@ -12,3 +12,58 @@ Traceback (most recent call last):
     raise RuntimeError(f"Nepodporovaný typ súboru pre konverziu na text: {source_file_path}")
 RuntimeError: Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Rimavská Sobota/582098/orig.bin
 [ERROR]: Zlyhalo spracovanie dokumentu 582098 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Rimavská Sobota/582098/orig.bin
+[2026-12-27 18:47:39] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Rimavská Sobota/582098'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Rimavská Sobota/582098/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Rimavská Sobota/582098/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 1 ods. 1 písm. c)' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5 ods. 1' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 1 písm. e)' zákona '180/2013 Z. z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, ako správny orgán podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 4 ods. 1' zákona '180/2013 Z. z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, ako správny orgán podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 53 ods. 1 písm. c)' zákona '24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov Okresný úrad Rimavská S'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 56 písm. b)' zákona '24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov Okresný úrad Rimavská S'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods.12' zákona '24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov pre zmenu navrhovanej č'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 30 ods. 1' zákona 'o posudzovaní vplyvov proti záväznému stanovisku zo zisťovacieho konania môže podať odvolanie navrhovateľ, dotknutá verejnosť a dotknutá obec, na ktor'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 30 ods. 2' zákona 'o posudzovaní vplyvov navrhovateľ a dotknutá obec, na ktorej území sa má navrhovaná činnosť alebo jej zmena realizovať, môžu podať odvolanie v lehote'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 30 ods. 7' zákona 'v odvolaní odvolateľ uvedie, v čom spočíva rozpor s právnymi predpismi alebo nesprávnosť rozhodnutia alebo konania, ktoré záväznému stanovisku zo zisť'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 29 ods. 20' zákona 'o posudzovaní vplyvov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 písm. t)' zákona 'sa môže žalobou podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 178 ods. 3' zákona 'Správneho súdneho poriadku domáhať zrušenia záväzného stanoviska zo zisťovacieho konania vydaného podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'odseku 16' zákona 'ktorým sa určilo, že navrhovaná činnosť alebo jej zmena sa nebude posudzovať podľa tohto zákona, a napadnúť jeho vecnú alebo procesnú zákonnosť. Toto'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 9 ods. 2 písm. a)' zákona '272/2016 Z. z. Zastúpená osoba: Ministerstvo vnútra Slovenskej republiky SK IČO 00151866 Spôsob autorizácie: kvalifikovaný elektronický podpis vyhotov'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Rimavská Sobota/582098/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0029414}
+LLM_tokens: {"input": 9524, "output": 3978, "total": 13502, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Rimavská Sobota/582098/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Rimavská Sobota/582098/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Banskobystrický kraj', 'okres': 'Rimavská Sobota', 'obec': 'Hubovo', 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+data: {'kraj': 'Banskobystrický kraj', 'okres': 'Rimavská Sobota', 'obec': 'Hubovo', 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+Fallback to OBEC: Hubovo
+_get_nationalCadastralZoningReferences() norm_kraj: banskobystricky norm_okres: rimavska sobota norm_obec: hubovo norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'820083'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.28 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582098 ---
+  download_and_text   :   1.39 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  14.88 s
+  gis_processing      :   0.29 s
+  CELKOVÝ ČAS         :  16.56 s
+------------------------------------------
+Dokument 582098 bol úspešne spracovaný.

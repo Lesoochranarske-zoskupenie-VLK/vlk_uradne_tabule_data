@@ -1,0 +1,168 @@
+{
+  "cislo_konania_spisu": "OU-SV-OSZP-2026/001321-004",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-15",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "účastníci konania a dotknuté orgány môžu svoje návrhy, pripomienky a námietky uplatniť najneskoršie pri ústnom pojednávaní dňa 26.01.2027 o 10.00 hod."
+  },
+  "ziadatel_navrhovatel": "Obec Zemplínske Hámre",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Snina",
+    "obec": "Zemplínske Hámre",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Zemplínske Hámre",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "491/5",
+              "458/5",
+              "454/5",
+              "453/5",
+              "449/5",
+              "2245",
+              "2186",
+              "2210"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "ul. Banícka",
+    "nazov_lokality_norm": "Banícka, Zemplínske Hámre"
+  },
+  "typ_dokumentu": "Verejná vyhláška - upovedomenie o začatí vodoprávneho konania, pozvanie na ústne pojednávanie",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rozšírenie verejného vodovodu",
+    "rozšírenie verejnej kanalizácie",
+    "vodná stavba"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 26 ods. 1",
+        "§ 26 ods. 3",
+        "§ 26 ods. 4",
+        "§ 58 písm. c)",
+        "§ 61 písm. a)",
+        "§ 61 písm. c)",
+        "§ 71 ods. 1",
+        "§ 73 ods. 1",
+        "§ 73 ods. 4",
+        "§ 73 ods. 6"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 16 ods. 3",
+        "§ 48",
+        "§ 51",
+        "§ 51 ods. 2",
+        "§ 52 ods. 4",
+        "§ 52 ods. 5",
+        "§ 52 ods. 6"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18 ods. 3",
+        "§ 21",
+        "§ 23 ods. 1",
+        "§ 33 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z.z.",
+      "paragrafy": [
+        "§ 3 ods. 1 písm. e)"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Zemplínske Hámre žiada o povolenie zhotoviť vodnú stavbu „Rozšírenie verejného vodovodu a verejnej kanalizácie - Zemplínske Hámre, ul. Banícka“ na parcelách v k.ú. Zemplínske Hámre. Okresný úrad Snina oznamuje začatie vodoprávneho konania a nariaďuje ústne pojednávanie na 26.01.2027. Zásah sa týka zastavaného územia obce a dokument neuvádza žiadne chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Zemplínske Hámre, okres Snina, Prešovský kraj, 067 77, Slovensko",
+          "NAZOV_UEV": "Morské oko",
+          "KOD_UEV": "SKUEV0209"
+        },
+        {
+          "parcel_label": "Zemplínske Hámre, okres Snina, Prešovský kraj, 067 77, Slovensko",
+          "NAZOV_UEV": "Morské oko",
+          "KOD_UEV": "SKUEV0209"
+        },
+        {
+          "parcel_label": "Zemplínske Hámre, okres Snina, Prešovský kraj, 067 77, Slovensko",
+          "NAZOV_UEV": "Morské oko",
+          "KOD_UEV": "SKUEV0209"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Zemplínske Hámre, okres Snina, Prešovský kraj, 067 77, Slovensko",
+          "NATIONALSI": "SKUEV0209",
+          "SITETITLE_": "Morské oko"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Zemplínske Hámre, okres Snina, Prešovský kraj, 067 77, Slovensko",
+          "NATIONALSI": "1254",
+          "SITETITLE_": "PR Vihorlatský prales"
+        },
+        {
+          "parcel_label": "Zemplínske Hámre, okres Snina, Prešovský kraj, 067 77, Slovensko",
+          "NATIONALSI": "1254",
+          "SITETITLE_": "OP PR Vihorlatský prales"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Zemplínske Hámre, okres Snina, Prešovský kraj, 067 77, Slovensko",
+          "NATIONALSI": "SKCHVU035",
+          "SITETITLE_": "Vihorlatské vrchy"
+        }
+      ],
+      "UNESCO": [
+        {
+          "parcel_label": "Zemplínske Hámre, okres Snina, Prešovský kraj, 067 77, Slovensko",
+          "Nazov_chra": "Karpatske bukove pralesy a stare bukove lesy Nemecka",
+          "Kod_chrane": "UN02"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

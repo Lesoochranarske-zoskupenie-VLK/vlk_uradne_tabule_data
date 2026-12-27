@@ -1,0 +1,119 @@
+{
+  "cislo_konania_spisu": "OU-TS-OSZP-2026/001111-004",
+  "cislo_rozhodnutia": "OU-TS-OSZP-2026/001111-0008846/2026",
+  "datum_dokumentu": "2026-12-10",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "Odvolanie v lehote 15 dní odo dňa doručenia písomného vyhotovenia rozhodnutia účastníkovi konania"
+  },
+  "ziadatel_navrhovatel": "RODACH, s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Tvrdošín",
+    "obec": "Zuberec",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Zuberec",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1337/1"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "11892"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "lokalita Lán",
+    "nazov_lokality_norm": "Lán"
+  },
+  "typ_dokumentu": "Rozhodnutie - povolenie na uskutočnenie vodnej stavby (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rozšírenie verejného vodovodu (vodná stavba SO-01 Vodovod)",
+    "výkopové práce strojne",
+    "uloženie potrubia HD-PE DN100 do ryhy",
+    "podzemný hydrant DN80",
+    "tlaková skúška a prepláchnutie vodovodu"
+  ],
+  "rozsah_zasahu": "dĺžka vodovodného radu 64,00 m (HD-PE, DN100)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26",
+        "§ 39",
+        "§ 52",
+        "§ 61"
+      ]
+    },
+    {
+      "nazov": "stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 39",
+        "§ 39a",
+        "§ 44",
+        "§ 46c",
+        "§ 62",
+        "§ 66",
+        "§ 75",
+        "§ 76",
+        "§ 79",
+        "§ 117",
+        "§ 120",
+        "§ 140"
+      ]
+    },
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 46",
+        "§ 53",
+        "§ 54"
+      ]
+    },
+    {
+      "nazov": "zákon o verejných vodovodoch a verejných kanalizáciách",
+      "cislo": "442/2002 Z. z.",
+      "paragrafy": [
+        "§ 3 ods. 1",
+        "§ 15 ods. 4",
+        "§ 15 ods. 5"
+      ]
+    },
+    {
+      "nazov": "zákon o energetike",
+      "cislo": "251/2012 Z. z.",
+      "paragrafy": [
+        "§ 79",
+        "§ 80"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Tvrdošín vydal verejnú vyhlášku o povolení na uskutočnenie vodnej stavby „Zuberec – lokalita Lán. Rozšírenie vodovodu“ (SO-01 Vodovod, HD-PE DN100, dĺžka 64,00 m) pre spoločnosť RODACH, s.r.o., na pozemkoch parc. č. 1337/1 (C-KN) a 11892 (E-KN) v k.ú. Zuberec, určených na zásobovanie rodinných domov pitnou vodou. Dokument nespomína žiadne chránené územie ani stupeň ochrany; zásah spočíva v strojových výkopových prácach a uložení potrubia."
+}

@@ -1,7 +1,12 @@
 [
   {
-    "date": "2026-12-23 22:25:51",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582783 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=1&odbor=10&sekcia=uradna-tabula&subor=582783): Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+    "date": "2026-12-27 18:51:03",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': None, 'cisla': ['3021/79', '3021/134', '3021/135', '3021/289', '3021/290', '3021/291', '3021/292', '3021/369']}' v KU 'Petržalka' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:51:03",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
   }
 ]

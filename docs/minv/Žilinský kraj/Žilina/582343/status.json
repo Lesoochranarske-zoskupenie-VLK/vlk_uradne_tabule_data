@@ -1,7 +1,12 @@
 [
   {
-    "date": "2026-12-15 13:38:12",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582343 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=582343): Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Žilina/582343/orig.bin"
+    "date": "2026-12-27 19:40:57",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['1091/16', '1092/16', '1092/4', '1091/15', '1092/15', '1092/37', '1092/46', '1097/22', '1053/1', '1053/4', '1052/149', '1052/148', '1052/39', '1052/147', '1284/21', '1284/22', '1284/23', '1284/24', '1284/2', '1284/10', '1284/3', '1284/6', '1284/7', '1092/1', '1097/1', '1097/14', '1096', '1109/2', '1097/12', '1097/11']}' v KU 'Dolný Hričov' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:40:57",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
   }
 ]

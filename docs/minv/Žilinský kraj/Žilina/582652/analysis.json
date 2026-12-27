@@ -1,0 +1,111 @@
+{
+  "cislo_konania_spisu": "OU-ZA-OSZP3-2026/100291-003",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-14",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Účastníci konania a dotknuté orgány môžu svoje námietky a stanoviská uplatniť najneskôr do 15 dní od doručenia tohto oznámenia. Na neskôr podané námietky a pripomienky sa neprihliadne."
+  },
+  "ziadatel_navrhovatel": "Ing. František Kurej PhD.",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Žilina",
+    "obec": "Bitarová",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Bitarová",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "280/21",
+              "277/2",
+              "277/1",
+              "278/3",
+              "277/3",
+              "278/2",
+              "280/25",
+              "280/24",
+              "280/23",
+              "280/22",
+              "280/1",
+              "474/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Bitarová",
+    "nazov_lokality_norm": "Bitarová"
+  },
+  "typ_dokumentu": "Oznámenie o začatí stavebného konania a upustení od ústneho pojednávania",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "dažďová kanalizácia",
+    "vsakovanie (Dažďová kanalizácia+ vsaky)",
+    "5 nádrží na odvedenie vôd",
+    "zaústenie do povrchových vôd"
+  ],
+  "rozsah_zasahu": "Výstavba dažďovej kanalizácie a 5 nádrží na odvedenie vôd zo striech 5 rodinných domov a komunikácie, v rámci novostavby 5 rodinných domov",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Stavebný zákon (zákon o územnom plánovaní a stavebnom poriadku)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 117",
+        "§ 120",
+        "§ 61"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon (zákon o vodách)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26",
+        "§ 21",
+        "§ 73",
+        "§ 61 písm. c)"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 26 ods. 1",
+        "§ 26 ods. 2",
+        "§ 33 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 2",
+        "§ 4"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    }
+  ],
+  "zhrnutie": "Oznámenie o začatí stavebného konania na stavbu dažďovej kanalizácie a vsakov s 5 nádržami pre novostavbu 5 rodinných domov v Bitarovej, na parcelách v k.ú. Bitarová. Dokument neobsahuje zmienku o zásahu do lesa ani do chráneného územia. Vyjadrenia účastníkov konania sa podávajú do 15 dní od doručenia oznámenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

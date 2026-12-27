@@ -1,0 +1,79 @@
+{
+  "cislo_konania_spisu": "OU-KE-OSZP3-2026/081895",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-23",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "na potvrdenie záujmu byť zúčastnenou osobou v konaní 5 pracovných dní od zverejnenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "Mestská časť Košice – Sídlisko KVP, Trieda KVP č. 1, 040 23 Košice",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Košice",
+    "obec": "Košice",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Grunt",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3672",
+              "3671",
+              "3670",
+              "3673",
+              "3679/1",
+              "3677",
+              "3676",
+              "3675",
+              "3655",
+              "1624/589"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Stierova ulica",
+    "nazov_lokality_norm": "Stierova, Košice"
+  },
+  "typ_dokumentu": "Oznámenie o začatí správneho konania (žiadosť o zmenu rozhodnutia – zmena termínu výrubu)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub stromov",
+    "výrub krovitých porastov",
+    "zmena termínu uskutočnenia výrubu",
+    "náhradná výsadba stromov"
+  ],
+  "rozsah_zasahu": "výrub 11 ks stromov (1 ks smrek obyčajný s obvodom 88 cm, 3 ks smrek obyčajný s obvodmi 79, 80, 82 cm, 1 ks smrek obyčajný s obvodom 99 cm, 3 ks breza previsnutá, 1 ks borovica lesná, 1 ks borovica čierna, 1 ks pagaštan konský) a 133 m2 krovitých porastov; náhradná výsadba 49 ks stromov",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "hniezdiace vtáctvo",
+    "smrek obyčajný (Picea abies)",
+    "breza previsnutá (Betula pendula)",
+    "borovica lesná (Pinus sylvestris)",
+    "borovica čierna (Pinus nigra)",
+    "pagaštan konský (Aesculus hippocastanum)",
+    "krovité porasty (nátržník, zemolez, zlatovka, trojpuk)"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "82 ods. 7",
+        "82 ods. 6",
+        "47 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Mestská časť Košice – Sídlisko KVP žiada o zmenu termínu výrubu, ktorý bol pôvodne povolený rozhodnutím OU-KE-OSZP3-2023/024661-017, pričom rozsah výrubu (11 stromov a 133 m2 krovitých porastov) a náhradnej výsadby (49 stromov) sa nemení. Zásah sa nachádza na lokalite Stierova ulica v Košiciach v zastavanom území, v súvise so stavbou riešenia statickej dopravy. V dokumente nie je uvedené, že by zásah zasahoval chránené územie."
+}

@@ -1,7 +1,12 @@
 [
   {
-    "date": "2026-12-21 23:58:07",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582688 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=2&odbor=10&sekcia=uradna-tabula&subor=582688): Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+    "date": "2026-12-27 18:59:59",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['4665/3', '700/26', '700/113', '700/286', '700/25', '700/...', '704/1', '704/3', '704/4', '704/17', '2/1', '5849', '5854', '2976/1', '2976/4', '2971', '3100/1', '3100/11', '3100/18', '57', '213/3', '375', '3060/1', '3060/2', '3040/3', '22']}' v KU 'Plavecký Mikuláš' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 18:59:59",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['3203', '2974', '2970', '2979/1', '4728', '4475', '4476', '5084', '5062/2', '4740', '3193', '3077', '3076', '3073', '3072', '3069', '3057/1', '3056/2', '3054', '3053', '3050', '3048', '3045', '3044', '3041/2', '3041/1', '3036', '302']}' v KU 'Plavecký Mikuláš' sa nenašli dáta."
   }
 ]

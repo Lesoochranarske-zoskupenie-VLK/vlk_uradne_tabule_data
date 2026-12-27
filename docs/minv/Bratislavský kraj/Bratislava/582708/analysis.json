@@ -1,0 +1,73 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/645313VAD",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-21",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Železnice Slovenskej republiky, Oblastné riaditeľstvo Trnava, SMSÚ ŽTS TO Bratislava",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Staré Mesto",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "21229/73"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o plánovanom uskutočnení výrubu",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": "4000 m2 drevín",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 68 písm. g)",
+        "§ 68 písm. h)",
+        "§ 47 ods. 7",
+        "§ 47 ods. 8",
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o dráhach",
+      "cislo": "513/2009 Z. z.",
+      "paragrafy": [
+        "§ 4 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Železnice Slovenskej republiky oznamujú plánovaný výrub drevín na ploche 4000 m2 na pozemku parc. č. 21229/73 v k. ú. Staré Mesto v Bratislave z dôvodu ohrozenia bezpečnosti železničnej dopravy. Dokument neuvádza, či výrub zasahuje chránené územie. Orgán ochrany prírody môže výrub obmedziť, zakázať alebo určiť jeho podmienky v lehote 15 pracovných dní od doručenia oznámenia."
+}

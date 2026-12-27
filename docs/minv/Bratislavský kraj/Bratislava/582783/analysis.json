@@ -1,0 +1,103 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Verejnosť môže doručiť svoje písomné stanovisko k zámeru do 21 dní od zverejnenia zámeru v centrálnom informačnom systéme"
+  },
+  "ziadatel_navrhovatel": "SAIDA invest s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava V.",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Petržalka",
+        "parcely": [
+          {
+            "typ": null,
+            "cisla": [
+              "3021/79",
+              "3021/134",
+              "3021/135",
+              "3021/289",
+              "3021/290",
+              "3021/291",
+              "3021/292",
+              "3021/369"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Informácia pre verejnosť k zámeru navrhovanej činnosti (zisťovacie konanie)",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "výstavba športového jazdeckého areálu",
+    "výstavba jazdeckej haly s ustajnením a zázemím",
+    "výstavba budovy ustajnenia a hospodárskeho zázemia",
+    "výstavba klubovej budovy",
+    "tréningové plochy koní (kolotoč, dve kruhovky a výbehy)",
+    "vytvorenie 35 parkovacích miest"
+  ],
+  "rozsah_zasahu": "44 miest na ustajnenie jazdeckých koní (44 VDJ), 35 parkovacích miest",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia/detail/sportovy-jazdecky-areal",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 3 písm. l)",
+        "§ 3 písm. t)",
+        "§ 18 ods. 2 písm. b)",
+        "§ 24 ods. 1",
+        "§ 29 ods. 1 písm. a)",
+        "§ 29 ods. 3",
+        "§ 29 ods. 6",
+        "§ 29 ods. 16",
+        "§ 30 ods. 1",
+        "§ 30 ods. 2",
+        "§ 30 ods. 7",
+        "§ 38 ods. 3",
+        "§ 38 ods. 4",
+        "§ 56 písm. b)",
+        "§ 64 písm. f)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon (Zákon o územnom plánovaní a stavebnom poriadku)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z. z.",
+      "paragrafy": [
+        "§ 178 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Spoločnosť SAIDA invest s.r.o. navrhuje výstavbu a prevádzku športového jazdeckého areálu v Bratislave-Petržalke (k.ú. Petržalka, 8 parciel) s jazdeckou halou, ustajnením pre 44 koní, tréningovými plochami a 35 parkovacími miestami. Dokument oznamuje začatie zisťovacieho konania, do ktorého môže verejnosť podať stanovisko do 21 dní od zverejnenia zámeru. Dokument neuvádza, či územie zasahuje chránené územie."
+}

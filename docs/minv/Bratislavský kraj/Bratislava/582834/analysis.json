@@ -1,0 +1,110 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Verejnosť môže doručiť svoje písomné stanovisko k zámeru do 21 dní od zverejnenia zámeru v centrálnom informačnom systéme."
+  },
+  "ziadatel_navrhovatel": "BRAMI Estate s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava III",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Nové Mesto",
+        "parcely": [
+          {
+            "typ": null,
+            "cisla": [
+              "11489/1",
+              "11489/2",
+              "11489/3"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Račianska ulica",
+    "nazov_lokality_norm": "Račianska, Bratislava"
+  },
+  "typ_dokumentu": "Informácia pre verejnosť podľa § 24 ods. 1 zákona o posudzovaní k zámeru navrhovanej činnosti",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "výstavba bytového domu",
+    "výstavba podzemného parkovania (dvojpodlažný suterén)",
+    "areál pneuservisu MIKONA s umyvárňou (existujúci areál)"
+  ],
+  "rozsah_zasahu": "Bytový dom s ôsmimi nadzemnými a dvoma podzemnými podlažiami",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia/detail/bd-racianska",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 3 písm. l)",
+        "§ 3 písm. t)",
+        "§ 18 ods. 2 písm. b)",
+        "§ 24 ods. 1",
+        "§ 29 ods. 1 písm. a)",
+        "§ 29 ods. 3",
+        "§ 29 ods. 5",
+        "§ 29 ods. 6",
+        "§ 29 ods. 16",
+        "§ 30 ods. 1",
+        "§ 30 ods. 2",
+        "§ 30 ods. 7",
+        "§ 38 ods. 3",
+        "§ 38 ods. 4",
+        "§ 56 písm. b)",
+        "§ 64 písm. f)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane ovzdušia",
+      "cislo": "146/2023 Z. z.",
+      "paragrafy": [
+        "§ 26 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z. z.",
+      "paragrafy": [
+        "§ 178 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Ide o zisťovacie konanie k zámeru výstavby bytového domu s ôsmimi nadzemnými a dvoma podzemnými podlažiami na Račianskej ulici v Bratislave (k. ú. Nové Mesto) na mieste jestvujúceho areálu pneuservisu MIKONA. Pozemky sú podľa dokumentu v zastavanom území obce a dokument neuvádza zasahovanie do chráneného územia."
+}

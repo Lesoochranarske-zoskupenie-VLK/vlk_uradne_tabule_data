@@ -1,7 +1,7 @@
 [
   {
-    "date": "2026-12-18 21:27:26",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582627 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=14&odbor=10&sekcia=uradna-tabula&subor=582627): Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+    "date": "2026-12-27 19:22:41",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': None, 'cisla': ['3534/1', '3489/1', '3489/27', '3489/21', '4163/10', '4163/13']}' v KU 'Kálnica' sa nenašli dáta."
   }
 ]

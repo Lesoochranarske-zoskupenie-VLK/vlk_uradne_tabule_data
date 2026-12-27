@@ -1,0 +1,132 @@
+{
+  "cislo_konania_spisu": "OU-MT-OSZP-2026/025390",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-23",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Možnosť prihlásenia sa do konania je ukončená termínom zverejňovania (4. 1. 2027). Po tomto termíne nie je možné sa do konania prihlásiť."
+  },
+  "ziadatel_navrhovatel": "Miroslav K., Opava, ČR",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Martin",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Sklabinský Podzámok",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "241/22"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "pozemok parc. č. KN C 241/22 v k. ú. Sklabinský Podzámok",
+    "nazov_lokality_norm": "Sklabinský Podzámok"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania (zverejnenie informácie o konaní o výrub dreviny)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub smrekov"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "smrek"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "47",
+        "47 ods. 3",
+        "82",
+        "82 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny (zúčastnená osoba, odkaz v pozn. 114)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "15a"
+      ]
+    }
+  ],
+  "zhrnutie": "Oznámenie o začatí konania o vydanie rozhodnutia o výrube smrekov na pozemku parc. č. KN C 241/22 v k. ú. Sklabinský Podzámok, okres Martin, podľa § 47 ods. 3 zákona č. 543/2002 Z. z. Žiadateľom je Miroslav K. z Opavy (ČR). Rozsah výrubu nie je v dokumente uvedený a dokument neuvádza, či sa lokalita nachádza v chránenom území. Možnosť prihlásenia sa do konania trvá do 4. 1. 2027.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Sklabinský Podzámok, okres Martin, Žilinský kraj, Slovensko",
+          "NAZOV_UEV": "Veľká Fatra",
+          "KOD_UEV": "SKUEV0238"
+        },
+        {
+          "parcel_label": "Sklabinský Podzámok, okres Martin, Žilinský kraj, Slovensko",
+          "NAZOV_UEV": "Veľká Fatra",
+          "KOD_UEV": "SKUEV0238"
+        },
+        {
+          "parcel_label": "Sklabinský Podzámok, okres Martin, Žilinský kraj, Slovensko",
+          "NAZOV_UEV": "Veľká Fatra",
+          "KOD_UEV": "SKUEV0238"
+        },
+        {
+          "parcel_label": "Sklabinský Podzámok, okres Martin, Žilinský kraj, Slovensko",
+          "NAZOV_UEV": "Veľká Fatra",
+          "KOD_UEV": "SKUEV0238"
+        },
+        {
+          "parcel_label": "Sklabinský Podzámok, okres Martin, Žilinský kraj, Slovensko",
+          "NAZOV_UEV": "Veľká Fatra",
+          "KOD_UEV": "SKUEV0238"
+        },
+        {
+          "parcel_label": "Sklabinský Podzámok, okres Martin, Žilinský kraj, Slovensko",
+          "NAZOV_UEV": "Veľká Fatra",
+          "KOD_UEV": "SKUEV0238"
+        },
+        {
+          "parcel_label": "Sklabinský Podzámok, okres Martin, Žilinský kraj, Slovensko",
+          "NAZOV_UEV": "Veľká Fatra",
+          "KOD_UEV": "SKUEV0238"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Sklabinský Podzámok, okres Martin, Žilinský kraj, Slovensko",
+          "NATIONALSI": "SKUEV0238",
+          "SITETITLE_": "Veľká Fatra"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Sklabinský Podzámok, okres Martin, Žilinský kraj, Slovensko",
+          "NATIONALSI": "300",
+          "SITETITLE_": "PR Katova skala"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Sklabinský Podzámok, okres Martin, Žilinský kraj, Slovensko",
+          "NATIONALSI": "SKCHVU033",
+          "SITETITLE_": "Veľká Fatra"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

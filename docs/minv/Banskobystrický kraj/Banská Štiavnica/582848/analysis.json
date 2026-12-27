@@ -1,0 +1,66 @@
+{
+  "cislo_konania_spisu": "OU-BS-OSZP-2026/001955-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Slovenský vodohospodársky podnik, š.p., OZ Povodie Hrona",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Banská Štiavnica",
+    "obec": "Banská Štiavnica",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Banská Štiavnica",
+        "parcely": [
+          {
+            "typ": "E",
+            "cisla": [
+              "6755/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Beliansky potok",
+    "nazov_lokality_norm": "Beliansky"
+  },
+  "typ_dokumentu": "Zverejnenie informácie o začatí konania (oznámenie o plánovanom výrube drevín)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín",
+    "údržba koryta toku"
+  ],
+  "rozsah_zasahu": "7 ks drevín (1 ks vŕba priemer 68 cm, 6 ks jelša lepkavá priemer 28 až 36 cm)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "vŕba",
+    "jelša lepkavá"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 47 ods. 8"
+      ]
+    }
+  ],
+  "zhrnutie": "Správca vodného toku Slovenský vodohospodársky podnik, š.p., oznamuje plánovaný výrub 7 kusov drevín (1 vŕba, 6 jelší lepkavých) z prietočného profilu koryta Beliansky potok na parcele EKN 6755/1 v k.ú. Banská Štiavnica, v úseku r. km 0,630 – 0,730. Práce sú plánované v mimovegetačnom období 2027, prípadne 2028. Dokument neuvádza, či ide o chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

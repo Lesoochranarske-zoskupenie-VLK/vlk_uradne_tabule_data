@@ -1,0 +1,65 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-05-05",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "KLM Terchová a.s.",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Žilina",
+    "obec": "Terchová",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Terchová",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "15700/41",
+              "15229/372",
+              "1701",
+              "1580/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "rekreačný areál Vŕšky",
+    "nazov_lokality_norm": "Vŕšky"
+  },
+  "typ_dokumentu": "Údaje o sprístupnení záväzného stanoviska vydaného v zisťovacom konaní",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE",
+    "INE"
+  ],
+  "typ_zasahu": [
+    "dažďová kanalizácia zo spevnených plôch",
+    "prípojka splaškovej kanalizácie",
+    "areálové rozvody kanalizácie",
+    "vodovodná prípojka",
+    "areálové rozvody vody",
+    "vsakovacia jama",
+    "osobitné užívanie vôd"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 21 ods. 1 písm. b) bod 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Dokument sprístupňuje záväzné stanovisko zo zisťovacieho konania a obsahuje žiadosť spoločnosti KLM Terchová a.s. o stavebné povolenie na dažďovú a splaškovú kanalizáciu a vodovod v rekreačnom areáli Vŕšky v Terchovej. Súčasťou je aj žiadosť o povolenie osobitného užívania podzemných vôd (vsakovanie dažďových vôd). Rozsah zásahu nie je uvedený a dokument sa nezmieňuje o chránenom území."
+}

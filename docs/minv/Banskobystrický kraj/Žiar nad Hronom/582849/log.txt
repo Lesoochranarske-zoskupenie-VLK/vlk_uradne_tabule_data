@@ -177,3 +177,84 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 18:49:48] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Žiar nad Hronom/582849'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Žiar nad Hronom/582849/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Žiar nad Hronom/582849/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0038972}
+LLM_tokens: {"input": 17617, "output": 4271, "total": 21888, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Žiar nad Hronom/582849/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Žiar nad Hronom/582849/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Banskobystrický kraj', 'okres': 'Žiar nad Hronom', 'obec': 'Kremnica', 'katastralne_uzemia': [{'nazov': 'Kremnica', 'parcely': []}, {'nazov': 'Horná Ves', 'parcely': []}, {'nazov': 'Dolná Ves', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Kremnica - kanalizácia a ČOV', 'nazov_lokality_norm': 'Kremnica'}
+data: {'kraj': 'Banskobystrický kraj', 'okres': 'Žiar nad Hronom', 'obec': 'Kremnica', 'katastralne_uzemia': [{'nazov': 'Kremnica', 'parcely': []}, {'nazov': 'Horná Ves', 'parcely': []}, {'nazov': 'Dolná Ves', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Kremnica - kanalizácia a ČOV', 'nazov_lokality_norm': 'Kremnica'}
+ku_name:Kremnica obec:Kremnica okres:Žiar nad Hronom kraj:Banskobystrický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: banskobystricky norm_okres: ziar nad hronom norm_obec: kremnica norm_ku: kremnica
+_get_nationalCadastralZoningReferences() found_ids: {'828882'}
+nationalCadastralZoningReferences: ['828882']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.26 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Horná Ves obec:Kremnica okres:Žiar nad Hronom kraj:Banskobystrický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: banskobystricky norm_okres: ziar nad hronom norm_obec: kremnica norm_ku: horna ves
+_get_nationalCadastralZoningReferences() norm_kraj: banskobystricky norm_okres: ziar nad hronom norm_obec: None norm_ku: horna ves
+_get_nationalCadastralZoningReferences() found_ids: {'817830'}
+nationalCadastralZoningReferences: ['817830']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.30 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+ku_name:Dolná Ves obec:Kremnica okres:Žiar nad Hronom kraj:Banskobystrický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: banskobystricky norm_okres: ziar nad hronom norm_obec: kremnica norm_ku: dolna ves
+_get_nationalCadastralZoningReferences() norm_kraj: banskobystricky norm_okres: ziar nad hronom norm_obec: None norm_ku: dolna ves
+_get_nationalCadastralZoningReferences() found_ids: {'811939'}
+nationalCadastralZoningReferences: ['811939']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.25 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+Fallback to OBEC: Kremnica
+_get_nationalCadastralZoningReferences() norm_kraj: banskobystricky norm_okres: ziar nad hronom norm_obec: kremnica norm_ku: None
+_get_nationalCadastralZoningReferences() found_ids: {'828882'}
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.26 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 503 Server Error: Service Unavailable for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Kremnica
+get_geometry_of_a_geoname nazov_lokality: Kremnica
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Kremnica, Slovensko
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((18.88459 48.72087, 18.885 48.72098, ...  ...  Kremnica, okres Žiar nad Hronom, Banskobystric...
+
+[1 rows x 11 columns]
+geoname_query: Kremnica, Kremnica, Slovensko
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((18.88459 48.72087, 18.885 48.72098, ...  ...  Kremnica, okres Žiar nad Hronom, Banskobystric...
+
+[1 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Žiar nad Hronom/582849/gis.geojson...
+Intersections with protected areas...
+Found 2 intersecting parcels with '5st_konsUEV'.
+Found 3 intersecting parcels with 'UEV'.
+Found 3 intersecting parcels with 'MCHU'.
+intersections: {'5st_konsUEV': [{'parcel_label': 'Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko', 'NAZOV_UEV': 'Horná skala', 'KOD_UEV': 'SKUEV0858'}, {'parcel_label': 'Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko', 'NAZOV_UEV': 'Horná skala', 'KOD_UEV': 'SKUEV0858'}], 'UEV': [{'parcel_label': 'Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko', 'NATIONALSI': 'SKUEV0858', 'SITETITLE_': 'Horná skala'}, {'parcel_label': 'Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko', 'NATIONALSI': 'SKUEV0640', 'SITETITLE_': 'Bujačia lúka'}, {'parcel_label': 'Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko', 'NATIONALSI': 'SKUEV0893', 'SITETITLE_': 'Kunešovské lúky'}], 'MCHU': [{'parcel_label': 'Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko', 'NATIONALSI': '322', 'SITETITLE_': 'PR Kremnický Štós'}, {'parcel_label': 'Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko', 'NATIONALSI': '230', 'SITETITLE_': 'PR Bujačia lúka'}, {'parcel_label': 'Kremnica, okres Žiar nad Hronom, Banskobystrický kraj, 967 01, Slovensko', 'NATIONALSI': '1300', 'SITETITLE_': 'PR Pralesy Slovenska-Horná skala'}]}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Banskobystrický kraj/Žiar nad Hronom/582849/analysis.json...
+
+--- Časy spracovania dokumentu 582849 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  16.75 s
+  gis_processing      :   2.10 s
+  CELKOVÝ ČAS         :  18.85 s
+------------------------------------------
+Dokument 582849 bol úspešne spracovaný.

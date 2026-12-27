@@ -1,0 +1,210 @@
+{
+  "cislo_konania_spisu": "OU-KS-OSZP-2026/022918-004",
+  "cislo_rozhodnutia": "OU-KS-OSZP-2026/022918-0071255/2026",
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu sa podľa § 53 a nasl. zákona č. 71/1967 Zb. o správnom konaní v znení neskorších predpisov možno odvolať do 15 dní odo dňa oznámenia (doručenia) tohto rozhodnutia"
+  },
+  "ziadatel_navrhovatel": "Obec Debraď, zastúpená starostkou",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Košice-okolie",
+    "obec": "Debraď",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Debraď",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1841/1",
+              "1799/1"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "1799/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "za obchodom",
+    "nazov_lokality_norm": "Debraď"
+  },
+  "typ_dokumentu": "Rozhodnutie o stavebnom zámere (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "stavba vodovodu",
+    "rozšírenie vodovodnej siete",
+    "predĺženie vodovodného potrubia",
+    "vodovodné prípojky",
+    "rekonštrukcia armatúrnej šachty",
+    "zemné práce"
+  ],
+  "rozsah_zasahu": "predĺženie vodovodu z PE 100RC DN 80 o 338,40 m; 16 ks vodovodných prípojok s celkovou dĺžkou cca 120,00 m; výrub drevín sa nevyžaduje",
+  "typ_uzemia": [
+    "NATURA 2000",
+    "CHVÚ Slovenský kras (SKCHVU027)",
+    "ochranné pásmo VN vedenia",
+    "ochranné pásmo plynárenských zariadení",
+    "ochranné pásmo vodovodu"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [
+    "vtáky európskeho významu (CHVÚ Slovenský kras)",
+    "sťahovavé druhy vtákov (CHVÚ Slovenský kras)",
+    "invázne nepôvodné druhy rastlín"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26 ods. 1",
+        "§ 26 ods. 4",
+        "§ 61 písm. a)",
+        "§ 73 ods. 4",
+        "§ 73 ods. 9"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 6 ods. 3",
+        "§ 16",
+        "§ 21 ods. 5",
+        "§ 50",
+        "§ 51 ods. 3",
+        "§ 60",
+        "§ 61",
+        "§ 65",
+        "§ 66",
+        "§ 127"
+      ]
+    },
+    {
+      "nazov": "Vyhláška o štruktúre a prevádzke informačného systému územného plánovania a výstavby, o obsahu podaní a obsahu a rozsahu dokumentácie stavby",
+      "cislo": "60/2025 Z. z.",
+      "paragrafy": [
+        "§ 14"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 46",
+        "§ 47",
+        "§ 53"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 18 ods. 1 písm. g)"
+      ]
+    },
+    {
+      "nazov": "Zákon o územnom plánovaní",
+      "cislo": "200/2022 Z. z.",
+      "paragrafy": [
+        "§ 24",
+        "§ 24b"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": [
+        "§ 4 ods. 1 písm. a)"
+      ]
+    },
+    {
+      "nazov": "Zákon o odpadoch",
+      "cislo": "79/2015 Z. z.",
+      "paragrafy": [
+        "§ 13 písm. a)",
+        "§ 13 písm. b)",
+        "§ 14 ods. 1 písm. e)",
+        "§ 77",
+        "§ 99 ods. 1 písm. b) bod 5"
+      ]
+    },
+    {
+      "nazov": "Vyhláška MŽP SR, ktorou sa vyhlasuje CHVÚ Slovenský kras",
+      "cislo": "192/2010 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška MŽP SR o podmienkach a spôsoboch odstraňovania inváznych nepôvodných druhov",
+      "cislo": "450/2019 Z. z.",
+      "paragrafy": [
+        "§ 2 ods. 1",
+        "§ 2 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o stavebných výrobkoch",
+      "cislo": "133/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": null,
+      "paragrafy": [
+        "§ 79",
+        "§ 80"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Debraď získala rozhodnutie o stavebnom zámere na stavbu „Debraď – dobudovanie vodovodu“, ktorá predstavuje predĺženie vodovodného potrubia o 338,40 m a 16 vodovodných prípojok s dĺžkou cca 120 m v k. ú. Debraď na pozemkoch vo vlastníctve obce. Výrub drevín sa nevyžaduje, no stavba zasahuje územie CHVÚ Slovenský kras (Natura 2000), pričom OSZP uviedol, že nebude mať významný nepriaznivý vplyv.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "MCHU": [
+        {
+          "parcel_label": "Debraď, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "1229",
+          "SITETITLE_": "PP Hatinská jaskyňa"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Debraď, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "SKCHVU027",
+          "SITETITLE_": "Slovenský kras"
+        }
+      ],
+      "UNESCO": [
+        {
+          "parcel_label": "Debraď, okres Košice-okolie, Košický kraj, Slovensko",
+          "Nazov_chra": "Jaskyne Slovenského a Aggteleckého krasu",
+          "Kod_chrane": "UN01"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

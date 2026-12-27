@@ -1,0 +1,115 @@
+{
+  "cislo_konania_spisu": "OU-PB-OSZP-2026/017854",
+  "cislo_rozhodnutia": "OU-PB-OSZP-2026/017854-009",
+  "datum_dokumentu": "2026-12-16",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "V zmysle § 30 ods. 2 zákona EIA dotknutá verejnosť môže podať odvolanie v lehote 15 dní odo dňa zverejnenia záväzného stanoviska zo zisťovacieho konania v centrálnom informačnom systéme."
+  },
+  "ziadatel_navrhovatel": "MEGAWASTE SLOVAKIA s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Považská Bystrica",
+    "obec": "Považská Bystrica",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Považská Bystrica",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "4334/3",
+              "4334/4",
+              "4334/5"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": "Kúnovec",
+    "nazov_lokality_norm": "Kúnovec"
+  },
+  "typ_dokumentu": "Rozhodnutie – Záväzné stanovisko zo zisťovacieho konania",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "zvýšenie kapacity zariadenia na zhodnocovanie odpadov",
+    "zhodnocovanie odpadov (R12 Úprava odpadov, R13 Skladovanie odpadov)",
+    "zvýšená automobilová doprava"
+  ],
+  "rozsah_zasahu": "Zvýšenie kapacity zo 4 950 t/rok na 15 000 t/rok bez novej výstavby; nárast dopravy z priemerne 41 na 49 NA/24 h (cca 20 %).",
+  "typ_uzemia": [
+    "nechránené"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia/",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 2 písm. d)",
+        "§ 3 písm. l)",
+        "§ 18 ods. 2 písm. d)",
+        "§ 24 ods. 1",
+        "§ 29 ods. 1 písm. b)",
+        "§ 29 ods. 3",
+        "§ 29 ods. 4",
+        "§ 29 ods. 5",
+        "§ 29 ods. 7",
+        "§ 29 ods. 12",
+        "§ 29 ods. 15",
+        "§ 29 ods. 17",
+        "§ 29 ods. 19",
+        "§ 29 ods. 20",
+        "§ 30 ods. 1",
+        "§ 30 ods. 2",
+        "§ 38 ods. 6",
+        "§ 56 písm. b)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 1 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o odpadoch",
+      "cislo": "79/2015 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o ochrane ovzdušia",
+      "cislo": "146/2023 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z. z.",
+      "paragrafy": [
+        "§ 178 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Považská Bystrica v zisťovacom konaní rozhodol, že zmena navrhovanej činnosti zariadenia na zhodnocovanie odpadov MEGAWASTE SLOVAKIA s.r.o. (prevádzka Kúnovec) sa nebude posudzovať podľa zákona o posudzovaní vplyvov, a to pri zvýšení kapacity zo 4 950 t/rok na 15 000 t/rok v existujúcom oplotenom areáli bez novej výstavby. Dopravné zaťaženie sa zvýši z 41 na 49 NA/24 h (cca 20 %). Podľa dokumentu sa v lokalite nenachádzajú chránené územia, objekty ani porasty."
+}

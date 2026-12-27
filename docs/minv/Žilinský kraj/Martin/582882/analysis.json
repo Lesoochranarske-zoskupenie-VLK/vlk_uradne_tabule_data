@@ -1,0 +1,68 @@
+{
+  "cislo_konania_spisu": "OU-MT-OSZP-2026/025363",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-23",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Možnosť prihlásenia sa do konania je ukončená termínom zverejňovania (10. 11. 2026). Po tomto termíne nie je možné sa do konania prihlásiť."
+  },
+  "ziadatel_navrhovatel": "Ing. Martina J.",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Martin",
+    "obec": "Vrútky",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Vrútky",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3235/243",
+              "3235/244"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Zverejnenie informácie o začatí konania o výrube drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "47",
+        "47 ods. 3",
+        "82",
+        "82 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "15a"
+      ]
+    }
+  ],
+  "zhrnutie": "Žiadateľka Ing. Martina J. žiada o výrub drevín na pozemkoch parc. č. KN C 3235/243 a 3235/244 v k. ú. Vrútky v okrese Martin podľa § 47 ods. 3 zákona o ochrane prírody a krajiny. Rozsah výrubu nie je v dokumente uvedený a dokument neuvádza, či zásah zasahuje chránené územie. Dokument uvádza termín na prihlásenie do konania (10. 11. 2026), ktorý predchádza dátumu zverejnenia (23. 12. 2026), takže lehota je pravdepodobne neplatná alebo chybne uvedená."
+}

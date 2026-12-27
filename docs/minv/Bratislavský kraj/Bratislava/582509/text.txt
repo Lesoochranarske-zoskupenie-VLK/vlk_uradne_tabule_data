@@ -1,0 +1,251 @@
+Kraj: Bratislavský kraj
+Okres: Bratislava
+
+OCR_accurracy: HIGH
+
+# OKRESNÝ ÚRAD BRATISLAVA
+
+**ODBOR STAROSTLIVOSTI O ŽIVOTNÉ PROSTREDIE**
+Oddelenie ochrany prírody a vybraných zložiek životného prostredia
+Tomášikova 46, 832 05 Bratislava
+
+Číslo spisu: OU-BA-OSZP3-2026/453649-017
+Bratislava, 16. 12. 2026
+
+# Rozhodnutie
+
+vo veci zhotovenia vodných stavieb - ev.č. 9212
+
+**VEREJNÁ VYHLÁŠKA**
+
+## Výrok
+
+Okresný úrad Bratislava, odbor starostlivosti o životné prostredie, oddelenie ochrany prírody a vybraných zložiek životného prostredia ako príslušný orgán štátnej vodnej správy podľa § 61 písm. a) zákona č. 364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov (vodný zákon) a ako špeciálny stavebný úrad podľa § 16 ods. 1 zákona č. 25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov (Stavebný zákon) v spojení s § 5 zákona NR SR č. 525/2003 Z.z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v spojení s § 4 ods. 1, 5 a 7 zákona č. 180/2013 Z. z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, v súlade s ustanoveniami § 46 a § 47 zákona č. 71/1967 Zb. o správnom konaní v znení neskorších predpisov vydáva stavebníkovi
+
+Bratislavská vodárenská spoločnosť, Prešovská 48, 826 46 Bratislava 29, IČO: 35 850 370,
+v zastúpení spoločnosťou V.D.LAKE, a. s., Antolská 6, 851 07 Bratislava, IČO: 51 772 442,
+
+## I. povolenie
+
+podľa § 26 ods. 1 vodného zákona a podľa § 60 zákona č. 25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov (Stavebný zákon) na zhotovenie vodnej stavby „Zokruhovanie vodovodu DN 150 Tematínska – DN 400 Antolská“ v Bratislave na pozemkoch reg. „C-KN“; parc. č. 2843/92, 2843/29, 2843/83, 2843/67, 2843/75, 2843/81, 2843/30, 2843/93, 2843/302, 2843/303, 2843/57, 2843/119, 2843/202, 2843/203, 2843/204, 2843/205, 2843/206, 2843/207, 2843/208, 2843/209, 2843/210, 2843/211, 2843/212, 2843/213, 2843/214, 2843/215, 2843/216, 2843/217, 2843/218, 2843/116, 2843/188, 2843/187, 2843/103, 2843/105, 2843/106, 2843/107, 2843/108, 2843/109, 2843/111, 2843/118, 2843/94, 2845/8, 2845/25 a „E-KN“ parc. č. 9-6080/2; k. ú. Petržalka.
+
+**ID stavby:**
+
+- Názov stavby: „Zokruhovanie vodovodu DN 150 Tematínska – DN 400 Antolská“
+- Členenie stavby: Zokruhovanie vodovodu DN 150 Tematínska – DN 400
+- Miesto stavby: Bratislava – Petržalka
+- Stavebné pozemky: reg. „C-KN“ parc. č. 2843/92, 2843/29, 2843/83, 2843/67, 2843/75, 2843/81, 2843/30, 2843/93, 2843/302, 2843/303, 2843/57, 2843/119, 2843/202, 2843/203, 2843/204, 2843/205, 2843/206, 2843/207, 2843/208, 2843/209, 2843/210, 2843/211, 2843/212, 2843/213, 2843/214, 2843/215, 2843/216, 2843/217, 2843/218, 2843/116, 2843/188, 2843/187, 2843/103, 2843/105, 2843/106, 2843/107, 2843/108, 2843/109, 2843/111, 2843/118, 2843/94, 2845/8, 2845/25 a „E-KN“ parc. č. 9-6080/2; k. ú. Petržalka.
+- Stavebník: Bratislavská vodárenská spoločnosť, Prešovská 48, 826 46 Bratislava 29, IČO: 35 850 370,
+- Identifikačný kód:
+- Typ stavby:
+- Charakter stavby: Vodná stavba
+- Účel stavby: vybudovanie verejného vodovodu
+- Projektant: Agroprojekt Nitra s.r.o. Chrenovská 32, 949 01 Nitra, IČO 34 136 096, Ing. Štefan Matulík – autorizovaný stavebný inžinier A2 vodohospodárske stavby reg. č. 1513*A2
+
+- Uskutočnenie stavby: dodávateľsky /svojpomocne
+- Identifikačné údaje dokumentácie: stavebný zámer a projekt stavby „Zokruhovanie vodovodu DN 150 Tematínska – DN 400 Antolská“
+
+**Popis objektov vodných stavieb:**
+
+Projekt rieši vybudovanie verejného vodovodu, ktorým sa zabezpečí zokruhovanie jestvujúcich vodovodov Bratislavskej vodárenskej spoločnosti a.s., na Tematínskej ulici DN 150 a na Antolskej ulici DN 400.
+
+Zokruhovanie jestvujúcich vodovodov sa zrealizuje z materiálu s dlhou životnosťou, z tvárnej liatiny Natural, TLT DN 150, PN 10, v zmysle „Štandardy verejného vodovodu v podmienkach BVS“.
+
+TLT rúry v chráničkách a všetky kolená, ktoré zabezpečujú smerové vedenia trasy vodovodu podľa kladačského plánu, je potrebné uzamknúť zámkovým spojom. Konce chráničiek musia byť vodotesne utesnené.
+
+Zmontovaný potrubný celok bude kvalitatívne vyhotovený tak, aby zodpovedal STN 75 5402 a STN EN 805 (75 5403).
+
+Vodovodné potrubie musí byť pred zasypaním odskúšané v rozsahu a spôsobom v zmysle STN 75 5911 Tlakové skúšky vodovodného a závlahového potrubia.
+
+Tlakové skúšky sa môžu podľa citovanej STN realizovať iba za priamej účasti pracovníka BVS- DDV.
+
+Pred uvedením do prevádzky musí byť potrubie v zmysle rovnakej normy preplánchnuté, dezinfikované a musí byť preukázaná mikrobiologická nezávadnosť.
+
+**Trasa: celková dĺžka 600,00 m**
+
+Trasa je vedená pod jestvujúcimi komunikáciami a spevnenými plochami, ako aj vo voľnom teréne.
+
+Zokruhovanie vodovodov začína na Tematínskej ulici v km 0,00 napojením na jestvujúci vodovod z TLT DN 150 v km 0,103.
+
+- km 0,000 – 0,12900: ľavý okraj miestnej komunikácie smerom na Antolskú ulicu - dĺžka 129,00 m, v celej dĺžke pod komunikáciou Tematínska
+- km 0,12900 - 0,28500: trasa prechádza na pozemok pripravovaného projektu „Polyfunkčný objekt Tematínska“ a nového „Wellness centra“ na dĺžke 156,00 m, v celej dĺžke voľný terén
+- km 0,28500 - 0,55010: trasa pokračuje cez pozemky „Draždiak Haus“ na dĺžke 265,10 m,
+  úseky km 0,28600 - 0,39200 dĺ. 106 m tvoria obslužné komunikácie, parkoviská a chodníky
+  úsek 0,392-0,55010 dĺ. 158,10 m tvorí zelený záhon, prerušený dvomi prechodmi popod obslužné komunikácie: v km 0,46450 - 0,470,50 dĺ. 6,00 m a km 0,51570- 0,52310 dĺ. 8,40 m.
+- km 0,55010 - 0,586,20: trasa pokračuje vo voľnom teréne v dĺžke: 36,10 m
+- km 0,586,20 - 0,599,20 koncový úsek trasy je riešený pretláčaním oc. chráničky D 273/10 mm, dĺ. 13,00 m, popod Antolskú ulicu, kde v km 0,600 00 je vodovod DN 150 napojený na jestvujúci vodovod DN 400 na Antolskej ulici.
+
+**Pripojenie TLT potrubia DN 150 na oceľové potrubie DN400 v km 0,600 00:**
+
+Ukončenie zokruhovania vodovodov DN 150 Tematínska a DN 400 Antolská, je navrhnuté v km 0,600 00, napojením na jestvujúce oceľové potrubie DN 400 na Antolskej ulici.
+
+Jestvujúce potrubie z oceľových rúr bolo dodatočne opatrené vnútorným PE rukávom.
+
+Vlastné napojenie bude zrealizované výrezom. PE rukáv musí byť v mieste výrezu prilepený k oceľovej rúre špecializovanou firmou. Do výrezu bude s pomocou prírubových adaptérov E-flex vložený odbočovací prírubový T-kus DN 400/150, s uzáverom DN 150.
+
+Práce pri obnažení jestvujúceho vodovodného potrubia DN 400 a napojenia sa môžu realizovať iba za priamej účasti pracovníka BVS- DDV.
+
+*OU-BA-OSZP3-2026/453649-0588284/2026*
+
+---
+
+2843/218, 2843/116, 2843/188, 2843/187, 2843/103, 2843/105, 2843/106, 2843/107, 2843/108, 2843/109, 2843/111, 2843/118, 2843/94, 2845/8, 2845/25 a „E-KN“ parc. č. 9-6080/2; k. ú. Petržalka.
+
+- Stavebník: Bratislavská vodárenská spoločnosť, Prešovská 48, 826 46 Bratislava 29, IČO: 35 850 370,
+- Identifikačný kód:
+- Typ stavby:
+- Charakter stavby: Vodná stavba
+- Účel stavby: vybudovanie verejného vodovodu
+- Projektant: Agroprojekt Nitra s.r.o. Chrenovská 32, 949 01 Nitra, IČO 34 136 096, Ing. Štefan Matulík – autorizovaný stavebný inžinier A2 vodohospodárske stavby reg. č. 1513*A2
+
+- Uskutočnenie stavby: dodávateľsky /svojpomocne
+- Identifikačné údaje dokumentácie: stavebný zámer a projekt stavby „Zokruhovanie vodovodu DN 150 Tematínska – DN 400 Antolská“
+
+**Popis objektov vodných stavieb:**
+
+Projekt rieši vybudovanie verejného vodovodu, ktorým sa zabezpečí zokruhovanie jestvujúcich vodovodov Bratislavskej vodárenskej spoločnosti a.s., na Tematínskej ulici DN 150 a na Antolskej ulici DN 400.
+
+Zokruhovanie jestvujúcich vodovodov sa zrealizuje z materiálu s dlhou životnosťou, z tvárnej liatiny Natural, TLT DN 150, PN 10, v zmysle „Štandardy verejného vodovodu v podmienkach BVS“.
+
+(Pozn.: Obsah tejto strany je rovnaký ako na predchádzajúcej strane a je zachytený vyššie.)
+
+---
+
+Krížovanie s Antolskou ulicou
+
+Technické riešenie spĺňa STN 73 6649 - Vodovodné a kanalizačné podchody pod železnicou a cestnými komunikáciami. Na pretláčanie chráničky, vrátane výkopu oboch jám, je potrebné zabezpečiť povolenie správcu komunikácie.
+
+Pretláčanie oceľovej chráničky pod Antolskou ulicou v km 0,58620-0,59920
+
+Na ľavej strane Antolskej ulice, t.j. od Tematínskej ulice bude vybudovaná štartovacia jama vnútornej svetlosti 6,00x2,00x2,30-2,80 m a na pravej strane Antolskej ulice sa vybuduje montážna jama 2,00x2,00x2,40 m. Obe stavebné jamy sa vybudujú vo voľnom teréne, mimo telesa cesty.
+
+Oceľová chránička D 273/10 mm o celkovej dĺžke 13 m bude pretláčaná zo štartovacej jamy pod sklonom 32,4 ‰ smerom k montážnej jame, v ktorej bude zrealizované aj napojenie na DN 400.
+
+Hĺbka uloženia: vrch chráničky musí byť min. 1,50 m pod povrchom cesty, technický návrh: min. vzdialenosť 1,52 m a max. vzdialenosť 2,07 m pod povrchom Antolskej ulice. Potrubie vodovodu sa nasunie do chráničky pomocou kĺzny distančných objímok RACI.
+
+Čelá chránička musia byť vodotesne ukončené, na nižšom konci chráničky sa zriadi pieskový obsyp.
+
+Rúry v chráničke je potrebné uzamknúť zámkovým spojom. Konce chráničiek musia byť vodotesne utesnené.
+
+**Drobné objekty:**
+
+Na trase zokruhovania vodovodov budú osadené podzemné hydranty:
+
+km 0,10620 - hydrant – kalník č.1
+km 0,16470 – hydrant – vzdušník č.1
+km 0,28340 – hydrant – kalník č.2
+km 0,30720 – hydrant – vzdušník č.2
+km 0,35930 – hydrant – kalník č.3
+km 0,58300 – hydrant
+
+Odbočky pre hydranty: kalníky a vzdušníky sú riešené A-kusmi s prírubovou odbočkou MMA, DN 150/80.
+
+Odbočenia k odberným miestam:
+
+Odbočenia, prípojky sa musia realizovať podľa predpisu „Technické podmienky pripojenia nehnuteľnosti na verejný vodovod a technické podmienky zriaďovania a odstraňovania vodovodnej prípojky v podmienkach BVS, a.s.“
+
+Pred realizáciou prípojok je nutné návrh vodomernej šachty odsúhlasiť na oddelení vodovodných a kanalizačných prípojok BVS.
+
+Na trase sú navrhované tri prípojky pre pripravované a jestvujúce objekty. Ich poloha a prevedenie sú zrejmé zo situácie a kladačského plánu.
+
+**Prípojky k vodomerným šachtám:**
+
+km 0,22860 – prípojka HDPE PE 100, D 110/6,6 mm, PN 10, dĺ.3,00 m k VŠ č.1 – napojenie pripravovaného projektu „Polyfunkčný objekt Tematínska“
+
+km 0,36150 – prípojka HDPE PE 100, D 110/6,6 mm, PN 10, dĺ. 3,00 m k VŠ č.2 – napojenie pripravovaného projektu nového „Wellness centra“
+
+km 0,41710 – prípojka HDPE PE 100, D 110/6,6 mm, PN 10, dĺ. 2,00 m k VŠ č.3 – napojenie jestvujúceho objektu bývalého hotela Pressburg /Bonbón, teraz Draždiak Hus.
+
+**Uzávery na trase:**
+
+Uzávery sú navrhnuté celkom 2 ks: v km 0,228 00 pri prípojke č.1 - napojenie Medissima a v km 0,59900 pri napojení na DN 400.
+
+Navrhnuté vodárenské posúvače HAWLE 4000E2, DN 150, PN 10. Ovládanie zemnými posúvačovými súpravami HAWLE, s poklopmi.
+
+**Záväzné stanoviská dotknutých orgánov a vyjadrenia dotknutých právnických osôb:**
+
+- Okresný úrad Bratislava, odbor starostlivosti o životné prostredie, orgán prírody a vybraných zložiek životného prostredia, orgán ochrany prírody a krajiny č. OU-BA-OSZP3-2025/496919-002 zo dňa 25.08.2025.
+- Okresný úrad Bratislava, odbor starostlivosti o životné prostredie, orgán prírody a vybraných zložiek životného prostredia, orgán štátnej správy odpadového hospodárstva č. OU-BA-OSZP3-2025/489239-003 zo dňa 12.9.2025,
+- Regionálny úrad verejného zdravotníctva Bratislava hlavné mesto so sídlom v Bratislave, RÚVZBA/OHŽPaZ/11993/27070/2025 zo dňa 05.09.2025,
+- Hasičský a záchranný útvar hlavného mesta SR Bratislava, HZUBA3-2025/002628-002 zo dňa 04.08.2025,
+
+*OU-BA-OSZP3-2026/453649-0588284/2026*
+
+---
+
+- Ministerstvo obrany Slovenskej republiky, sekcia majetku a infraštruktúry, odbor správy nehnuteľného majetku štátu, SAMaI-EL13/2-9-2107/2025 zo dňa 01.08.2025,
+- Krajské riaditeľstvo policajného zboru v Bratislave, KRPZ-BA-KDI3-2025-011353-002 zo dňa 04.09.2025,
+- Krajský pamiatkový úrad Bratislava, Z-PUSR-065360/2025 zo dňa 03.09.2025,
+- Hlavné mesto Slovenskej republiky Bratislava č. MAGS SSUC 61700/2025-574392/ROSSC-257 zo dňa 08.10.2025,
+- Hlavné mesto Slovenskej republiky Bratislava č. MAGS OUIC 59658/2025-617571/Chan zo dňa 22.10.2025,
+- UPC BROADBAND SLOVAKIA, s. r. o., - 1490/2025, zo dňa 21.07.2025,
+- VNET a. s. zo dňa 05.08.2025,
+- SUPTel, 246/2025 zo dňa 04.08.2025,
+- Slovak Telekom, a.s. , 6612520802 zo dňa 04.08.2026,
+- Orange Slovensko, a.s. 3730006834 zo dňa 04.08.2025,
+- Veolia Energia Slovensko, a.s., VES/SP/25/517 zo dňa 05.08.2025,
+- OTNS, a.s., 102038 zo dňa 05.08.2025,
+- CETIN Networks, s.r.o. stanovisko zo dňa 13.08.2025,
+- Technické siete Bratislava, a.s., TSB546/2025 zo dňa 21.08.2025,
+- Energotel, a.s. 620251546 zo dňa 25.08.2025,
+- SITEL, s.r.o. 250805-1459 zo dňa 18.08.2025,
+- Západoslovenská distribučná, a.s. CDP 010177/2025 zo dňa 26.08.2025,
+- Bratislavská vodárenská spoločnosť, a.s. 26875/2025/40201/Kd zo dňa 01.09.2025,
+- Slovenský Vodohospodársky Podnik, š.p., č. SVP 18321/2025/2, zo dňa 21.08.2025,
+- SPP – distribúcia, a.s td/NS/0660/2025/An zo dňa 25.09.2025,
+- Lesy Slovenskej republiky, štátny podnik, 22062/2025 zo dňa 23.09.2025,
+- Bratislavská vodárenská spoločnosť, a.s., 039295/2025/40201/Kd zo dňa 18.12.2025,
+
+**Podmienky povolenia I:**
+
+1) Stavba bude realizovaná podľa projektovej dokumentácie, ktorú vypracoval Agroprojekt Nitra s.r.o. Chrenovská 32, 949 01 Nitra, IČO 34 136 096, Ing. Štefan Matulík – autorizovaný stavebný inžinier A2 vodohospodárske stavby reg. č. 1513*A2 v 02/2026.
+2) Bez osobitného povolenia tunajšieho úradu sa stavebník nesmie odchýliť od schválenej projektovej dokumentácie.
+3) Vhodnosť použitého stavebného materiálu musí byť preukázaná podľa zákona č. 133/2013 Z.z. o stavebných výrobkoch a o zmene a doplnení niektorých zákonov.
+4) Termín ukončenia stavby je do 24 mesiacov od jej začatia.
+5) Stavebník je povinný pred začatím stavebných prác oznámiť tunajšiemu úradu začatie uskutočňovania povolených stavebných prác a identifikačné údaje o osobe zhotoviteľa stavby.
+6) Stavebník je povinný tunajšiemu úradu oznámiť do 15 dní od uzatvorenia zmluvy obchodné meno zhotoviteľa stavby a meno a priezvisko stavbyvedúceho, ak zhotoviteľ stavby bude určený až po overení projektu stavby.
+7) Stavebník je povinný na viditeľnom mieste pri vstupe na stavenisko stavbu označiť štítkom „Stavba povolená“ s týmito údajmi:
+   - označenie stavby
+   - označenie stavebníka
+   - kto stavbu realizuje
+   - kto a kedy stavbu povolil
+   - termín začatia a ukončenia stavby
+   - meno stavebného dozoru
+   - štítok je potrebné ponechať až do ukončenia stavby
+8) Stavebník je povinný viesť o stavebných prácach denník.
+9) Stavebník je povinný pred začatím stavebných prác vytýčiť inžinierske siete.
+10) Stavebník je povinný dodržať podmienky a pripomienky dotknutých orgánov štátnej správy a dotknutých organizácií uvedených v stanoviskách a vyjadreniach zaslaných k vodoprávnemu konaniu, ako aj odporúčania uvádzané v hydrogeologickom posudku.
+11) Vodnú stavbu je možné užívať len na základe kolaudačného osvedčenia, ktorým správny orgán osvedčuje stavebno- technickú spôsobilosť stavby na projektovaný účel.
+12) Ku kolaudačnému konaniu predložiť doklad o vyvezení odpadu na riadenú skládku alebo o jeho likvidácii.
+
+*OU-BA-OSZP3-2026/453649-0588284/2026*
+
+---
+
+13) Ku kolaudačnému konaniu predložiť doklady vyplývajúce z podmienok pre realizáciu stavby podľa § 66 stavebného zákona.
+14) Stavebník je povinný každú zmenu oproti, alebo nad rámec tohto rozhodnutia prerokovať a schváliť tunajším úradom.
+15) Pri uskutočňovaní stavby sa musí dbať na ochranu životného prostredia s tým, že stavebník nesmie nadmernými negatívnymi vplyvmi obťažovať okolité stavby, napríklad prácou v noci, hlukom, prašnosťou, zápachmi, vibráciami a pod. pri výjazde zo staveniska zabezpečiť čistenie vozidiel a stavebných mechanizmov, aby nedošlo k znečisteniu komunikácií.
+16) Počas celej doby realizácie stavby zabezpečiť organizáciu výstavby tak, aby výstavbou nebola ohrozená kvalita podzemných a povrchových vôd.
+17) Dodržať podmienky všetkých záväzných stanovísk dotknutých orgánov a vyjadrení dotknutých právnických osôb vydaných k predmetu tohto konania.
+
+**Všeobecné ustanovenia:**
+
+1. Povolenie na zhotovenie vodnej stavby platí dva roky, keď nadobudlo právoplatnosť, nestráca však platnosť ak bola v týchto lehotách podaná žiadosť o overenie projektu. Povolenie na zhotovenie vodnej stavby stráca platnosť dňom straty platnosti overovacej doložky.
+2. Povolenie na zhotovenie vodnej stavby je záväzne aj pre právnych nástupcov účastníkov konania.
+3. So stavebnými prácami možno začať, po vydaní overovacej doložky.
+4. Vlastníkom a prevádzkovateľom vodnej stavby je stavebník.
+5. Lehotu platnosti tohto rozhodnutia môže tunajší úrad predĺžiť na žiadosť stavebníka podanú pred jej uplynutím najviac o dva roky. Odo dňa podania žiadosti o predĺženie platnosti tohto rozhodnutia do dňa právoplatnosti rozhodnutia na predĺžení povolenia na zhotovenie vodných stavieb o nej lehota platnosti neplynie. Ak je to potrebné, správny orgán môže na žiadosť stavebníka platnosť rozhodnutia na zhotovenie vodnej stavby primerane predĺžiť, a to aj opakovane; celkovo však lehota s predĺženiami nesmie trvať viac ako sedem rokov.
+
+**Majetkoprávne vzťahy:**
+
+Stavebník preukázal iné právo k pozemkom reg. „C-KN“ parc. č. 2843/92, 2843/75 a 2843/81 (LV č. 7127) Zmluvou o budúcej zmluve o zriadení vecného bremena č. BVS/976/2026/BVS medzi Mestskou časťou Bratislava – Petržalka ako „budúci povinný z vecného bremena“ a Bratislavskou vodárenskou spoločnosťou, a.s. ako „budúci oprávnený z vecného bremena“ zo dňa 13.10.2026.
+
+Stavebník preukázal iné právo k pozemkom reg. „C-KN“ parc. č. 2843/30, 2845/8 a 2845/25 (LV 2644) Zmluvou o budúcej zmluve o zriadení vecného bremena č. 286500182600/0099 medzi Hlavným mestom Slovenskej republiky ako „budúci povinný z vecného bremena“ a Bratislavskou vodárenskou spoločnosťou, a.s. ako „budúci oprávnený z vecného bremena“ zo dňa 13.2.2026.
+
+Stavebník preukázal iné právo k pozemkom reg. „C-KN“ parc. č. 2843/93, 2843/303 (LV č. 5441) Zmluvou o budúcej zmluve o zriadení vecného bremena č. BVB/449/2026/BVS zo dňa 26.6.2026 medzi V.D.LAKE, a.s. ako ako „budúci povinný z vecného bremena“ a Bratislavskou vodárenskou spoločnosťou, a.s. ako „budúci oprávnený z vecného bremena“.
+
+Stavebník preukázal iné právo k pozemku reg. „C-KN“ parc. č. 2843/302 - Právo vyplývajúce z vecného bremena in rem spočívajúce v povinnosti vlastníka nehnuteľnosti:- pozemok registra C KN parcelné číslo 2843/57, 2843/68, 2843/117, 2843/119, 2843/202, 2843/203, 2843/204, 2843/205, 2843/206, 2843/207, 2843/208, 2843/209, 2843/210, 2843/211, 2843/212, 2843/213, 2843/214, 2843/215, 2843/216, 2843/217, 2843/218, 2843/219, 2843/220, 2843/221, 2843/222, 2843/223, 2843/224, 2843/225, 2843/226, 2843/227, 2843/228, 2843/229, 2843/230, 2843/231, 2843/232, 2843/233, 2843/234, 2843/235, 2843/236, 2843/237, 2843/238, 2843/239, 2843/240, 2843/241, 2843/242, 2843/243, 2843/244, 2843/245, 2843/246, 2843/247, 2843/248, 2843/249, 2843/250, 2843/251, 2843/252, 2843/253, 2843/254, 2843/255, 2843/256, 2843/257, 2843/258, 2843/259, 2843/260, 2843/261, 2843/262, 2843/263, 2843/264, 2843/265, 2843/266, 2843/267, 2843/268, 2843/269, 2843/270, 2843/271, 2843/272, 2843/273, 2843/274, 2843/275, 2843/276, 2843/277, 2843/278, 2843/279, 2843/280, 2843/281 strpiet:- zriadenie a uloženie elektroenergetickných zariadení a prípojok, užívanie, prevádzkovanie, údržbu,
+
+*OU-BA-OSZP3-2026/453649-0588284/2026*
+
+Originál tohto dokumentu obsahuje ďalších 9 strán, ktoré ale neboli prevedené do textu.

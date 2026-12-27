@@ -1,0 +1,73 @@
+{
+  "cislo_konania_spisu": "OU-NZ-OSZP-2026/035178",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "Do 5 pracovných dní od zverejnenia informácie, písomne na vyššie uvedenú adresu alebo elektronicky cez www.slovensko.sk."
+  },
+  "ziadatel_navrhovatel": null,
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Nové Zámky",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Palárikov",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Informácia o začatí konania podľa § 82 ods. 7 zákona č. 543/2002 Z.z. o ochrane prírody a krajiny",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub dreviny"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 82 ods. 3",
+        "§ 82 ods. 6",
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 15a"
+      ]
+    },
+    {
+      "nazov": "Občiansky zákonník",
+      "cislo": null,
+      "paragrafy": [
+        "§ 20h"
+      ]
+    },
+    {
+      "nazov": "Zákon o združovaní občanov",
+      "cislo": "83/1990 Zb.",
+      "paragrafy": [
+        "§ 6 ods. 2 písm. c)"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Nové Zámky začal konanie o žiadosti o vydanie súhlasu na výrub dreviny v k. ú. Palárikov (č. OU-NZ-OSZP-2026/035178). Rozsah výrubu, konkrétne parcely ani žiadateľ nie sú v dokumente uvedené. Dokument neuvádza, či výrub zasahuje chránené územie."
+}

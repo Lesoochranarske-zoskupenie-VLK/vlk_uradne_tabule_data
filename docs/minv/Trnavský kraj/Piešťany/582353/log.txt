@@ -12,3 +12,98 @@ Traceback (most recent call last):
     raise RuntimeError(f"Nepodporovaný typ súboru pre konverziu na text: {source_file_path}")
 RuntimeError: Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Piešťany/582353/orig.bin
 [ERROR]: Zlyhalo spracovanie dokumentu 582353 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Piešťany/582353/orig.bin
+[2026-12-27 19:27:08] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Piešťany/582353'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Piešťany/582353/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Piešťany/582353/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5 ods. 1' zákona '525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ako prísluš'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61 písm. a)' zákona '364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'c)' zákona '364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 120' zákona '50/1976 Zb. o územnom plánovaní a stavebnom poriadku'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 67' zákona 'stavebného zákona a v súlade s ustanoveniami správneho poriadku platnosť vodoprávneho povolenia č. OU-PN-OSZP-2024/008363-005 zo dňa 30. 10. 2024'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 69' zákona 'stavebného zákona a v súlade s ustanoveniami správneho poriadku platnosť vodoprávneho povolenia č. OU-PN-OSZP-2024/008363-005 zo dňa 30. 10. 2024'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26' zákona 'vodného zákona v súlade s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 66' zákona 'stavebného zákona Okresný úrad Piešťany, odbor starostlivosti o životné prostredie rozhodnutím pod č. č. OU-PN- OSZP-2024/008363-005 zo dňa 30. 10. 20'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 69' zákona 'stavebného zákona a musí byť vyvesené po dobu 15 dní na úradnej tabuli Obce Banka a Obce Moravany nad Váhom, pričom posledný 15. deň sa považuje za de'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Piešťany/582353/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0028702}
+LLM_tokens: {"input": 9982, "output": 3744, "total": 13726, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Piešťany/582353/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Piešťany/582353/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Trnavský kraj', 'okres': 'Piešťany', 'obec': 'Banka; Moravany nad Váhom', 'katastralne_uzemia': [{'nazov': 'Banka', 'parcely': [{'typ': 'C', 'cisla': ['257/1', '269/1', '884/1', '1181/2', '1181/3', '1181/4', '1181/5', '1183/1', '1184/1', '1185', '1186/12', '1200', '1214/1', '1255/1', '1262/1', '1262/3', '1263/1', '1264/3', '1264/5', '1264/6']}, {'typ': 'E', 'cisla': ['406']}]}, {'nazov': 'Moravany nad Váhom', 'parcely': [{'typ': 'C', 'cisla': ['191/1', '203/1', '373/1', '373/3', '450/2', '450/3', '553/13', '555', '556/2', '556/13', '1747/30']}, {'typ': 'E', 'cisla': ['191', '450/101', '1747/101']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'MORAVANY NAD VÁHOM – BANKA, REKONŠTRUKCIA OCEĽOVÉHO VODOVODNÉHO POTRUBIA DN 200', 'nazov_lokality_norm': 'Moravany nad Váhom'}
+data: {'kraj': 'Trnavský kraj', 'okres': 'Piešťany', 'obec': 'Banka; Moravany nad Váhom', 'katastralne_uzemia': [{'nazov': 'Banka', 'parcely': [{'typ': 'C', 'cisla': ['257/1', '269/1', '884/1', '1181/2', '1181/3', '1181/4', '1181/5', '1183/1', '1184/1', '1185', '1186/12', '1200', '1214/1', '1255/1', '1262/1', '1262/3', '1263/1', '1264/3', '1264/5', '1264/6']}, {'typ': 'E', 'cisla': ['406']}]}, {'nazov': 'Moravany nad Váhom', 'parcely': [{'typ': 'C', 'cisla': ['191/1', '203/1', '373/1', '373/3', '450/2', '450/3', '553/13', '555', '556/2', '556/13', '1747/30']}, {'typ': 'E', 'cisla': ['191', '450/101', '1747/101']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'MORAVANY NAD VÁHOM – BANKA, REKONŠTRUKCIA OCEĽOVÉHO VODOVODNÉHO POTRUBIA DN 200', 'nazov_lokality_norm': 'Moravany nad Váhom'}
+ku_name:Banka obec:Banka; Moravany nad Váhom okres:Piešťany kraj:Trnavský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trnavsky norm_okres: piestany norm_obec: banka; moravany nad vahom norm_ku: banka
+_get_nationalCadastralZoningReferences() norm_kraj: trnavsky norm_okres: piestany norm_obec: None norm_ku: banka
+_get_nationalCadastralZoningReferences() found_ids: {'800678'}
+nationalCadastralZoningReferences: ['800678']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.02 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['257/1', '269/1', '884/1', '1181/2', '1181/3', '1181/4', '1181/5', '1183/1', '1184/1', '1185', '1186/12', '1200', '1214/1', '1255/1', '1262/1', '1262/3', '1263/1', '1264/3', '1264/5', '1264/6']}' v KU 'Banka' sa nenašli dáta.
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp_uo/ogc/features/v1/collections/CP.CadastralParcelUO/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.03 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'E', 'cisla': ['406']}' v KU 'Banka' sa nenašli dáta.
+ku_name:Moravany nad Váhom obec:Banka; Moravany nad Váhom okres:Piešťany kraj:Trnavský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trnavsky norm_okres: piestany norm_obec: banka; moravany nad vahom norm_ku: moravany nad vahom
+_get_nationalCadastralZoningReferences() norm_kraj: trnavsky norm_okres: piestany norm_obec: None norm_ku: moravany nad vahom
+_get_nationalCadastralZoningReferences() found_ids: {'838420'}
+nationalCadastralZoningReferences: ['838420']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.02 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'C', 'cisla': ['191/1', '203/1', '373/1', '373/3', '450/2', '450/3', '553/13', '555', '556/2', '556/13', '1747/30']}' v KU 'Moravany nad Váhom' sa nenašli dáta.
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp_uo/ogc/features/v1/collections/CP.CadastralParcelUO/items?limit=***&filter-lang=***&filter=*** (via proxy)
+get_geometry_of_cadastral_zone_parcels() request duration: 0.02 s
+get_geometry_of_cadastral_zone_parcels() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_geometry_of_cadastral_zone_parcels() data is None
+[WARNING]: Pre parcelu '{'typ': 'E', 'cisla': ['191', '450/101', '1747/101']}' v KU 'Moravany nad Váhom' sa nenašli dáta.
+Fallback to OBEC: Banka; Moravany nad Váhom
+_get_nationalCadastralZoningReferences() norm_kraj: trnavsky norm_okres: piestany norm_obec: banka; moravany nad vahom norm_ku: None
+_get_nationalCadastralZoningReferences() norm_kraj: trnavsky norm_okres: None norm_obec: banka; moravany nad vahom norm_ku: None
+_get_nationalCadastralZoningReferences() norm_kraj: None norm_okres: None norm_obec: banka; moravany nad vahom norm_ku: None
+Fallback to OBEC failed: Nenašlo sa žiadne katastrálne uzemie pre zadané parametre kraj:None, okres:None, obec:Banka; Moravany nad Váhom, katastralneUzemie:None
+No geometries were found.
+nazov_lokality: Moravany nad Váhom
+get_geometry_of_a_geoname nazov_lokality: Moravany nad Váhom
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** nad Váhom, Banka; Moravany nad Váhom, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** nad Váhom, Piešťany, Slovensko
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((17.84852 48.61048, 17.84875 48.61001...  ...  Moravany nad Váhom, okres Piešťany, Trnavský k...
+
+[1 rows x 11 columns]
+geoname_query: Moravany nad Váhom, Piešťany, Slovensko
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((17.84852 48.61048, 17.84875 48.61001...  ...  Moravany nad Váhom, okres Piešťany, Trnavský k...
+
+[1 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Piešťany/582353/gis.geojson...
+Intersections with protected areas...
+Found 3 intersecting parcels with '5st_konsUEV'.
+Found 1 intersecting parcels with 'UEV'.
+Found 1 intersecting parcels with 'MCHU'.
+intersections: {'5st_konsUEV': [{'parcel_label': 'Moravany nad Váhom, okres Piešťany, Trnavský kraj, 922 21, Slovensko', 'NAZOV_UEV': 'Inovecké dubiny', 'KOD_UEV': 'SKUEV4006'}, {'parcel_label': 'Moravany nad Váhom, okres Piešťany, Trnavský kraj, 922 21, Slovensko', 'NAZOV_UEV': 'Inovecké dubiny', 'KOD_UEV': 'SKUEV4006'}, {'parcel_label': 'Moravany nad Váhom, okres Piešťany, Trnavský kraj, 922 21, Slovensko', 'NAZOV_UEV': 'Inovecké dubiny', 'KOD_UEV': 'SKUEV4006'}], 'UEV': [{'parcel_label': 'Moravany nad Váhom, okres Piešťany, Trnavský kraj, 922 21, Slovensko', 'NATIONALSI': 'SKUEV4006', 'SITETITLE_': 'Inovecké dubiny'}], 'MCHU': [{'parcel_label': 'Moravany nad Váhom, okres Piešťany, Trnavský kraj, 922 21, Slovensko', 'NATIONALSI': '184', 'SITETITLE_': 'PP Veľký jarok'}]}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Piešťany/582353/analysis.json...
+
+--- Časy spracovania dokumentu 582353 ---
+  download_and_text   :   1.47 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  13.93 s
+  gis_processing      :   0.97 s
+  CELKOVÝ ČAS         :  16.38 s
+------------------------------------------
+Dokument 582353 bol úspešne spracovaný.

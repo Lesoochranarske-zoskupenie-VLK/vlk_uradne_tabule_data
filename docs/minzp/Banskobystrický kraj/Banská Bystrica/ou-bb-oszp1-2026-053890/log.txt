@@ -156,3 +156,47 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:42:09] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-053890'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-053890/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-053890/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0019630999999999997}
+LLM_tokens: {"input": 8086, "output": 2309, "total": 10395, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-053890/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-053890/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Banskobystrický kraj', 'okres': 'Banská Bystrica', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Jaskyňa mŕtvych netopierov', 'nazov_lokality_norm': 'Jaskyňa mŕtvych netopierov'}
+data: {'kraj': 'Banskobystrický kraj', 'okres': 'Banská Bystrica', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Jaskyňa mŕtvych netopierov', 'nazov_lokality_norm': 'Jaskyňa mŕtvych netopierov'}
+No geometries were found.
+nazov_lokality: Jaskyňa mŕtvych netopierov
+get_geometry_of_a_geoname nazov_lokality: Jaskyňa mŕtvych netopierov
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** mŕtvych netopierov, Banská Bystrica, Slovensko
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((19.64021 48.92594, 19.64027 48.92588...  ...  Jaskyňa mŕtvych netopierov, Brezno, okres Brez...
+
+[1 rows x 11 columns]
+geoname_query: Jaskyňa mŕtvych netopierov, Banská Bystrica, Slovensko
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((19.64021 48.92594, 19.64027 48.92588...  ...  Jaskyňa mŕtvych netopierov, Brezno, okres Brez...
+
+[1 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-053890/gis.geojson...
+Intersections with protected areas...
+Found 1 intersecting parcels with 'UEV'.
+Found 1 intersecting parcels with 'MCHU'.
+Found 1 intersecting parcels with 'CHVU'.
+intersections: {'UEV': [{'parcel_label': 'Jaskyňa mŕtvych netopierov, Brezno, okres Brezno, Banskobystrický kraj, Slovensko', 'NATIONALSI': 'SKUEV0302', 'SITETITLE_': 'Ďumbierske Tatry'}], 'MCHU': [{'parcel_label': 'Jaskyňa mŕtvych netopierov, Brezno, okres Brezno, Banskobystrický kraj, Slovensko', 'NATIONALSI': '1359', 'SITETITLE_': 'NPP Jaskyňa mŕtvych netopierov'}], 'CHVU': [{'parcel_label': 'Jaskyňa mŕtvych netopierov, Brezno, okres Brezno, Banskobystrický kraj, Slovensko', 'NATIONALSI': 'SKCHVU018', 'SITETITLE_': 'Nízke Tatry'}]}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minzp/Banskobystrický kraj/Banská Bystrica/ou-bb-oszp1-2026-053890/analysis.json...
+
+--- Časy spracovania dokumentu ou-bb-oszp1-2026-053890 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :   9.74 s
+  gis_processing      :   0.72 s
+  CELKOVÝ ČAS         :  11.17 s
+------------------------------------------
+Dokument ou-bb-oszp1-2026-053890 bol úspešne spracovaný.

@@ -1,0 +1,96 @@
+{
+  "cislo_konania_spisu": "OU-KS-OSZP-2026/025611-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Slovenský vodohospodársky podnik, štátny podnik, Povodie Hornádu - odštepný závod",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Košice-okolie",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Bohdanovce",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "647/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Oľšava",
+    "nazov_lokality_norm": "Oľšava"
+  },
+  "typ_dokumentu": "Oznámenie o výrube drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín",
+    "výrub 7 ks vŕba",
+    "výrub 5 ks jelša",
+    "výrub krovitých porastov",
+    "preventívne protipovodňové opatrenie"
+  ],
+  "rozsah_zasahu": "7 ks vŕba, 5 ks jelša a krovité porasty vo výmere 500 m2 (Svib, Trnka, Šípka, Kalina, Baza); úsek r.km 10,250 – 10,370; plánovaný termín v období vegetačného kľudu v rokoch 2027-2028",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": null,
+  "dotknute_zivocichy_rastliny": [
+    "vŕba",
+    "jelša",
+    "svib",
+    "trnka",
+    "šípka",
+    "kalina",
+    "baza"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane pred povodňami",
+      "cislo": "7/2010 Z. z.",
+      "paragrafy": [
+        "§ 4 ods. 2 písm. e)"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 48 ods. 5 písm. c)",
+        "§ 49 ods. 1 písm. b)"
+      ]
+    }
+  ],
+  "zhrnutie": "Slovenský vodohospodársky podnik oznámil plánovaný výrub 7 ks vŕb, 5 ks jelší a krovitých porastov na výmere 500 m2 na parcele KN-C č. 647/1 v k. ú. Bohdanovce, v lokalite Oľšava (r.km 10,250 – 10,370), z dôvodu protipovodňových opatrení. Výrub je plánovaný na vegetačný kľud v rokoch 2027-2028. Dokument neuvádza, či ide o chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Nižná Olšava, okres Stropkov, Prešovský kraj, 090 32, Slovensko",
+          "NATIONALSI": "SKUEV0939",
+          "SITETITLE_": "Horný tok Ondavy"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

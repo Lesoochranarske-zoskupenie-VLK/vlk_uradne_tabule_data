@@ -1,0 +1,154 @@
+Kraj: Prešovský kraj
+Okres: Svidník
+
+OCR_accurracy: HIGH
+
+**OKRESNÝ ÚRAD SVIDNÍK**
+odbor starostlivosti o životné prostredie
+Sov. hrdinov 102, 089 01 Svidník
+
+Číslo: OU-SK-OSZP-2026/007743-012 Svidník 23. 12. 2026
+
+# VEREJNÁ VYHLÁŠKA
+
+## ROZHODNUTIE
+
+Okresný úrad Svidník, odbor starostlivosti o životné prostredie, ktorý je podľa ust. § 5 ods. 1 zákona č. 525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov príslušným orgánom štátnej správy starostlivosti o životné prostredie a § 3 ods. 1 písm. e) zákona č. 180/2013 Z .z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov, podľa § 58 písm. c) a § 61 písm. a) zákona č. 364/2004 Z. z. o vodách Podľa § 26 ods. 4 vodného zákona povolenie orgánu štátnej vodnej správy na zhotovenie vodnej stavby je súčasne rozhodnutím o stavebnom zámere a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov (vodný zákon) v znení neskorších predpisov (ďalej len „vodný zákon") príslušným orgánom na úseku štátnej vodnej správy a ako špeciálny stavebný úrad (ďalej len „stavebný úrad") podľa § 61 písm. c) vodného zákona a podľa § 16 ods. 1 zákona č. 25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov (Stavebný zákon) v znení neskorších predpisov (ďalej len „stavebný zákon") na základe žiadosti stavebníka **Východoslovenská vodárenská spoločnosť, a.s., Komenského 50, 042 48 Košice, IČO: 36 570 460** vo veci vydania povolenia – rozhodnutia o stavebnom zámere na uskutočnenie vodnej stavby a výsledku uskutočneného vodoprávneho, stavebného konania, rozhodujúc podľa ustanovení § 73 vodného zákona a podľa § 60 stavebného zákona v spojení s § 14 vyhlášky č. 60/2025 Z. z. o štruktúre a prevádzke informačného systému územného plánovania a výstavby, o obsahu podaní a obsahu a rozsahu dokumentácie stavby (ďalej len „vyhláška č. 60/2025 Z. z.") a v súlade s ustanovením § 16 ods. 3 stavebného zákona, § 46 a § 47 zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) v znení neskorších predpisov (ďalej len „správny poriadok") rozhodol pre stavebníka:
+
+**Východoslovenská vodárenská spoločnosť, a.s.,**
+**Komenského 50, 042 48 Košice**
+**IČO: 36 570 460**
+
+tak, že vydáva
+
+**rozhodnutie o stavebnom zámere**
+
+na uskutočnenie vodnej stavby „**SK-Svidnička Zokruhovanie vodovodu**" podľa § 26 ods. 1 vodného zákona, v spojení s § 60 stavebného zákona.
+
+*OU-SK-OSZP-2026/007743-0026207/2026-P001*
+
+---
+
+*Strana 2 rozhodnutia číslo OU-SK-OSZP-2026/007743-012*
+
+**Základné údaje o stavbe:**
+
+| | |
+|---|---|
+| **ID stavby:** | nepridelené - listinné podanie |
+| **názov stavby:** | „SK-Svidnička Zokruhovanie vodovodu" |
+| **stavebné objekty:** | SO 01 Vodovodné potrubie, SO 01.1 vodovodné prípojky |
+| **miesto stavby:** | Svidnička |
+| **stavebné pozemky:** | parc. KN-C č. 144, 202, 447/1, 448, 452/1 (KN-E č. 1016) a 511/1 (KN-E č. 1002) v katastrálnom území Svidnička, okres Svidník |
+| **stavebník:** | Východoslovenská vodárenská spoločnosť, a.s., Komenského 50, 042 48 Košice |
+| **vlastník stavby:** | Východoslovenská vodárenská spoločnosť, a.s., Komenského 50, 042 48 Košice |
+| **typ stavby:** | jednoduchá stavba |
+| **projektant:** | Ing. Peter Leško (autorizovaný stavebný inžinier, 7284*I2, Konštrukcie inžinierskych stavieb) |
+
+**Identifikačné údaje dokumentácie:**
+
+projektová dokumentácia s názvom:
+
+**Názov a miesto stavby: „SK-Svidnička Zokruhovanie vodovodu"** parc. KN-C č. 144, 202, 447/1, 448, 452/1 (KN-E č. 1016) a 511/1 (KN-E č. 1002) v katastrálnom území Svidnička
+
+**Zoznam účastníkov konania:**
+
+*Obec Svidnička, Svidnička 19, 090 02 Kružľová*
+
+**Pozemok parc. KN-C č. 144,** katastrálne územie Svidnička, okres Svidník, je vedený v katastri nehnuteľností Slovenskej republiky na liste vlastníctva č. 1 ako zastavaná plocha a nádvorie o výmere 66 m², **parc. KN-C č. 447/1** katastrálne územie Svidnička, okres Svidník, je vedený v katastri nehnuteľnosti Slovenskej republiky na liste vlastníctva č. 1 ako zastavaná plocha a nádvorie o výmere 5 067 m², **parc. KN-C č. 448** katastrálne územie Svidnička, okres Svidník, je vedený v katastri nehnuteľnosti Slovenskej republiky na liste vlastníctva č. 1 ako zastavaná plocha a nádvorie o výmere 7 282 m² a **KN-C č. 452/1 (KN-E č. 1016)** je vedený v katastri nehnuteľnosti Slovenskej republiky na liste vlastníctva č. 1 ako vodná plocha o výmere 43 092 m².
+
+*Juraj Ščerba, r. Ščerba Svidnička 10, 090 02 Kružľová a Teťana Ščerbová, r. Čonka, Svidnička 10, 090 02 Kružľová*
+
+**Pozemok parc. KN-C č. 202,** katastrálne územie Svidnička, okres Svidník, je vedený v katastri nehnuteľnosti Slovenskej republiky na liste vlastníctva č. 5 ako zastavaná plocha a nádvorie o výmere 1 744 m².
+
+*Slovenská republika, Správca Slovenský pozemkový fond, Búdková 36, 817 15 Bratislava*
+
+**Pozemok parc. KN-C č. 511/1 (KN-E č. 1002),** katastrálne územie Svidnička, okres Svidník, je vedený v katastri nehnuteľnosti Slovenskej republiky na liste vlastníctva č. 311 ako ostatná plocha o výmere 10 536 m².
+
+*OU-SK-OSZP-2026/007743-0026207/2026-P001*
+
+---
+
+*Strana 3 rozhodnutia číslo OU-SK-OSZP-2026/007743-012*
+
+**A: Podrobné údaje o stavbe:**
+
+Účelom navrhovanej vodnej stavby je rozšírenie a zokruhovanie verejného vodovodu v obci Svidnička. Časť rodinných domov na ľavom brehu potoka Svidničanka v súčasnosti nemá možnosť priameho napojenia na verejný vodovod. Zásobovanie pitnou vodou je v tejto časti riešené prostredníctvom dlhých združených vodovodných prípojok alebo studní. Technické riešenie pozostáva z výstavby novej vetvy vodovodného potrubia, jej napojenia na jestvujúce vodovodné potrubie a z prepojenia jestvujúcich vodovodných prípojok. Realizáciou stavby dôjde k zokruhovaniu časti verejnej vodovodnej siete, čím sa zlepšia prevádzkové podmienky zásobovania pitnou vodou, zvýši sa spoľahlivosť dodávky vody a prispeje sa k zlepšeniu kvality vody v dotknutej časti obce.
+
+Navrhovaná stavba pozostáva z výstavby rozšírenia rozvodného vodovodného potrubia vrátane napojenia na verejný vodovod, vodovodných prípojok a príslušenstva (uzávery, hydranty). Je situovaná prevažne v území s jestvujúcou zástavbou a v trasách verejne prístupných plôch, miestnych komunikácií, spevnených a nespevnených plôch. Ide o podzemnú líniovú stavbu technickej infraštruktúry, ktorá nemení funkčné využitie územia a po dokončení nebude mať negatívny vplyv na urbanistickú štruktúru obce ani na krajinný ráz. Realizáciou stavby dôjde k rozšíreniu a zokruhovaniu verejného vodovodu, čím sa zlepší spoľahlivosť zásobovania pitnou vodou, prevádzkové pomery a kvalita vody v časti obce.
+
+**Zdroj vody**
+
+Obec Svidnička je zásobovaná pitnou vodou z lokálnych podzemných prameňov. Navrhované potrubie bude napojené na jestvujúci verejný vodovod obce Svidnička. Zokruhovanie nemení zdroj vody ani koncepciu zásobovania.
+
+**Akumulácia vody**
+
+Akumulácia vody je zabezpečená v jestvujúcom vodojeme Svidnička s objemom 100 m³. Vodojem slúži na vyrovnávanie odberových nerovnomerností, stabilizáciu tlakových pomerov a zabezpečenie zásoby vody pre potreby požiarnej ochrany. Navrhované zokruhovanie nevyžaduje zmenu objemu akumulácie ani zásah do vodojemu.
+
+**Veľkosť potrubia**
+
+Veľkosť potrubia je v súlade s STN 75 5401 a Vyhlášky MŽP SR č. 684/2006 Z. z.. Potrubie je navrhované na väčší z prietokov: požiarnej potreby Qpož /7,5 l/s/ a maximálnej hodinovej potreby Qh. Potrubie navrhujeme dimenzie DN/OD 110 mm, ktoré zabezpečuje prietok vody potrebnej pre hasenie požiaru bytovej zástavby. Potrubie je dimenzované na menovitý tlak 1,0 MPa. Potrubie je navrhnuté v sklone min 0,3 %.
+
+**Tlakové pomery**
+
+Navrhované riešenie zodpovedá tlakovým pomerom jestvujúcej sústavy. Tlakové pomery spotrebiska sú dané kótou VDJ „Svidnička" /max. hl. 346,50 m n. m. a dno 343,70 m n. m./ a kótami terénu zástavby. Kóty terénu sú v rozpätí: vodovodné potrubie: 307,50 - 318,00 m n. m. V zmysle STN 75 5401 čl. 17 hydrostatický pretlak vo vodovodnej sieti má byť v rozmedzí 0,25 až 0,60 MPa, resp. pri zložitejšom členení terénu a v zástavbe na okraji spotrebiska môže byť v rozmedzí 0,15 až 0,70 MPa.
+
+*OU-SK-OSZP-2026/007743-0026207/2026-P001*
+
+---
+
+*Strana 4 rozhodnutia číslo OU-SK-OSZP-2026/007743-012*
+
+**SO 01 Vodovodné potrubie**
+
+Navrhované vodovodné potrubie bude súčasťou rozvodnej siete verejného vodovodu obce Svidnička a bude slúžiť na dopravu pitnej vody v rámci spotrebiska. Realizáciou stavby dôjde k rozšíreniu a zokruhovaniu časti jestvujúcej verejnej vodovodnej siete.
+
+SO 01 Vodovodné potrubie pozostáva:
+
+- z výstavby vetvy vodovodného potrubia z HDPE rúr DN/OD 110 mm s napojením na jestvujúce rozvodné potrubie z LT rúr DN 100 mm a z HDPE rúr DN/OD 50 mm,
+- z prepojenia vodovodných prípojok pre jednotlivé nehnuteľnosti.
+
+Celková dĺžka navrhovaného potrubia je 738,0 m. Trasa potrubia je vedená prevažne pri spevnenej ceste, miestami so staršou asfaltovou povrchovou úpravou, miestami so štrkovou povrchovou úpravou, čiastočne v zelených pásoch a na nespevnených plochách. Napojenie potrubia na jestvujúci verejný vodovod bude riešené v miestach jestvujúcich uzlov verejného vodovodu s použitím príslušných armatúr a tvaroviek. Trasovanie rešpektuje jestvujúcu zástavbu, podzemné a nadzemné vedenia technickej infraštruktúry a priestorové možnosti územia. Trasa je navrhnutá tak, aby sa minimalizovali zásahy do spevnených plôch miestnych komunikácií.
+
+Potrubie bude ukladané klasickým výkopom ryhy, pričom v úsekoch so zvýšenými technickými alebo dopravnými nárokmi bude použitá aj bezvýkopová technológia – riadené vŕtanie (HDD).
+
+Uzávery budú systematicky osadené v miestach uzlov a pred každým hydrantom, čím sa umožní ich samostatné odstavenie počas údržby alebo mimoriadnych zásahov. Hydranty budú osadené v požadovaných úsekoch trasy vodovodu.
+
+Hydranty budú nadzemné aj podzemné. V miestach, kde by tvorili prekážku v komunikačnom priestore, budú použité podzemné. Tento spôsob osadenia zabezpečí plynulosť dopravy, minimalizuje riziko poškodenia nadstavcov a zaručuje bezpečný pohyb osôb a vozidiel v priestore komunikácií. V najvyšších bodoch trasy sa pre účely odvzdušňovania potrubia osadia hydranty alebo automatické vzdušníky. V najnižších bodoch trasy budú pre účely odkaľovania a vypúšťania vodovodu osadené hydranty ako kalníky. Navrhované hydranty budú slúžiť na preplachovanie, odvzdušňovanie a odkaľovanie potrubí, ako aj na protipožiarne účely hasenia v zástavbe.
+
+Na potrubie bude uložený vyhľadávací vodič CY 6 mm², vo vzdialenosti 300 mm nad potrubím bude uložená výstražná fólia modrej farby. Orientačné stĺpiky a informačné tabuľky budú zhotovené v modro-bielom vyhotovení v súlade s normami a požiadavkami na identifikáciu vedení technickej infraštruktúry.
+
+**SO 01.1 vodovodné prípojky**
+
+Na potrubie rozšírenia vodovodu budú napojení súčasní aj budúci odberatelia pitnej vody. Trasa vodovodných prípojok bude priama, čo najkratšia, a to v rozsahu od miesta napojenia na hlavné vodovodné potrubie až po hranicu (oplotenie) nehnuteľností odberateľov, prípadne po vodomernú šachtu.
+
+Vodovodné prípojky budú z rúr HDPE s profilmi DN 32x1,9 mm v počte 7 ks a celkovej dĺžky 19,0 m. Každá prípojka bude vybavená uličným ventilom so zákopovou súpravou a poklopom. Poklopy budú umiestnené mimo asfaltových plôch ciest.
+
+*OU-SK-OSZP-2026/007743-0026207/2026-P001*
+
+---
+
+*Strana 5 rozhodnutia číslo OU-SK-OSZP-2026/007743-012*
+
+**B: Údaje zo zisťovacieho konania:**
+
+Pre navrhovanú činnosť nebolo vedené zisťovacie konanie podľa zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
+
+**C: Zoznam záväzných stanovísk a záväzných vyjadrení uplatnených v konaní:**
+
+- Správa o prerokovaní stavebného zámeru k stavbe „SK – Svidnička Zokruhovanie vodovodu" z 10/2026, ktorú vypracovala Gabriela Hirešová;
+- Zmluva o budúcej zmluve o zriadení vecného bremena medzi budúcim povinným z vecného bremena: Obec Svidnička, zastúpená starostkou obce Annou Paňkovou, Svidnička 19, 080 01 Kružľová, IČO: 00 331 015 a budúcim oprávneným z vecného bremena: VVS, a.s., Komenského 50, 042 48 Košice, IČO: 36 570 460 pod číslom 2684/2026/DZ/UPIV/ZML zo dňa 01.09.2026;
+- Výpis z uznesenia č. 4/2026 Obce Svidnička pod číslom OcU89/2026 zo dňa 06.07.2026;
+- Plnomocenstvo medzi splnomocniteľom VVS, a.s., Komenského 50, 042 48 Košice, IČO: 36 570 460 a splnomocnencom JUDr. Eva Suchanová, Slivník 560/19, 040 01 Košice zo dňa 05.03.2026;
+- Zmluva o budúcej zmluve o zriadení vecného bremena medzi budúcim povinným z vecného bremena: Ščerbová Teťana, r. Čonka, Svidnička č. 10, 090 02 Svidnička a budúcim oprávneným z vecného bremena: VVS, a.s., Komenského 50, 042 48 Košice, IČO: 36 570 460 pod číslom 2798/2026/DZ/UPIV/ZML zo dňa 12.10.2026;
+- Zmluva o budúcej zmluve o zriadení vecného bremena medzi budúcim povinným z vecného bremena: Ščerba Jozef, r. Ščerba, Svidnička č. 10, 090 02 a budúcim oprávneným z vecného bremena: VVS, a.s., Komenského 50, 042 48 Košice, IČO: 36 570 460 pod číslom 2797/2026/DZ/UPIV/ZML zo dňa 12.10.2026;
+- Súhlasné záväzné stanovisko obce Svidnička o súlade projektovej dokumentácie so záväznou časťou územného plánu pod číslom OcÚ/42/2026 zo dňa 23.03.2026;
+- Vyjadrenie Obce Svidnička k využitiu parcely KN-E č. 1002 pod číslom OcÚ43/2026 zo dňa 23.03.2026;
+- Stanovisko Slovenského pozemkového fondu, Búdková 36, 817 15 Bratislava pod číslom SPFS073554/2026/740 a SPFZ187352/2026 zo dňa 13.10.2023;
+- Záväzné stanovisko Krajského pamiatkového úradu, Hlavná 115, 080 01 Prešov pod číslom Z-PUSR-022604/2026 zo dňa 23.03.2026;
+- Záväzné stanovisko Regionálneho úradu verejného zdravotníctva so sídlom vo Svidníku, Sov. hrdinov 79, 089 01 Svidník pod číslom RÚVZSK/OHŽPaZ/362/1015/2026 zo dňa 19.03.2026;
+- Vyjadrenie Okresného úradu Svidník, odboru starostlivosti o životné prostredie, úseku štátnej vodnej správy, Sov. hrdinov 102, 089 01 Svidník pod číslom OU-SK-OSZP-2026/003021-002 zo dňa 10.03.2026;
+
+*OU-SK-OSZP-2026/007743-0026207/2026-P001*
+
+Originál tohto dokumentu obsahuje ďalších 19 strán, ktoré ale neboli prevedené do textu.

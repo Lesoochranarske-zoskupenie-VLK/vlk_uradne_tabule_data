@@ -1,0 +1,55 @@
+{
+  "cislo_konania_spisu": "OU-SN-OSZP-2026/025387-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-16",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Východoslovenská distribučná, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Spišská Nová Ves",
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie podľa § 47 ods. 7 zákona o ochrane prírody a krajiny (oznámenie o výrube drevín)",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "výrub drevín v ochranných pásmach 22 kV a 110 kV elektrického vedenia",
+    "výrub drevín v ochrannom pásme elektrických staníc",
+    "údržba ochranného pásma VN a VVN vedenia"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "ochranné pásmo VN vedenia",
+    "ochranné pásmo VVN vedenia"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 82 ods. 8"
+      ]
+    },
+    {
+      "nazov": "Zákon o energetike a o zmene a doplnení niektorých zákonov",
+      "cislo": "251/2012 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Východoslovenská distribučná, a.s. oznamuje výrub drevín v ochranných pásmach 22 kV a 110 kV elektrického vedenia a elektrických staníc v okrese Spišská Nová Ves z dôvodu údržby ochranného pásma a zabránenia kontaktu vegetácie s vodičmi. Rozsah výrubu (počet drevín, plocha) ani konkrétne obce a katastrálne územia nie sú v dokumente uvedené. Účasť verejnosti v konaní nie je možná podľa § 82 ods. 8 zákona o ochrane prírody a krajiny."
+}

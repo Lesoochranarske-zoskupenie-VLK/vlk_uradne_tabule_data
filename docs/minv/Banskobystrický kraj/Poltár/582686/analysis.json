@@ -1,0 +1,94 @@
+{
+  "cislo_konania_spisu": "OU-PT-OSZP-2026/000679",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-21",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "v lehote do 3 pracovných dní od doručenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "Ján Skrutek",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Poltár",
+    "obec": "Kokava nad Rimavicou",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Kokava nad Rimavicou",
+        "parcely": [
+          {
+            "typ": "E",
+            "cisla": [
+              "2366"
+            ]
+          },
+          {
+            "typ": "C",
+            "cisla": [
+              "5053"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie o začatí konania verejnou vyhláškou",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub dreviny"
+  ],
+  "rozsah_zasahu": "výrub dreviny smrek obyčajný (Picea abies), počet nie je v dokumente uvedený",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "smrek obyčajný (Picea abies)"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 3",
+        "§ 68 písm. c)",
+        "§ 68 písm. m)"
+      ]
+    },
+    {
+      "nazov": "zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 33 ods. 2",
+        "§ 23 ods. 1",
+        "§ 23 ods. 3",
+        "§ 26 ods. 1",
+        "§ 26 ods. 2"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 2 ods. 3",
+        "§ 3 ods. 1 písm. e)",
+        "§ 4 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Poltár upovedomuje verejnou vyhláškou o začatom konaní o udelení súhlasu na výrub smreka obyčajného na pozemkoch EKN 2366 a CKN 5053 v katastrálnom území Kokava nad Rimavicou pre žiadateľa Jána Skrutka. Účastníci konania sa môžu k podkladom vyjadriť do 3 pracovných dní od doručenia oznámenia. Dokument neuvádza, že by výrub zasahoval chránené územie, a nešpecifikuje počet stromov."
+}

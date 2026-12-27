@@ -1,7 +1,22 @@
 [
   {
-    "date": "2026-12-15 13:37:43",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582353 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=8&odbor=10&sekcia=uradna-tabula&subor=582353): Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Piešťany/582353/orig.bin"
+    "date": "2026-12-27 19:27:24",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['257/1', '269/1', '884/1', '1181/2', '1181/3', '1181/4', '1181/5', '1183/1', '1184/1', '1185', '1186/12', '1200', '1214/1', '1255/1', '1262/1', '1262/3', '1263/1', '1264/3', '1264/5', '1264/6']}' v KU 'Banka' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:27:24",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['406']}' v KU 'Banka' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:27:24",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['191/1', '203/1', '373/1', '373/3', '450/2', '450/3', '553/13', '555', '556/2', '556/13', '1747/30']}' v KU 'Moravany nad Váhom' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:27:24",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['191', '450/101', '1747/101']}' v KU 'Moravany nad Váhom' sa nenašli dáta."
   }
 ]

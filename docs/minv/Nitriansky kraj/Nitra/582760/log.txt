@@ -160,3 +160,49 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:13:51] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582760'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582760/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582760/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0017135000000000002}
+LLM_tokens: {"input": 7100, "output": 2007, "total": 9107, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582760/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582760/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Nitriansky kraj', 'okres': 'Nitra', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'CHA Levické rybníky', 'nazov_lokality_norm': 'Levické rybníky'}
+data: {'kraj': 'Nitriansky kraj', 'okres': 'Nitra', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'CHA Levické rybníky', 'nazov_lokality_norm': 'Levické rybníky'}
+No geometries were found.
+nazov_lokality: Levické rybníky
+get_geometry_of_a_geoname nazov_lokality: Levické rybníky
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** rybníky, Nitra, Slovensko
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((18.60141 48.19873, 18.60144 48.19869...  ...  Levické rybníky, Levice, okres Levice, Nitrian...
+1  MULTIPOLYGON (((18.60165 48.19872, 18.60168 48...  ...  Levické rybníky, Levice, okres Levice, Nitrian...
+2  POLYGON ((18.60616 48.20215, 18.60713 48.20081...  ...  Levické rybníky, Nixbrod, Levice, okres Levice...
+
+[3 rows x 11 columns]
+geoname_query: Levické rybníky, Nitra, Slovensko
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((18.60141 48.19873, 18.60144 48.19869...  ...  Levické rybníky, Levice, okres Levice, Nitrian...
+1  MULTIPOLYGON (((18.60165 48.19872, 18.60168 48...  ...  Levické rybníky, Levice, okres Levice, Nitrian...
+2  POLYGON ((18.60616 48.20215, 18.60713 48.20081...  ...  Levické rybníky, Nixbrod, Levice, okres Levice...
+
+[3 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582760/gis.geojson...
+Intersections with protected areas...
+Found 2 intersecting parcels with 'MCHU'.
+intersections: {'MCHU': [{'parcel_label': 'Levické rybníky, Levice, okres Levice, Nitriansky kraj, Slovensko', 'NATIONALSI': '89', 'SITETITLE_': 'CHA Levické rybníky'}, {'parcel_label': 'Levické rybníky, Levice, okres Levice, Nitriansky kraj, Slovensko', 'NATIONALSI': '89', 'SITETITLE_': 'CHA Levické rybníky'}]}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Nitriansky kraj/Nitra/582760/analysis.json...
+
+--- Časy spracovania dokumentu 582760 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :   7.62 s
+  gis_processing      :   0.31 s
+  CELKOVÝ ČAS         :   7.93 s
+------------------------------------------
+Dokument 582760 bol úspešne spracovaný.

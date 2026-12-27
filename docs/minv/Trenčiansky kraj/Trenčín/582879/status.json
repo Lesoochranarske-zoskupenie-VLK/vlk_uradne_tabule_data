@@ -1,7 +1,17 @@
 [
   {
-    "date": "2026-12-23 22:26:34",
-    "type": "error",
-    "text": "Zlyhalo spracovanie dokumentu 582879 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=582879): Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiException - {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+    "date": "2026-12-27 19:25:30",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['4949/2', '6452/10', '6452/12', '6455/1', '6455/2', '6455/4']}' v KU 'Trenčianska Teplá' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:25:30",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'E', 'cisla': ['6452', '6445', '6455', '6558/1', '6454', '6445/1']}' v KU 'Trenčianska Teplá' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-27 19:25:32",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
   }
 ]

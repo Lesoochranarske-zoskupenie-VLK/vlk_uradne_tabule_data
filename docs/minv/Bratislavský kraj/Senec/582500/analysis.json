@@ -1,0 +1,66 @@
+{
+  "cislo_konania_spisu": "OU-SC-OSZP-2026/037916",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-18",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "v lehote nie dlhšej ako 5 pracovných dní od zverejnenia upovedomenia o podaní žiadosti na elektronickom sídle správneho orgánu"
+  },
+  "ziadatel_navrhovatel": "Fondex s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Senec",
+    "obec": "Hrubá Borša",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Hrubá Borša",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "277"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Hrubá Borša",
+    "nazov_lokality_norm": "Hrubá Borša"
+  },
+  "typ_dokumentu": "Oznámenie o začatom správnom konaní",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub 1 ks dreviny",
+    "stavba BD Hrubá Borša"
+  ],
+  "rozsah_zasahu": "1 ks dreviny",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 2 ods. 1",
+        "§ 47 ods. 3",
+        "§ 82 ods. 3",
+        "§ 82 ods. 6",
+        "§ 82 ods. 7"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Senec začal správne konanie o žiadosti spoločnosti Fondex s.r.o. (zastúpenej OVS inžiniering s.r.o.) o súhlas na výrub 1 ks dreviny na parcele registra C č. 277 v k. ú. Hrubá Borša, z dôvodu plánovanej stavby „BD Hrubá Borša“. Dokument neuvádza, či sa lokalita nachádza v chránenom území.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

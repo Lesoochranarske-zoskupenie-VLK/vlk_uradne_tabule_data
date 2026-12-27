@@ -1,0 +1,109 @@
+{
+  "cislo_konania_spisu": "OU-KS-OSZP-2026/023263-003",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "najneskôr na ústnom pojednávaní dňa 14. 01. 2027 (štvrtok) o 09.30 h"
+  },
+  "ziadatel_navrhovatel": "Colas Slovakia, a. s., Orešianska 7, 917 01 Trnava",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Košice-okolie",
+    "obec": "Trebejov",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Trebejov",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "390/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": "parc. reg. KN-C č. 390/1, k. ú. Trebejov",
+    "nazov_lokality_norm": "Trebejov"
+  },
+  "typ_dokumentu": "Oznámenie o začatí vodoprávneho konania a nariadenie ústneho pojednávania verejnou vyhláškou",
+  "kategorie_vlk": [
+    "VYSTAVBA_V_PRIRODE"
+  ],
+  "typ_zasahu": [
+    "vŕtaná studňa (vodný zdroj)",
+    "stavba studne so zárubnicou DN125",
+    "uloženie vodovodného potrubia v ochrannej rúre FXP75"
+  ],
+  "rozsah_zasahu": "hydrogeologický vrt hĺbky 61,50 m, ročná potreba vody 370 m3/r",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16",
+        "§ 51",
+        "§ 51 ods. 2",
+        "§ 51 ods. 3",
+        "§ 53"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon (zákon o vodách)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61",
+        "§ 73 ods. 4"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": null,
+      "paragrafy": [
+        "§ 26 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Spoločnosť Colas Slovakia, a. s. žiada o stavebný zámer na vodnú stavbu, vŕtanú studňu hĺbky 61,50 m s ročným odberom cca 370 m3 vody, na parc. KN-C 390/1 v k. ú. Trebejov mimo zastavaného územia pre areál obaľovacej stanice. Dokument oznamuje začatie vodoprávneho konania a ústne pojednávanie na 14. 01. 2027. Dokument neuvádza, či sa lokalita nachádza v chránenom území.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Trebejov, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "SKUEV0941",
+          "SITETITLE_": "Trebejovské skaly"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Trebejov, okres Košice-okolie, Košický kraj, Slovensko",
+          "NATIONALSI": "SKCHVU036",
+          "SITETITLE_": "Volovské vrchy"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

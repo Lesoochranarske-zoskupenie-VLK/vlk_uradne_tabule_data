@@ -1,0 +1,205 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-14",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Farma Boroš s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Žarnovica",
+    "obec": "Voznica",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Voznica",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "733",
+              "731/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": "areál farmy",
+    "nazov_lokality_norm": "Voznica"
+  },
+  "typ_dokumentu": "Informácia pre verejnosť k oznámeniu o zmene navrhovanej činnosti",
+  "kategorie_vlk": [
+    "POLNOHOSPODARSTVO"
+  ],
+  "typ_zasahu": [
+    "rekonštrukcia ustajňovacieho priestoru",
+    "nadstavba ustajňovacieho priestoru",
+    "obojstranná prístavba",
+    "chov hovädzieho dobytka",
+    "vybudovanie železobetónovej zásobnej nádrže na vodu",
+    "vybudovanie akumulačnej nádrže a vsakovacieho zariadenia na dažďovú vodu",
+    "nové oceľové konštrukcie, napájadlá a krmítka"
+  ],
+  "rozsah_zasahu": "zastavaná plocha sa zväčší z 703,7 m2 na 1429,2 m2 (+725,5 m2); výška objektu z 2,10 m na 4,25 m; kapacita cca 230 ks HD (pôvodne 96 ks HD); zásobná nádrž 23 m3, akumulačná nádrž 6,0 m3",
+  "typ_uzemia": [
+    "CHKO Štiavnické vrchy"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [
+    "jelenia zver",
+    "diviačia zver"
+  ],
+  "odkaz_enviroportal": "www.enviroportal.sk",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "24/2006 Z.z.",
+      "paragrafy": [
+        "§ 3 písm. l)",
+        "§ 3 písm. t)",
+        "§ 18 ods. 2 písm. d)",
+        "§ 23 ods. 5",
+        "§ 24 ods. 1",
+        "§ 29 ods. 1 písm. b)",
+        "§ 29 ods. 3",
+        "§ 29 ods. 5",
+        "§ 29 ods. 6",
+        "§ 29 ods. 16",
+        "§ 30 ods. 1",
+        "§ 30 ods. 2",
+        "§ 30 ods. 7",
+        "§ 38 ods. 1",
+        "§ 38 ods. 4",
+        "§ 40",
+        "§ 56 písm. b)",
+        "§ 64 ods. 1 písm. f)"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z.z.",
+      "paragrafy": [
+        "§ 178 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška Ministerstva životného prostredia SR o zaobchádzaní so znečisťujúcimi látkami",
+      "cislo": "200/2018 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o odpadoch",
+      "cislo": "79/2015 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška o ochrane ovzdušia",
+      "cislo": "248/2023 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Vyhláška MŽP SR (klasifikácia vodných tokov)",
+      "cislo": "211/2005 Z.z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Farma Boroš s.r.o. plánuje rekonštrukciu, nadstavbu a obojstrannú prístavbu ustajňovacieho priestoru pre chov hovädzieho dobytka v extraviláne obce Voznica (k.ú. Voznica, CKN 733 a 731/2), pričom zastavaná plocha sa zväčší o 725,5 m2 a kapacita sa zvýši na cca 230 ks HD. Areál sa nachádza v CHKO Štiavnické vrchy, čo dokument uvádza ako chránené územie. Zisťovacie konanie začalo doručením oznámenia 14.12.2026.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "5st_konsUEV": [
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NAZOV_UEV": "Hodrušská hornatina",
+          "KOD_UEV": "SKUEV0263"
+        },
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NAZOV_UEV": "Hodrušská hornatina",
+          "KOD_UEV": "SKUEV0263"
+        },
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NAZOV_UEV": "Hodrušská hornatina",
+          "KOD_UEV": "SKUEV0263"
+        },
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NAZOV_UEV": "Hodrušská hornatina",
+          "KOD_UEV": "SKUEV0263"
+        },
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NAZOV_UEV": "Hodrušská hornatina",
+          "KOD_UEV": "SKUEV0263"
+        },
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NAZOV_UEV": "Hodrušská hornatina",
+          "KOD_UEV": "SKUEV0263"
+        },
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NAZOV_UEV": "Hodrušská hornatina",
+          "KOD_UEV": "SKUEV0263"
+        },
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NAZOV_UEV": "Hodrušská hornatina",
+          "KOD_UEV": "SKUEV0263"
+        },
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NAZOV_UEV": "Hodrušská hornatina",
+          "KOD_UEV": "SKUEV0263"
+        }
+      ],
+      "UEV": [
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NATIONALSI": "SKUEV0263",
+          "SITETITLE_": "Hodrušská hornatina"
+        },
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NATIONALSI": "SKUEV0947",
+          "SITETITLE_": "Stredný tok Hrona"
+        }
+      ],
+      "MCHU": [
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NATIONALSI": "1295",
+          "SITETITLE_": "PR Pralesy Slovenska-Drastvica"
+        },
+        {
+          "parcel_label": "Voznica, okres Žarnovica, Banskobystrický kraj, Slovensko",
+          "NATIONALSI": "1023",
+          "SITETITLE_": "PR Kojatín"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

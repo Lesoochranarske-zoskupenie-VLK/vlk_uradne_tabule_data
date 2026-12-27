@@ -12,3 +12,58 @@ Traceback (most recent call last):
     raise RuntimeError(f"Nepodporovaný typ súboru pre konverziu na text: {source_file_path}")
 RuntimeError: Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582308/orig.bin
 [ERROR]: Zlyhalo spracovanie dokumentu 582308 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** Nepodporovaný typ súboru pre konverziu na text: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582308/orig.bin
+[2026-12-27 18:58:22] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582308'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582308/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582308/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 24 ods. 1 písm. i)' zákona '24/2006 Z. z. o posudzovaní  vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších  predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 1 ods. 1 písm. c)' zákona '525/2003 Z. z.  o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení  neskorších predpisov, ako správn'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5 ods. 1' zákona '525/2003 Z. z.  o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení  neskorších predpisov, ako správn'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 písm. l)' zákona 'o posudzovaní, oznamuje podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 56  písm. b)' zákona 'o posudzovaní, oznamuje podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 30 ods. 3 písm. a)' zákona 'o posudzovaní,  že  proti záväznému stanovisku zo zisťovacieho konania č. OU-BA-OSZP3-2026/556179-021 zo dňa  16.11.2026 pre navrhovanú činnosť „ POLI'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 30  ods. 1' zákona 'o posudzovaní od Združenia domových samospráv, Rovniankova 14, 851 02  Bratislava, IČO: 31 820 174 a združenia Záhradkári Dúbravská Hlavica o.z., Člen'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 30 ods. 15' zákona 'o posudzovaní má odvolateľ právo nahliadať do spisu, robiť si  z neho výpisy, odpisy a kópie.     Podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 30 ods. 4' zákona 'o posudzovaní príslušný orgán po uplynutí lehoty podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 30  odseku 3 písm. c)' zákona 'o posudzovaní predloží bezodkladne, najneskôr však do desiatich dní,  podané odvolanie spolu s administratívnym spisom vrátane doručených vyjadrení sv'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 30 ods. 8' zákona 'o posudzovaní odvolací orgán preskúma napadnuté rozhodnutie  v celom rozsahu; ak je to nevyhnutné, doterajšie konanie doplní, prípadne zistené vady'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582308/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0025186}
+LLM_tokens: {"input": 6941, "output": 3649, "total": 10590, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582308/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582308/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Bratislavský kraj', 'okres': 'Bratislava', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'POLIANKY STUDIOS', 'nazov_lokality_norm': 'Polianky Studios'}
+data: {'kraj': 'Bratislavský kraj', 'okres': 'Bratislava', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'POLIANKY STUDIOS', 'nazov_lokality_norm': 'Polianky Studios'}
+No geometries were found.
+nazov_lokality: Polianky Studios
+get_geometry_of_a_geoname nazov_lokality: Polianky Studios
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Studios, Bratislava, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Studios, Bratislavský kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Studios, Slovensko
+response: <Response [200]>
+normalized: {'lat': 48.2414734, 'lon': 17.0382107, 'formatted_address': '1, Námestie sv. Petra a Pavla 7098, 841 06 Bratislava-Záhorská Bystrica, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Námestie sv. Petra a Pavla 7098, 841 06 Bratislava-Záhorská Bystrica, Slovakia
+response: <Response [200]>
+gdf_geoname: None
+geoname_query: None
+gdf_parcelset: None
+gdf_geoname: None
+[WARNING]: Nepodarilo sa získať geometriu parcel set alebo geoname
+
+--- Časy spracovania dokumentu 582308 ---
+  download_and_text   :   1.14 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  13.92 s
+  gis_processing      :   1.48 s
+  CELKOVÝ ČAS         :  16.55 s
+------------------------------------------
+Dokument 582308 bol úspešne spracovaný.

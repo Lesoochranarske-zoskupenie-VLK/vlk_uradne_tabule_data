@@ -1,0 +1,81 @@
+{
+  "cislo_konania_spisu": "OU-BJ-OSZP-2026/008483",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-16",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Východoslovenská vodárenská spoločnosť a.s.",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Bardejov",
+    "obec": "Bardejov",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Bardejov",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2006/3",
+              "1311/1",
+              "1690/26",
+              "1690/2",
+              "1690/27",
+              "1690/28",
+              "1690/31",
+              "1690/32"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "5628/3",
+              "5615/7",
+              "5482/1",
+              "3482/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "ul. Partizánska",
+    "nazov_lokality_norm": "Partizánska, Bardejov"
+  },
+  "typ_dokumentu": "Upovedomenie o predĺžení lehoty na doplnenie podania (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rozšírenie kanalizácie",
+    "užívanie vodnej stavby"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o územnom plánovaní a stavebnom poriadku (stavebný zákon)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 81b"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 26"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Bardejov, OSŽP upovedomuje verejnou vyhláškou o predĺžení lehoty na 90 dní na doplnenie dokladov k žiadosti Východoslovenskej vodárenskej spoločnosti a.s. o povolenie trvalého užívania vodnej stavby „Bardejov- ul. Partizánska- rozšírenie kanalizácie“ na pozemkoch v k.ú. Bardejov. Dokument sa týka intravilánu mesta a v texte nie je uvedené, že by zasahoval chránené územie. Ide o administratívne upovedomenie bez zásahu do prírody."
+}

@@ -1,0 +1,81 @@
+{
+  "cislo_konania_spisu": "OU-IL-OSZP-2026/001541-003 CIE",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 5 pracovných dní od zverejnenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "fyzická osoba (meno nie je v dokumente uvedené)",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Ilava",
+    "obec": "Vršatské Podhradie",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Vršatské Podhradie",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "507/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania na úseku ochrany prírody a krajiny",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín podľa § 47 ods. 3 zákona o ochrane prírody",
+    "výrub ovocných stromov",
+    "vyčistenie trvalého trávneho porastu od náletových drevín"
+  ],
+  "rozsah_zasahu": "smrek 6 ks, ovocné stromy 7 ks, hrab 11 ks, osika 2 ks, javor 7 ks, jelša 1 ks, jaseň 1 ks (spolu 35 ks drevín s obvodom kmeňa nad 90 cm)",
+  "typ_uzemia": [
+    "2. stupeň ochrany"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 3",
+        "§ 82 ods. 3",
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 19 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Ilava začal konanie na základe žiadosti fyzickej osoby o súhlas na výrub 35 ks drevín (smrek, ovocné stromy, hrab, osika, javor, jelša, jaseň) na parcele KN-C 507/1 v k.ú. Vršatské Podhradie, mimo zastavaného územia. Dotknutý pozemok sa nachádza na území s druhým stupňom ochrany podľa zákona o ochrane prírody. Združenia s právnou subjektivitou môžu potvrdiť záujem byť účastníkmi konania do 5 pracovných dní od zverejnenia."
+}

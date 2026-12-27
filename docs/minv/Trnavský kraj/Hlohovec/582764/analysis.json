@@ -1,0 +1,119 @@
+{
+  "cislo_konania_spisu": "OU-HC-OSZP-2026/001353-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "8 pracovných dní odo dňa doručenia tohto oznámenia pre uplatnenie námietok a pripomienok k podkladom rozhodnutia"
+  },
+  "ziadatel_navrhovatel": "Obec Červeník",
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Hlohovec",
+    "obec": "Červeník",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Červeník",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2628",
+              "2753",
+              "2749",
+              "518/4",
+              "513/16",
+              "2553",
+              "2515",
+              "387/3",
+              "517/4",
+              "2754",
+              "2555"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Na Rúbanici, Červeník – ul. M. Rúfusa a ul. Vajanského",
+    "nazov_lokality_norm": "Na Rúbanici, Červeník"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania o stavebnom zámere a upustenie od ústneho pojednávania spojeného s miestnym zisťovaním (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "vodovod",
+    "splašková kanalizácia",
+    "vodná stavba"
+  ],
+  "rozsah_zasahu": "Vybudovanie verejného vodovodu (HD-PE 100, D110) a splaškovej kanalizácie s prevádzkovými objektmi na ul. M. Rúfusa a ul. Vajanského v obci Červeník, napojenie na existujúce siete obce.",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "26",
+        "52",
+        "61",
+        "73"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "16",
+        "51",
+        "53"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "5"
+      ]
+    },
+    {
+      "nazov": "Zákon o územnom plánovaní",
+      "cislo": "200/2022 Z. z.",
+      "paragrafy": [
+        "24"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "18"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Červeník žiada o vydanie rozhodnutia o stavebnom zámere na vodnú stavbu, ktorou je výstavba verejného vodovodu a splaškovej kanalizácie na ul. M. Rúfusa a ul. Vajanského v obci Červeník. Stavba zasahuje parcely v katastrálnom území Červeník v intraviláne obce. Dokument nespomína žiadne chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "MCHU": [
+        {
+          "parcel_label": "Červeník, okres Hlohovec, Trnavský kraj, 920 42, Slovensko",
+          "NATIONALSI": "99",
+          "SITETITLE_": "CHA Malé Vážky"
+        },
+        {
+          "parcel_label": "Červeník, okres Hlohovec, Trnavský kraj, 920 42, Slovensko",
+          "NATIONALSI": "899",
+          "SITETITLE_": "CHA Dedova jama"
+        }
+      ]
+    },
+    "source_type": "GEONAME"
+  }
+}

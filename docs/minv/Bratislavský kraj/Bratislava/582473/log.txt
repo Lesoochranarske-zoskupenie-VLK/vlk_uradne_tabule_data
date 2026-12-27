@@ -164,3 +164,54 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 18:57:14] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582473'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582473/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582473/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0020434}
+LLM_tokens: {"input": 7619, "output": 2563, "total": 10182, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582473/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582473/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Bratislavský kraj', 'okres': 'Bratislava', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'vybrané lokality rybárskych revírov Morava č. 1, 2 a 3', 'nazov_lokality_norm': 'Morava'}
+data: {'kraj': 'Bratislavský kraj', 'okres': 'Bratislava', 'obec': None, 'katastralne_uzemia': [], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'vybrané lokality rybárskych revírov Morava č. 1, 2 a 3', 'nazov_lokality_norm': 'Morava'}
+No geometries were found.
+nazov_lokality: Morava
+get_geometry_of_a_geoname nazov_lokality: Morava
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Bratislava, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Bratislavský kraj, Slovensko
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((16.90737 48.2908, 16.90739 48.29063,...  ...  Stará Morava, Vysoká pri Morave, okres Malacky...
+1  POLYGON ((16.94474 48.52802, 16.94568 48.52718...  ...  Stará Morava, Veľké Leváre, okres Malacky, Bra...
+2  POLYGON ((16.85576 48.39898, 16.8558 48.39861,...  ...  Stará Morava, Suchohrad, okres Malacky, Bratis...
+
+[3 rows x 11 columns]
+geoname_query: Morava, Bratislavský kraj, Slovensko
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                       display_name
+0  POLYGON ((16.90737 48.2908, 16.90739 48.29063,...  ...  Stará Morava, Vysoká pri Morave, okres Malacky...
+1  POLYGON ((16.94474 48.52802, 16.94568 48.52718...  ...  Stará Morava, Veľké Leváre, okres Malacky, Bra...
+2  POLYGON ((16.85576 48.39898, 16.8558 48.39861,...  ...  Stará Morava, Suchohrad, okres Malacky, Bratis...
+
+[3 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582473/gis.geojson...
+Intersections with protected areas...
+Found 10 intersecting parcels with '5st_konsUEV'.
+Found 4 intersecting parcels with 'UEV'.
+Found 1 intersecting parcels with 'MCHU'.
+Found 3 intersecting parcels with 'CHVU'.
+intersections: {'5st_konsUEV': [{'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NAZOV_UEV': 'Devínske jazero', 'KOD_UEV': 'SKUEV0313'}, {'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NAZOV_UEV': 'Devínske jazero', 'KOD_UEV': 'SKUEV0313'}, {'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NAZOV_UEV': 'Devínske jazero', 'KOD_UEV': 'SKUEV0313'}, {'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NAZOV_UEV': 'Devínske jazero', 'KOD_UEV': 'SKUEV0313'}, {'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NAZOV_UEV': 'Devínske jazero', 'KOD_UEV': 'SKUEV0313'}, {'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NAZOV_UEV': 'Devínske jazero', 'KOD_UEV': 'SKUEV0313'}, {'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NAZOV_UEV': 'Devínske jazero', 'KOD_UEV': 'SKUEV0313'}, {'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NAZOV_UEV': 'Devínske jazero', 'KOD_UEV': 'SKUEV0313'}, {'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NAZOV_UEV': 'Devínske jazero', 'KOD_UEV': 'SKUEV0313'}, {'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NAZOV_UEV': 'Devínske jazero', 'KOD_UEV': 'SKUEV0313'}], 'UEV': [{'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NATIONALSI': 'SKUEV0313', 'SITETITLE_': 'Devínske jazero'}, {'parcel_label': 'Stará Morava, Veľké Leváre, okres Malacky, Bratislavský kraj, Slovensko', 'NATIONALSI': 'SKUEV0125', 'SITETITLE_': 'Gajarské alúvium Moravy'}, {'parcel_label': 'Stará Morava, Suchohrad, okres Malacky, Bratislavský kraj, Slovensko', 'NATIONALSI': 'SKUEV0161', 'SITETITLE_': 'Suchohradské alúvium Moravy'}, {'parcel_label': 'Stará Morava, Suchohrad, okres Malacky, Bratislavský kraj, Slovensko', 'NATIONALSI': 'SKUEV0314', 'SITETITLE_': 'Morava'}], 'MCHU': [{'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NATIONALSI': '1262', 'SITETITLE_': 'CHA Devínske jazero'}], 'CHVU': [{'parcel_label': 'Stará Morava, Vysoká pri Morave, okres Malacky, Bratislavský kraj, Slovensko', 'NATIONALSI': 'SKCHVU016', 'SITETITLE_': 'Záhorské Pomoravie'}, {'parcel_label': 'Stará Morava, Veľké Leváre, okres Malacky, Bratislavský kraj, Slovensko', 'NATIONALSI': 'SKCHVU016', 'SITETITLE_': 'Záhorské Pomoravie'}, {'parcel_label': 'Stará Morava, Suchohrad, okres Malacky, Bratislavský kraj, Slovensko', 'NATIONALSI': 'SKCHVU016', 'SITETITLE_': 'Záhorské Pomoravie'}]}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Bratislavský kraj/Bratislava/582473/analysis.json...
+
+--- Časy spracovania dokumentu 582473 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  10.43 s
+  gis_processing      :   0.93 s
+  CELKOVÝ ČAS         :  11.36 s
+------------------------------------------
+Dokument 582473 bol úspešne spracovaný.

@@ -1,0 +1,66 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/636143-2/BAK",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-21",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Distribúcia SPP",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Rača",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1819/7"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o plánovanom výrube drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub 3 ks drevín",
+    "výrub drevín v ochrannom pásme plynovodu"
+  ],
+  "rozsah_zasahu": "3 ks drevín (1 ks čerešňa, 1 ks marhuľa, 1 ks lieska)",
+  "typ_uzemia": [
+    "ochranné pásmo plynovodu"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 47 ods. 8",
+        "§ 68 písm. g) a h)",
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Distribúcia SPP oznamuje plánovaný výrub 3 ks drevín (čerešňa, marhuľa, lieska) na pozemku parc. č. 1819/7 v k. ú. Rača v Bratislave. Dôvodom je riziko poškodenia plynovodu koreňovým systémom, dreviny rastú v priamej trase a ochrannom pásme plynovodu. Oznámenie sa netýka konania o účasti verejnosti podľa § 82 ods. 7 zákona a v dokumente nie je uvedené, že by išlo o chránené územie okrem ochranného pásma plynovodu."
+}

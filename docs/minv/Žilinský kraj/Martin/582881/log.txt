@@ -158,3 +158,64 @@ RuntimeError: Chyba počas LLM analýzy: litellm.APIConnectionError: GeminiExcep
   }
 }
 
+[2026-12-27 19:32:34] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582881'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582881/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582881/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0019785}
+LLM_tokens: {"input": 7080, "output": 2541, "total": 9621, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582881/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582881/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Žilinský kraj', 'okres': 'Martin', 'obec': None, 'katastralne_uzemia': [{'nazov': 'Turčianska Štiavnička', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Kantorský potok v rkm 1,800 – 2,200', 'nazov_lokality_norm': 'Kantorský'}
+data: {'kraj': 'Žilinský kraj', 'okres': 'Martin', 'obec': None, 'katastralne_uzemia': [{'nazov': 'Turčianska Štiavnička', 'parcely': []}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Kantorský potok v rkm 1,800 – 2,200', 'nazov_lokality_norm': 'Kantorský'}
+ku_name:Turčianska Štiavnička obec:None okres:Martin kraj:Žilinský kraj
+_get_nationalCadastralZoningReferences() norm_kraj: zilinsky norm_okres: martin norm_obec: None norm_ku: turcianska stiavnicka
+_get_nationalCadastralZoningReferences() found_ids: {'865851'}
+nationalCadastralZoningReferences: ['865851']
+get_cadastral_zone() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralZoning/items?limit=***&filter-lang=***&filter=***&f=*** (via proxy)
+get_cadastral_zone() request duration: 0.02 s
+get_cadastral_zone() Chyba pri sťahovaní dát (HTTP): 403 Client Error: Forbidden for url: https://vlk-gis-proxy.vercel.app/?url=***
+get_cadastral_zone() response is None
+Pre zadané referencie neboli nájdené žiadne parcely.
+No geometries were found.
+nazov_lokality: Kantorský
+get_geometry_of_a_geoname nazov_lokality: Kantorský
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Martin, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Žilinský kraj, Slovensko
+response: <Response [200]>
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Slovensko
+response: <Response [200]>
+normalized: {'lat': 49.0616613, 'lon': 18.9190235, 'formatted_address': 'Martin, Slovakia'}
+url: https://nominatim.openstreetmap.org/search?format=***&polygon_geojson=***&accept-language=***&q=*** Slovakia
+response: <Response [200]>
+gdf_geoname:                                             geometry  ...                                    display_name
+0  POLYGON ((18.80652 49.08004, 18.80659 49.07974...  ...  Martin, okres Martin, Žilinský kraj, Slovensko
+
+[1 rows x 11 columns]
+geoname_query: Martin, Slovakia
+gdf_parcelset: None
+gdf_geoname:                                             geometry  ...                                    display_name
+0  POLYGON ((18.80652 49.08004, 18.80659 49.07974...  ...  Martin, okres Martin, Žilinský kraj, Slovensko
+
+[1 rows x 11 columns]
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582881/gis.geojson...
+Intersections with protected areas...
+Found 2 intersecting parcels with '5st_konsUEV'.
+Found 2 intersecting parcels with 'UEV'.
+Found 2 intersecting parcels with 'MCHU'.
+Found 1 intersecting parcels with 'CHVU'.
+intersections: {'5st_konsUEV': [{'parcel_label': 'Martin, okres Martin, Žilinský kraj, Slovensko', 'NAZOV_UEV': 'Lúčanská Fatra', 'KOD_UEV': 'SKUEV0930'}, {'parcel_label': 'Martin, okres Martin, Žilinský kraj, Slovensko', 'NAZOV_UEV': 'Lúčanská Fatra', 'KOD_UEV': 'SKUEV0930'}], 'UEV': [{'parcel_label': 'Martin, okres Martin, Žilinský kraj, Slovensko', 'NATIONALSI': 'SKUEV0382', 'SITETITLE_': 'Turiec a Blatnický potok'}, {'parcel_label': 'Martin, okres Martin, Žilinský kraj, Slovensko', 'NATIONALSI': 'SKUEV0930', 'SITETITLE_': 'Lúčanská Fatra'}], 'MCHU': [{'parcel_label': 'Martin, okres Martin, Žilinský kraj, Slovensko', 'NATIONALSI': '458', 'SITETITLE_': 'OP NPR Turiec'}, {'parcel_label': 'Martin, okres Martin, Žilinský kraj, Slovensko', 'NATIONALSI': '458', 'SITETITLE_': 'NPR Turiec'}], 'CHVU': [{'parcel_label': 'Martin, okres Martin, Žilinský kraj, Slovensko', 'NATIONALSI': 'SKCHVU013', 'SITETITLE_': 'Malá Fatra'}]}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Žilinský kraj/Martin/582881/analysis.json...
+
+--- Časy spracovania dokumentu 582881 ---
+  download_and_text   :   0.00 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :   9.82 s
+  gis_processing      :   1.57 s
+  CELKOVÝ ČAS         :  11.39 s
+------------------------------------------
+Dokument 582881 bol úspešne spracovaný.

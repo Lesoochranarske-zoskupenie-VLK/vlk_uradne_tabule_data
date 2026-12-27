@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "gis",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "place_id": 187547261, "osm_type": "way", "osm_id": 81004058, "place_rank": 25, "category": "boundary", "type": "protected_area", "importance": 0.066719303425650411, "addresstype": "protected_area", "name": "Jaskyňa mŕtvych netopierov", "display_name": "Jaskyňa mŕtvych netopierov, Brezno, okres Brezno, Banskobystrický kraj, Slovensko" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 19.6402059, 48.925938 ], [ 19.6402735, 48.925878 ], [ 19.6403679, 48.9258689 ], [ 19.6404589, 48.9259134 ], [ 19.6404729, 48.9259756 ], [ 19.6404216, 48.9260286 ], [ 19.6403108, 48.9260448 ], [ 19.6402198, 48.9260002 ], [ 19.6402059, 48.925938 ] ] ] } }
+]
+}

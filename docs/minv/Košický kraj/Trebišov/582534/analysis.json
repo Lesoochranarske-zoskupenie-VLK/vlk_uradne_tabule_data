@@ -1,0 +1,77 @@
+{
+  "cislo_konania_spisu": "OU-TV-OSZP-2026/017805-005",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-16",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "v lehote 7 pracovných dní od doručenia tohto oboznámenia"
+  },
+  "ziadatel_navrhovatel": "obec Egreš",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Trebišov",
+    "obec": "Egreš",
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oboznámenie účastníkov konania s podkladmi pre rozhodnutie (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "uvedenie vodnej stavby do prevádzky",
+    "rozvod vody"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 61 písm. c)",
+        "§ 26 ods. 3",
+        "§ 26 ods. 4",
+        "§ 73 ods. 6"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z.z.",
+      "paragrafy": [
+        "§ 84 ods. 5"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon (o územnom plánovaní a stavebnom poriadku)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 33 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Trebišov oznamuje účastníkom vodoprávneho konania verejnou vyhláškou podklady pre vydanie kolaudačného rozhodnutia a povolenia užívania vodnej stavby „V.stavba – Rozvod vody v obci Egreš“, ktorú navrhla obec Egreš. Účastníci sa môžu k podkladom vyjadriť v lehote 7 pracovných dní od doručenia oboznámenia. Dokument neuvádza rozsah zásahu ani to, či ide o chránené územie."
+}

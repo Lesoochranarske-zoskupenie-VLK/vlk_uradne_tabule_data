@@ -1,0 +1,57 @@
+{
+  "cislo_konania_spisu": "OU-SE-OSZP-2026/023074-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-15",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "ŽSR, Oblastné riaditeľstvo Trnava, SMSÚ ŽTS TO TRNAVA",
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Senica",
+    "obec": null,
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "areál TNS Jablonica",
+    "nazov_lokality_norm": "TNS Jablonica"
+  },
+  "typ_dokumentu": "Oznámenie o plánovanom výrube drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 47 ods. 7",
+        "§ 47 ods. 8",
+        "§ 81 ods. 2 písm. m)"
+      ]
+    },
+    {
+      "nazov": "Zákon o dráhach",
+      "cislo": "513/2009 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Železničná správa ŽSR, Oblastné riaditeľstvo Trnava oznámila plánovaný výrub drevín v areáli TNS Jablonica v okrese Senica na zabezpečenie bezpečnej prevádzky železničnej dráhy. Rozsah výrubu nie je v dokumente uvedený. Dokument neuvádza, či výrub zasahuje chránené územie."
+}

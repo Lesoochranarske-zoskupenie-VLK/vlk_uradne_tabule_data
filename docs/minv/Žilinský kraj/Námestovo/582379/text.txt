@@ -1,0 +1,193 @@
+Kraj: Žilinský kraj
+Okres: Námestovo
+
+OCR_accurracy: HIGH
+
+**OKRESNÝ ÚRAD NÁMESTOVO**
+
+ODBOR STAROSTLIVOSTI O ŽIVOTNÉ PROSTREDIE
+Miestneho priemyslu 571, 029 01 Námestovo
+
+---
+
+Podľa rozdeľovníka
+
+| Váš list číslo/zo dňa | Naše číslo | Vybavuje/linka | Námestovo |
+|---|---|---|---|
+| | OU-NO-OSZP-2026/026695-002 | Ing. Kamila Hadárová/4707 | 15. 12. 2026 |
+
+**Vec**
+
+Oznámenie o začatí konania o stavebnom zámere verejnou vyhláškou a upustení od ústneho pojednávania spojeného s miestnou obhliadkou
+
+---
+
+Stavebník – Obec Novoť, Novoť 285, 029 55 Novoť, IČO: 00314692, podal dňa 20. 11. 2026 na Okresnom úrade Námestovo, odbor starostlivosti o životné prostredie žiadosť o vydanie rozhodnutia o stavebnom zámere vodnej stavby:
+
+„Vodovod a kanalizácia Novoť „MK 4-2““
+
+**Základné údaje o stavbe:**
+
+- **ID stavby:** nebolo pridelené informačným systémom
+- **Stavebník:** Obec Novoť, Novoť 285, 029 55 Novoť, 029 55 Novoť, IČO: 00314692
+- **Názov stavby:** „Vodovod a kanalizácia Novoť „MK 4-2““.
+- **Miesto stavby:** Novoť
+- **Identifikácia všetkých pozemkov stavby:**
+- **Okres:** Námestovo, **Obec:** Novoť, **Katastrálne územie:** Novoť
+
+parcela číslo reg. „C“ KN: 6420/31, druh pozemku – ostatná plocha, vlastník – Obec Novoť, Novoť 285, 029 55 Novoť, IČO: 00314692, vlastnícke právo evidované na LV č. 5261,
+
+parcela číslo reg. „C“ KN: 6420/35, druh pozemku – ostatná plocha, vlastník – Obec Novoť, Novoť 285, 029 55 Novoť, IČO: 00314692, vlastnícke právo evidované na LV č. 5261,
+
+parcela číslo reg. „E“ KN: 8173/2, druh pozemku – zastavaná plocha a nádvorie, vlastník – Obec Novoť, Novoť 285, 029 55 Novoť, IČO: 00314692, vlastnícke právo evidované na LV č. 5261,
+
+parcela číslo reg. „C“ KN: 6420/39, druh pozemku – orná pôda, vlastník – Obec Novoť, Novoť 285, 029 55 Novoť, IČO: 00314692, vlastnícke právo evidované na LV č. 1465.
+
+K stavebným pozemkom reg. „C“ KN: 6420/31, 6420/35, 6420/39, a reg. „E“ KN: 8173/2 má stavebník vlastnícke právo podľa listov vlastníctva č. 5261 a č. 1465.
+
+- **Typ stavby:** inžinierska stavba
+- **Trvalá stavba alebo dočasná:** trvalá
+- **Súbor stavieb:** nie
+- **Členenie stavby podľa účelu:**
+- **Identifikačný kód stavby:** 2312 – rozvody vody a 2313 – kanalizačné a stokové siete.
+
+---
+
+Stavebný zámer vypracoval Tubes-proj, s.r.o, 17. Novembra 958, 022 01 Čadca, zodpovedným projektantom stavby je Ing. Róbert Cyprich, autorizovaný stavebný inžinier, Inžinierske stavby, aut. osvedčenie č. 0391 * A * 2 - 2. Identifikačné údaje dokumentácie: dátum vypracovania - júl 2026.
+
+Účelom stavby je rozšírenie verejného vodovodu a verejnej kanalizácie vrátane vodovodných a kanalizačných prípojok.
+
+**Stručný popis posudzovanej stavby podľa projektu stavby:**
+
+**SO 01 – Predĺženie vodovodu „MK 4-2“**
+
+Vetva „I-A-11a“- bude napojená v blízkosti rodinného domu č. 1164, na existujúci vodovod HDPE D 110 (vetvu „I-A-11a) v mieste pred existujúcim podzemným hydrantom DN 80. V mieste napojenia bude umiestnené zasúvadlo DN 100 so zemnou súpravou. Napojenie navrhovaného úseku na existujúce potrubie HDPE bude pomocou dvoch prírubových spojov istených proti posunu a T kusa 100/100. Celková dĺžka vetvy „I-A-11a“ bude 62,0 m. Vodovod bude z HDPE – D 110 x 6,6 mm ,SDR 17 (PN 10) v dl. 62,0 m. Od napojenia, bude trasa navrhovaného vodovodu vedená v celej dĺžke, v miestnej komunikácií štrkovej. Na potrubí budú osadené 2 podzemné hydranty DN 80 - km 0,020 – H1 = V a na konci úseku H2 = K. Proti posunu budú na vodovodnom potrubí osadené betónové bloky v miestach lomov a odbočení v počte 4 ks. Na vetvu „I-A-11a“ bude napojených 5 prípojok D 32 x 3,0 mm, z PE 100, SDR 11 o celkovej dĺžke 16,0 m.
+
+Vodovod bude križovať 2 x navrhované kanalizačné prípojky DN 150. Trasa vodovodu pôjde v súbehu s navrhovanou kanalizáciou v dl. 59,0 m.
+
+**SO 02 – Splašková kanalizácia „MK 4-2“.**
+
+Stavebný objekt rieši odvedenie splaškových odpadových vôd z obce Novoť v lokalite podľa pasportu ciest „MK4-2“, do existujúcej splaškovej kanalizácie v správe Oravskej vodárenskej spoločnosti, a. s. , ktorá odvádza splaškovú vodu z obce Novoť do kanalizačného zberača Novoť – Námestovo a následne do ČOV Námestovo. Jedná sa o kanalizáciu delenú.
+
+Rozšírenie verejnej kanalizácie bude pozostávať z gravitačnej časti z potrubia PVC DN 200 SN 8, navrhovanej stoky A2, ktorá bude dopojená do existujúceho zberača „A2“ z PVC DN 200, v betónovej šachte č. „A2-7“, DN 1000, v správe Oravskej vodárenskej spoločnosti. Navrhované potrubie bude z PVC hladkého DN 200 - SN 8, dĺžka 90,0 m. Na stoke „A2“ budú zriadené 3 šachty betónové DN 1000. Trasa stoky kanalizácie bude vedená v miestnej komunikácií štrkovej v dl.90,0 m. Stoka "A2" bude križovať 1 x existujúci vodovod D110 a 3 x plánované vodovodné prípojky. Trasa pôjde v súbehu s navrhovaným vodovodom v dl. 57,4 m. Projektová dokumentácia rieši vybudovanie kanalizačných odbočiek k nehnuteľnostiam v danej lokalite v obci Novoť v počte - 6 ks. Z PVC DN 200, SN 8 v dl. 3,0 m a PVC DN 150, SN 8 v dl. 16,0 m. Na stoke sú navrhnuté prefabrikované šachty DN 1000 v počte 3 ks.
+
+Uvedeným dňom podania žiadosti bolo začaté konanie o stavebnom zámere.
+
+Okresný úrad Námestovo, odbor starostlivosti o životné prostredie, ako orgán štátnej správy starostlivosti o životné prostredie podľa § 5 zákona č. 525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ako príslušný orgán štátnej vodnej správy podľa § 61 písm. a) a c) zákona č. 364/2004 Z. z. o vodách a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov (vodný zákon) v znení neskorších predpisov (ďalej len „vodný zákon“) a ako špeciálny stavebný úrad podľa § 16 ods. 1 zákona č. 25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov (Stavebný zákon) (ďalej len „Stavebný zákon“), v súlade s § 18 ods. 3 zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) v znení neskorších predpisov
+
+**oznamuje**
+
+začatie konania o stavebnom zámere podľa 51 ods. 1 až 3 Stavebného zákona vo veci povolenia zhotovenia vodnej stavby podľa § 26 ods. 1 a 4 vodného zákona, ktoré je súčasne rozhodnutím o stavebnom zámere podľa § 60 Stavebného zákona, účastníkom konania verejnou vyhláškou podľa § 51 ods. 3 Stavebného zákona a dotknutým orgánom a dotknutým právnickým osobám do elektronických schránok.
+
+Keďže počet účastníkov konania je väčší ako 20, oznámenie o začatí konania sa účastníkom konania doručuje verejnou vyhláškou podľa § 51 ods. 3 Stavebného zákona.
+
+---
+
+Vzhľadom na to, že špeciálnemu stavebnému úradu sú pomery staveniska dobre známe a žiadosť spolu s jej prílohami poskytuje dostatočný podklad na posúdenie navrhovanej stavby, špeciálny stavebný úrad podľa § 53 ods. 2 Stavebného zákona neNariaďuje ústne pojednávanie.
+
+Účastníci konania, dotknuté orgány a dotknuté právnické osoby môžu svoje návrhy, pripomienky a námietky uplatniť na tunajšom špeciálnom stavebnom úrade najneskôr do 7 pracovných dní odo dňa doručenia tohto oznámenia. Na neskôr podané návrhy, pripomienky a námietky sa neprihliadne v súlade s § 51 ods. 2 Stavebného zákona.
+
+Podľa § 52 ods. 4 Stavebného zákona návrhy, pripomienky a námietky účastníkov konania musia obsahovať údaj o tom, kto ich podáva, akého konania sa týkajú a v čom vidí účastník konania porušenie alebo nezákonné obmedzenie jeho práv a právom chránených záujmov.
+
+Podľa § 52 ods. 5 Stavebného zákona správny orgán neprihliadne na návrhy, pripomienky a námietky účastníkov konania, ktoré sledujú iný cieľ ako ochranu práv a právom chránených záujmov účastníka konania, najmä poškodiť iného, získať neoprávnený prospech, dosiahnuť prieťahy v konaní a obštrukcie alebo ktorých vyhovením by došlo k porušeniu všeobecne záväzných právnych predpisov, k rozporu so záväznou časťou územnoplánovacej dokumentácie alebo so záverečným stanoviskom orgánu posudzovania vplyvov stavby na životné prostredie.
+
+Podľa § 52 ods. 6 Stavebného zákona správny orgán neprihliadne ani na:
+
+a) opätovne uplatnené návrhy, pripomienky a námietky účastníkov konania a dotknutých orgánov, o ktorých už bolo právoplatne rozhodnuté v inom konaní, ktorého obsah je záväzný pre rozhodnutie; to neplatí, ak sa zásadne zmenili skutkové okolnosti alebo predmet rozhodovania,
+
+b) návrhy, pripomienky a námietky účastníkov konania, ktoré nemajú vplyv na ich práva a právom chránené záujmy alebo na plnenie zákonných alebo uložených povinností,
+
+c) návrhy, pripomienky a námietky účastníkov konania, ktoré sa priamo netýkajú predmetu rozhodovania,
+
+d) návrhy, pripomienky a námietky účastníkov konania podané po lehote,
+
+e) anonymné podania.
+
+Podľa § 52 ods. 7 Stavebného zákona, odvolací orgán v odvolacom konaní neprihliadne na návrhy, pripomienky a námietky účastníkov konania, ktoré účastníci konania neuplatnili k stavebnému zámeru alebo v prvostupňovom konaní v určenej lehote, hoci mali a mohli byť uplatnené; to neplatí, ak sa preukáže, že ide o opomenutého účastníka konania.
+
+Podľa § 33 ods. 2 zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) v znení neskorších predpisov (ďalej len „zákon o správnom konaní“) je správny orgán povinný dať účastníkom konania a zúčastneným osobám možnosť, aby sa pred vydaním rozhodnutia mohli vyjadriť k jeho podkladu a k spôsobu jeho zistenia, prípadne navrhnúť jeho doplnenie.
+
+Účastníci konania môžu do spisu a podkladov pre rozhodnutie nahliadnuť na Okresnom úrade Námestovo, odbore starostlivosti o životné prostredie, č. dverí 505, po predchádzajúcom dohodnutí termínu s príslušným zamestnancom štátnej vodnej správy na telefónnom čísle 043/3124707.
+
+Ak sa niektorý z účastníkov konania nechá v konaní zastupovať, jeho zástupca je povinný preukázať oprávnenie na zastupovanie písomným plnomocenstvom alebo plnomocenstvom vyhláseným do zápisnice podľa § 17 správneho poriadku.
+
+---
+
+**Doručí sa verejnou vyhláškou:**
+
+Účastníkom konania podľa § 49 Stavebného zákona:
+
+1. Obec Novoť, Novoť 285, 029 55 Novoť, 029 55 Novoť, IČO: 00314692
+2. Právnickým a fyzickým osobám, ktoré majú vlastnícke alebo iné právo k pozemkom alebo stavbám (okrem nájomcov bytov a nebytových priestorov):
+
+parcela číslo reg. „C“ KN: 6420/31, druh pozemku – ostatná plocha, vlastník – Obec Novoť, Novoť 285, 029 55 Novoť, IČO: 00314692, vlastnícke právo evidované na LV č. 5261,
+
+parcela číslo reg. „C“ KN: 6420/35, druh pozemku – ostatná plocha, vlastník – Obec Novoť, Novoť 285, 029 55 Novoť, IČO: 00314692, vlastnícke právo evidované na LV č. 5261,
+
+parcela číslo reg. „E“ KN: 8173/2, druh pozemku – zastavaná plocha a nádvorie, vlastník – Obec Novoť, Novoť 285, 029 55 Novoť, IČO: 00314692, vlastnícke právo evidované na LV č. 5261,
+
+parcela číslo reg. „C“ KN: 6420/39, druh pozemku – orná pôda, vlastník – Obec Novoť, Novoť 285, 029 55 Novoť, IČO: 00314692, vlastnícke právo evidované na LV č. 1465.
+
+3. Právnickým a fyzickým osobám, ktoré majú vlastnícke alebo iné právo k susedným pozemkom alebo stavbám (okrem nájomcov bytov a nebytových priestorov), ak ich vlastnícke práva alebo iné práva k týmto stavbám a pozemkom môžu byť rozhodnutím o stavebnom zámere priamo dotknuté.
+
+4. Projektantovi stavebného zámeru - spoločnosti Tubes-proj, s.r.o, 17. Novembra 958, 022 01 Čadca. Zodpovedným projektantom stavby je Ing. Róbert Cyprich, autorizovaný stavebný inžinier, Inžinierske stavby, aut. osvedčenie č. 0391 * A * 2 - 2. Projektant je účastníkom konania v časti, ktorá sa týka obsahu a náležitostí stavebného zámeru a správy o prerokovaní stavebného zámeru.
+
+Toto oznámenie sa doručuje účastníkom konania verejnou vyhláškou podľa § 51 ods. 3 Stavebného zákona v spojení s § 26 správneho poriadku. Verejná vyhláška sa vyvesí po dobu 15 dní na úradnej tabuli správneho orgánu. Súčasne sa zverejní na jeho webovom sídle správneho orgánu a spôsobom v mieste obvyklým v obci Novoť. Posledný deň tejto lehoty je dňom doručenia.
+
+Žiadame Obec Novoť o vyvesenie tohto oznámenia na úradnej tabuli obce po dobu 15 dní a o jeho zverejnenie spôsobom v mieste obvyklým.
+
+Vyvesené dňa: .............................................. Zvesené dňa: .........................................................
+
+Pečiatka, podpis oprávnenej osoby: ...................................................................................
+
+Po uplynutí určenej lehoty na vyvesenie žiadame túto verejnú vyhlášku zaslať späť na Okresný úrad Námestovo, odbor starostlivosti o životné prostredie s vyznačením uvedených údajov.
+
+---
+
+**Dotknuté orgány:**
+
+1. Okresný úrad Námestovo, odbor starostlivosti o životné prostredie, úsek ŠSOPaK, úsek OH, Miestneho priemyslu 571, 029 01 Námestovo
+2. Krajský pamiatkový úrad Žilina, Mariánske námestie 19,, 010 01 Žilina
+3. Obec Novoť, Novoť 285, 029 55 Novoť, 029 55 Novoť – orgán územného plánovania
+4. Okresné riaditeľstvo Hasičského a záchranného zboru v Námestove, Námestovo 1250, 029 01 Námestovo
+
+**Dotknuté právnické osoby:**
+
+5. Oravská vodárenská spoločnosť, a.s., Bysterecká 2180, 026 80 Dolný Kubín
+6. Stredoslovenská distribučná, a.s., Pri Rajčianke 2927/8, 010 47 Žilina
+7. Slovak Telekom, a.s., Bajkalská 28, 821 09 Bratislava
+
+**Na vedomie:**
+
+8. Obec Novoť, Novoť 285, 029 55 Novoť, 029 55 Novoť so žiadosťou o zverejnenie tohto oznámenia vyvesením po dobu 15 dní (doručuje sa na vedomie)
+
+---
+
+**Na vedomie**
+
+Krajský pamiatkový úrad Žilina, Mariánske námestie, Žilina
+Obec Novoť, orgán územného plánovania, Novoť 285, Námestovo
+Oravská vodárenská spoločnosť, a.s. alebo v skratke OVS, a.s., Bysterecká 2180, 026 80 Dolný Kubín 1
+Stredoslovenská distribučná, a.s., Pri Rajčianke 2927/8, 010 47 Žilina 1
+Slovak Telekom, a.s., Bajkalská 28, Bratislava
+
+Ing. Janka Pisarčíková
+vedúca odboru
+
+*Informatívna poznámka - tento dokument bol vytvorený elektronicky*
+
+---
+
+**Rozdeľovník k číslu OU-NO-OSZP-2026/026695-002**
+
+Obec Novoť, so žiadosťou o zverejnenie tohto oznámenia vyvesením po dobu 15 dní (doručuje sa na vedomie), Novoť 285, Námestovo
+
+OKRESNÉ RIADITEĽSTVO HaZZ V NÁMESTOVE, Námestovo 1250, 029 01, Námestovo
+
+OKRESNÝ ÚRAD NÁMESTOVO, ODBOR STAROSTLIVOSTI O ŽIVOTNÉ PROSTREDIE, Miestneho priemyslu 571, 029 01, Námestovo
+
+---
+
+OU-NO-OSZP-2026/026695-0082039/2026
+
+Originál tohto dokumentu obsahuje ďalších 4 strán, ktoré ale neboli prevedené do textu.
