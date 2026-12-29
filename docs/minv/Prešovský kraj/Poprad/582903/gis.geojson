@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "gis",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "@featureType": "CadastralParcel", "areaValue": { "value": 156, "@uom": "m2" }, "beginLifespanVersion": { "@nilReason": "http://inspire.ec.europa.eu/codelist/VoidReasonValue/Unpopulated", "@nil": "true" }, "endLifespanVersion": { "@nilReason": "http://inspire.ec.europa.eu/codelist/VoidReasonValue/Unpopulated", "@nil": "true" }, "inspireId": { "@dataType": "Identifier", "localId": "869163_490/193.C", "namespace": "SK.ESKN.CP", "versionId": "20261005T08:10:36" }, "label": "490/193", "nationalCadastralReference": "869163_490/193.C", "referencePoint": { "type": "Point", "coordinates": [ 20.28013891, 49.09765753 ] }, "validFrom": "2026-09-30T16:00:00Z", "validTo": { "@nilReason": "http://inspire.ec.europa.eu/codelist/VoidReasonValue/Unpopulated", "@nil": "true" }, "administrativeUnit": { "@href": "#auAdmUnitS.1211" } }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 20.28009069, 49.09772552 ], [ 20.28012011, 49.09771883 ], [ 20.28027281, 49.09764138 ], [ 20.28017056, 49.09757388 ], [ 20.28001103, 49.09767367 ], [ 20.28009069, 49.09772552 ] ] ] } }
+]
+}

@@ -1,0 +1,116 @@
+{
+  "cislo_konania_spisu": "OU-ZM-OSZP-2026/001796-007",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-23",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "7 pracovných dní odo dňa doručenia tohto upovedomenia na vyjadrenie sa k veci"
+  },
+  "ziadatel_navrhovatel": "GREIS s.r.o., Hlavná 508/121, 951 85 Skýcov",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Zlaté Moravce",
+    "obec": "Martin nad Žitavou",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Martin nad Žitavou",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1381/1",
+              "1383/22",
+              "1383/184"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "1392/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "IBV – Súbor 7 rodinných domov + technická vybavenosť",
+    "nazov_lokality_norm": "Martin nad Žitavou"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania vo veci vydania stavebného vodoprávneho povolenia, s upustením od ústneho pojednávania (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rozšírenie verejného vodovodu",
+    "vodovodné prípojky",
+    "vonkajšia kanalizácia",
+    "pretláčanie oceľovej chráničky popod cestnú komunikáciu III/1613",
+    "podzemné vodárenské uzávery a hydranty",
+    "preplachovacie súpravy",
+    "štartovacia a kontrolná jama pretláčania"
+  ],
+  "rozsah_zasahu": "vodovodné potrubie HDPE PE 100 D 110, dĺžka 139,8 m; kanalizačná vetva HDPE 100 D63, dĺžka 142,1 m; zásobovanie 7 rodinných domov",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26 ods. 1",
+        "§ 61 písm. a)"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 58 ods. 4",
+        "§ 59 ods. 1",
+        "§ 61 ods. 1",
+        "§ 61 ods. 2",
+        "§ 61 ods. 3",
+        "§ 61 ods. 4",
+        "§ 61 písm. c)",
+        "§ 66 ods. 1",
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18 ods. 3",
+        "§ 27 ods. 1",
+        "§ 33 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Občiansky zákonník",
+      "cislo": "40/1964 Zb.",
+      "paragrafy": [
+        "§ 50a",
+        "§ 151n"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Zlaté Moravce oznamuje začatie stavebného vodoprávneho konania pre stavebníka GREIS s.r.o. na výstavbu verejného vodovodu (139,8 m) a verejnej kanalizácie (142,1 m) pre 7 rodinných domov v k. ú. Martin nad Žitavou. Stavba zahŕňa pretláčanie chráničky pod cestou III/1613 a zasahuje do parciel C KN a E KN. Dokument neuvádza, že by zasahoval chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

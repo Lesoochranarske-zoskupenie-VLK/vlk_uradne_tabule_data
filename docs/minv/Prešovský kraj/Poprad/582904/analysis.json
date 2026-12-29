@@ -1,0 +1,62 @@
+{
+  "cislo_konania_spisu": "OU-PP-OSZP-2026/035814",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-28",
+  "datum_zverejnenia": "2026-12-28",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "5 pracovných dní"
+  },
+  "ziadatel_navrhovatel": "Fyzická osoba",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Poprad",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Nová Lesná",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1731"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "k. ú. Nová Lesná",
+    "nazov_lokality_norm": "Nová Lesná"
+  },
+  "typ_dokumentu": "Upovedomenie o začatom správnom konaní",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "82 ods. 7",
+        "47 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Poprad upovedomil o začatí správneho konania o žiadosti fyzickej osoby o súhlas na výrub drevín rastúcich na parcele KN-C č. 1731 v k. ú. Nová Lesná. Rozsah výrubu v dokumente nie je uvedený. Dokument neuvádza, že ide o chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

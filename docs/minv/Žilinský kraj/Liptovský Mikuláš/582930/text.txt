@@ -1,0 +1,129 @@
+Kraj: Žilinský kraj
+Okres: Liptovský Mikuláš
+
+OCR_accurracy: MEDIUM
+
+# Oznámenie o výrube drevín v ochrannom pásme železnice
+
+**Liptovské múzeum**
+Nám. Š. N. Hýroša 10, 034 50 Ružomberok *(handwritten)*
+
+Meno, priezvisko, úplná adresa žiadateľa, tel. číslo žiadateľa
+
+*[Stamp: Okresný úrad Liptovský Mikuláš, 16-12-2026]*
+
+**Okresný úrad Liptovský Mikuláš**
+Odbor starostlivosti o životné prostredie
+Štúrova 1793/19
+031 01 Liptovský Mikuláš
+
+---
+
+**Oznámenie o výrube drevín v ochrannom pásme železnice**
+
+V súlade s ustanovením § 47 ods. 7 zákona č. 543/2002 Z.z. o ochrane prírody a krajiny v znení neskorších predpisov (ďalej len „zákon o ochrane prírody"), Vám oznamujeme nevyhnutný výrub náletových drevín v ochrannom pásme železničnej dráhy:
+
+názov trate: *Poľanské lesné železnice* *(handwritten, uncertain)*
+
+ktorá prechádza k. ú.: *4916/1, 4953/2 – k.ú. Pribylina* *(handwritten)*
+
+dĺžka trasy výrubu: *500 m* *(handwritten)*
+
+Výrub plánujeme vykonať z dôvodu zabezpečenia plynulej a bezporuchovej prevádzky uvedenej železničnej trate v zmysle § 4 ods. 3 zákona č. 513/2009 Z. z. o dráhach.
+
+Predpokladaný začiatok výrubu: *január* *(handwritten)*
+
+Predpokladané ukončenie výrubu: *február* *(handwritten)*
+
+V *Ružomberku*, dňa *4.12.2026* *(handwritten)*
+
+*[Stamp: Liptovské múzeum, Nám. Š. N. Hýroša 10, 034 50 Ružomberok, IČO 35993154]*
+
+**Prílohy:**
+- Fotodokumentácia
+- Inventarizácia drevín
+- Mapový podklad
+
+---
+
+## Fotodokumentácia – výrub v ochrannom pásme koľaje
+
+*[Photo page 1: Five photographs of trees growing near the narrow-gauge railway track, some marked with green paint dots, a rope barrier, and a rail track with gravel ballast.]*
+
+---
+
+*[Photo page 2: Four photographs of the forest area along the railway, including a view of railway sleepers and track, a distance marker sign "132", and forest with rails in the foreground.]*
+
+---
+
+## v ochrannom pásme koľaje
+
+*\*Oranžovou sú zvýraznené stromy zasahujúce do chráneného vtáčieho územia.*
+*\*\* Čísla 108 a 150–157 sú v tesnej blízkosti železničnej budovy.*
+
+| p.č. | obvod | dôvod | poloha a poznámky |
+|---|---|---|---|
+| 6 | 59 | schnúci/poškodený | pri kolaj. poliach-dvoják-menší |
+| 8 | 72 | schnúci/poškodený | kolaj -v6 - koniec - podvaly horné |
+| 9 | 60 | schnúci/poškodený | -ll- |
+| 10 | 75 | schnúci/poškodený | dvoják ((2)-1/2) |
+| 11 | 64 | schnúci/poškodený | -ll- |
+| 12 | 55 | schnúci/poškodený | |
+| 13 | 170 | schnúci/poškodený | -ll- smer v6 |
+| 14 | 130 | schnúci/poškodený | -ll- smer v6 |
+| 15 | prerez | suché/schnúce/pošk. | blízke okolie koľaje |
+| 16 | cca50 | poškodený | rába smer potok |
+| 17 | 103 | schnúci/poškodený | -ll- |
+| 18 | 102 | schnúci/poškodený | -ll- |
+| 19 | pod40 | schnúci/poškodený | -ll- |
+| 22 | prerez | | plot-chodník-zetka |
+| 23 | 68 | schnúci/poškodený | trojitý (1/3) + smer kč4 |
+| 24 | 59 | schnúci/poškodený | -ll- |
+| 25 | 73 | schnúci/poškodený | dvoj.1/2 -ll- |
+| 72 | 42 | schnúci/poškodený | ihr-vyhliadka |
+| 74 | 58 | schnúci/poškodený | kolaj-chodník |
+| 75 | 50 | poškodený | kolaj - priehrada |
+| 76 | 59 | poškodený | kolaj-chodník |
+| 77 | 83 | schnúci/poškodený | kolaj-chodník (1/3) |
+| 78 | 50 | schnúci/poškodený | -ll- (1/2) |
+| 79 | 103 | schnúci/poškodený | tabula ded-choodník |
+| 94 | 30 | schnúci/poškodený | oblúk koľaj - ihrisko |
+| 95 | 46 | schnúci/poškodený | pískač 1 |
+| 96 | 30 | schnúci/poškodený | -ll- (2) |
+| 97 | 47 | schnúci/poškodený | oblúk koľaj - les |
+| 98 | 50 | schnúci/poškodený | |
+| 99 | 63 | schnúci/poškodený | v oblúku |
+| 100 | 42 | schnúci/poškodený | |
+| 101 | 84 | schnúci/poškodený | |
+| 102 | 40 | schnúci/poškodený | 4cestný-1/4 |
+| 103 | 44 | schnúci/poškodený | podvaly velké |
+| 104 | 55 | schnúci/poškodený | -ll- |
+| 105 | 44 | schnúci/poškodený | -ll- |
+| 106 | 62 | schnúci/poškodený | kolaj - oproti toi |
+| 107 | prerez | | -ll- |
+| 108 | 230 | schnúci/nebezpečný | G-za halou - náklon na halu |
+| 150 | 113 | poškodený/nebezp. | borovica |
+| 151 | 63 | poškodený/nebezp. | smrek |
+| 152 | 38 | poškodený/nebezp. | smrek |
+| 153 | 94 | poškodený/nebezp. | smrek |
+| 154 | 60 | poškodený/nebezp. | smrek |
+| 155 | 129 | poškodený/nebezp. | smrekovec |
+| 156 | 110 | poškodený/nebezp. | smrekovec |
+| 157 | 123 | poškodený/nebezp. | smrekovec |
+
+**Súhrn drevín**
+
+| druh | počet |
+|---|---|
+| smrek | 44 |
+| smrekovec | 3 |
+| borovica | 1 |
+
+---
+
+## Mapový podklad
+
+**LEGENDA**
+**ZOZNAM OBJEKTOV**
+
+*[Map page: A site plan showing numbered buildings and objects (1–50), the railway line, a river, a pond, and the "Zastávka DEPO" stop. Red handwritten annotations circle forest areas and give tree-number ranges, such as 6, 14, 17, 21–25, 26–35, 36–39, 46–56, 61–69, 81–91, 92–96, 101–107, 108–123, 150–157, and building numbers 82, 83, 84, 85, 86, 88, 89.]*

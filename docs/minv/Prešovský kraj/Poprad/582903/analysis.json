@@ -1,0 +1,62 @@
+{
+  "cislo_konania_spisu": "OU-PP-OSZP-2026/035813",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-28",
+  "datum_zverejnenia": "2026-12-28",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "5 pracovných dní (od zverejnenia informácie dňa 28.12.2026)"
+  },
+  "ziadatel_navrhovatel": "Fyzická osoba",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Poprad",
+    "obec": "Veľký Slavkov",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Veľký Slavkov",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "490/193"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie o začatí správneho konania (žiadosť o vydanie súhlasu na výrub drevín)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": null,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "82 ods. 7",
+        "47 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Poprad upovedomil o začatí konania o žiadosti fyzickej osoby o vydanie súhlasu na výrub drevín rastúcich na parcele KN-C č. 490/193 v k. ú. Veľký Slavkov. Rozsah výrubu ani počet drevín nie sú v dokumente uvedené a dokument neuvádza, či ide o chránené územie. Lehota na potvrdenie záujmu byť zúčastnenou osobou je 5 pracovných dní od zverejnenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

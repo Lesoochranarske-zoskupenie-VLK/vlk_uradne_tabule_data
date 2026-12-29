@@ -1,0 +1,70 @@
+{
+  "cislo_konania_spisu": "OU-BR-OSZP-2026/015644",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "najneskôr do 15 dní od zverejnenia"
+  },
+  "ziadatel_navrhovatel": "Obec Nemecká",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Brezno",
+    "obec": "Nemecká",
+    "katastralne_uzemia": [],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Informácia pre verejnosť o oznámení o zmene strategického dokumentu",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": null,
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/sk/eia",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov (zákon o EIA)",
+      "cislo": "24/2006 Z.z.",
+      "paragrafy": [
+        "§ 6 ods. 1",
+        "§ 6 ods. 2",
+        "§ 6 ods. 3",
+        "§ 6 ods. 5"
+      ]
+    }
+  ],
+  "zhrnutie": "Ide o informáciu pre verejnosť o oznámení o zmene strategického dokumentu „Územný plán obce Nemecká, Zmeny a doplnky č. 1“ v okrese Brezno, bez konkrétneho zásahu do prírody, výrubu či ťažby. Dokument neuvádza žiadne chránené územie ani konkrétne lokality a verejnosť môže predložiť stanoviská do 15 dní od zverejnenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Nemecká",
+          "NATIONALSI": "SKUEV0303",
+          "SITETITLE_": "Alúvium Hrona"
+        },
+        {
+          "parcel_label": "Nemecká",
+          "NATIONALSI": "SKUEV0302",
+          "SITETITLE_": "Ďumbierske Tatry"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Nemecká",
+          "NATIONALSI": "SKCHVU018",
+          "SITETITLE_": "Nízke Tatry"
+        }
+      ]
+    },
+    "source_type": "OBEC"
+  }
+}

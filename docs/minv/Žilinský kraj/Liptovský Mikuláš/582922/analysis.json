@@ -1,0 +1,118 @@
+{
+  "cislo_konania_spisu": "OU-LM-OSZP-2026/000155-020",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-23",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "OÚ LM-OSŽP určuje lehotu 30 dní od doručenia tohto oznámenia, v ktorej môžu účastníci konania uplatniť svoje námietky alebo pripomienky"
+  },
+  "ziadatel_navrhovatel": "JKSK, spol. s r. o.",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Liptovský Mikuláš",
+    "obec": "Liptovský Mikuláš",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Ráztoky",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "389/244",
+              "389/245",
+              "389/255",
+              "389/258",
+              "389/263",
+              "389/265",
+              "389/266",
+              "289/267",
+              "389/271",
+              "389/272",
+              "389/277",
+              "389/279",
+              "389/286",
+              "389/287",
+              "389/292",
+              "389/298",
+              "389/299",
+              "386/1",
+              "389/238"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Rekreačný súbor Rybníčky",
+    "nazov_lokality_norm": "Rybníčky"
+  },
+  "typ_dokumentu": "Oznámenie o pokračovaní stavebného a vodoprávneho konania",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE",
+    "INE"
+  ],
+  "typ_zasahu": [
+    "osobitné užívanie vôd",
+    "vodná stavba",
+    "vybudovanie vŕtanej studne",
+    "vodovodná prípojka",
+    "automatická tlaková stanica",
+    "dažďová kanalizácia",
+    "vsakovanie",
+    "splašková kanalizácia",
+    "vnútorné bazény v rekreačnom objekte"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 61 písm. a)",
+        "§ 61 písm. c)",
+        "§ 73 ods. 1, 5 a 6"
+      ]
+    },
+    {
+      "nazov": "zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 4"
+      ]
+    },
+    {
+      "nazov": "stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 23 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Liptovský Mikuláš oznamuje pokračovanie stavebného a vodoprávneho konania k vodnej stavbe a osobitnému užívaniu vôd pre rekreačný súbor Rybníčky v k. ú. Ráztoky, zahŕňajúcu vŕtanú studňu, vodovod, dažďovú a splaškovú kanalizáciu a vsakovanie. Dokument neuvádza rozsah zásahu do prírody ani informáciu o chránenom území. Účastníci konania môžu uplatniť námietky v lehote 30 dní od doručenia oznámenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

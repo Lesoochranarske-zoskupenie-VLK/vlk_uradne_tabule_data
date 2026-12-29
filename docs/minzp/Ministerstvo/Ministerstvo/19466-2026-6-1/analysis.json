@@ -1,0 +1,70 @@
+{
+  "cislo_konania_spisu": "19466/2026-6.1",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-28",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "v lehote piatich pracovných dní od zverejnenia informácie"
+  },
+  "ziadatel_navrhovatel": "Základná škola Lietava, Lietava č. 216, 013 18 Lietava, IČO: 37 813 196",
+  "miesto_realizacie": {
+    "kraj": null,
+    "okres": null,
+    "obec": "Lietava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Lietava",
+        "parcely": []
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Lietava č. 216",
+    "nazov_lokality_norm": "Lietava"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania (žiadosť o povolenie výnimky zo zákazov druhovej ochrany)",
+  "kategorie_vlk": [
+    "ZIVOCICHY_USMRCOVANIE"
+  ],
+  "typ_zasahu": [
+    "odstránenie hniezd chránených živočíchov",
+    "výnimka zo zákazov druhovej ochrany"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "belorítka obyčajná (Delichon urbicum)"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Základná škola Lietava žiada o výnimku zo zákazov druhovej ochrany na odstránenie hniezd chráneného druhu belorítka obyčajná na budove školy na adrese Lietava č. 216 v katastrálnom území Lietava. Rozsah zásahu (počet hniezd) nie je v dokumente uvedený. Dokument neuvádza, či sa lokalita nachádza v chránenom území.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "Lietava",
+          "NATIONALSI": "SKUEV0256",
+          "SITETITLE_": "Strážovské vrchy"
+        }
+      ],
+      "CHVU": [
+        {
+          "parcel_label": "Lietava",
+          "NATIONALSI": "SKCHVU028",
+          "SITETITLE_": "Strážovské vrchy"
+        }
+      ]
+    },
+    "source_type": "KATASTRALNE_UZEMIE"
+  }
+}

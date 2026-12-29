@@ -1,0 +1,119 @@
+Kraj: Žilinský kraj
+Okres: Liptovský Mikuláš
+
+OCR_accurracy: MEDIUM
+
+# LMT, a. s.
+
+*[Razítko: Okresný úrad Liptovský Mikuláš, 03-12-2026]*
+
+Okresný úrad Liptovský Mikuláš
+odbor starostlivosti o životné prostredie
+Štúrova 1989/41
+031 42 Liptovský Mikuláš
+
+| Váš list značky / zo dňa | Naša značka | Vybavuje / telefón | Dňa |
+|---|---|---|---|
+| | LMT-2026-069-PS | Ing. Slafkovský 0908961801 | 2.12.2026 |
+
+**VEC:** Oznámenie o plánovanom výrube drevín v zmysle § 47 odst. 7 zákona č. 543/2002 Z.z. o ochrane prírody a krajiny v znení neskorších predpisov.
+
+V zmysle § 47 odst. 7 zákona č. 543/2002 Z.z. o ochrane prírody a krajiny v znení neskorších predpisov a § 22 ods. 14 vyhlášky MŽP SR č. 170/2021 Z.z., ktorou sa vykonáva zákon č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov Vám oznamujeme plánovaný výrub drevín na trasách rozvodov tepla, ktorých prevádzkovateľom je naša spoločnosť.
+
+1. **Špecifikácia drevín a katastrálneho územia:** uvedené v prílohe č.1
+
+2. **Odôvodnenie nutnosti výrubu**
+
+Spoločnosť LMT, a.s., na základe Zmluvy č.311/2008/Práv. v platnom znení Dodatkov č.1-15 o nájme hnuteľných a nehnuteľných vecí, o nájme a podnájme nebytových priestorov a o prevádzkovaní tepelného hospodárstva, výrobe, distribúcii a predaji tepla a teplej vody s Mestom Liptovský Mikuláš a Bytovým podnikom Liptovský Mikuláš, v zmysle ktorej je oprávnený užívať tepelné hospodárstvo v majetku obce, je výrobcom a dodávateľom tepla v zmysle § 2 písm. b) a d) zákona 657/2004 Z. z. o tepelnej energetike v znení neskorších zmien.
+
+Dreviny sa nachádzajú v priamej línii a v ochrannom pásme rozvodov tepla na základe ustanovení §36 zákona č. 657/2004 Z.z. o tepelnej energetike v znení neskorších predpisov.
+
+V roku 2027 je na uvedenej parcele KN-C plánovaná výmena existujúcich rozvodov tepla a teplej vody.
+
+S pozdravom
+
+Ing. Jozef Fabian
+riaditeľ
+
+*[Razítko: LMT, a.s., Za traťou 605/1, 031 04 Liptovský Mikuláš, IČO: 44438982, IČ DPH: SK2022712274]*
+
+---
+
+**LMT, a. s.**
+Za traťou 605/1
+031 04 Liptovský Mikuláš
+tel. + 421 44 551 4515
+Registrácia: Obchodný register Mestského súdu Žilina, Odd.: Sa, Vložka č. 10663/L
+www.v-es.sk
+
+IČO: 44 438 982
+DIČ: 2022712274
+IČ DPH: SK2022712274
+IBAN SK74 1100 0000 0026 2618 0567
+
+---
+
+## Príloha č.1
+
+| p.č. | Druh dreviny | Obvod kmeňa vo výške 130 cm (cm) | Parcela č. | Katastrálne územie |
+|---|---|---|---|---|
+| 1 | brest obyčajný | 140 (pod rozdvojením) | 773/1 | Okoličné |
+| 2 | smrek pichľavý | 75 | 773/1 | Okoličné |
+| 3 | smrek pichľavý | 75 | 773/1 | Okoličné |
+| 4 | smrek pichľavý | 105 | 773/1 | Okoličné |
+| 5 | smrek pichľavý | 140 | 773/1 | Okoličné |
+| 6 | smrek pichľavý | 125 | 773/1 | Okoličné |
+| 7 | smrek pichľavý | 158 | 773/1 | Okoličné |
+| 8 | smrek obyčajný | 60 | 773/1 | Okoličné |
+| 9 | smrek obyčajný | 60 | 773/1 | Okoličné |
+| 10 | brest obyčajný | 80 (pod rozdvojením) | 773/1 | Okoličné |
+| 11 | brest obyčajný | 80 (pod rozdvojením) | 773/1 | Okoličné |
+| 12 | borovica douglasova | 160 | 773/1 | Okoličné |
+| 13 | smrek pichľavý | 45 | 773/1 | Okoličné |
+| 14 | smrek pichľavý | 113 | 773/1 | Okoličné |
+| 15 | tuja | 50 | 773/1 | Okoličné |
+| 16 | tuja | 35 | 773/1 | Okoličné |
+| 17 | borovica lesná | 106 | 773/1 | Okoličné |
+| 18 | borovica lesná | 80 | 773/1 | Okoličné |
+| 19 | borovica lesná | 95 | 773/1 | Okoličné |
+| 20 | borovica lesná | 120 | 773/1 | Okoličné |
+| 21 | smrek pichľavý | 155 | 773/1 | Okoličné |
+| 22 | smrek pichľavý | 75 | 773/1 | Okoličné |
+| 23 | vŕba | 60 | 773/1 | Okoličné |
+| 24 | vŕba | 125 | 773/1 | Okoličné |
+
+---
+
+## Katastrálne územie (mapa 1/2)
+
+© Úrad geodézie, kartografie a katastra Slovenskej republiky | Dátum: 24. 11. 2026
+
+**Katastrálne územie**
+Žilinský > Liptovský Mikuláš > Liptovský Mikuláš > k.ú. Okoličné
+
+*[Letecká katastrálna mapa s parcelami, označenými číslami 773/1, 773/16, 773/12, 773/15, 773/49, 773/8, 773/4, 773/19, 773/22, 773/14, 773/73, 773/256 a ďalšími. Ručne vyznačené body 1–24 a ich čísla sú rozmiestnené pri budovách a v zeleni.]*
+
+Vytlačené z aplikácie MAPKA. Nepoužiteľné na právne úkony. (1/2)
+
+Meranie a grafické znázornenie je len informatívne a je nepoužiteľné na vytýčenie hraníc pozemkov a osadenie stavieb na pozemky. Vytýčenie hraníc pozemkov a osadenie stavieb na pozemky môže vykonať len odborne spôsobilá osoba.
+
+---
+
+## Katastrálne územie (mapa, detail)
+
+*[Náhľad tlače do PDF: Názov „Katastrálne územie“, orientácia na výšku, formát A4. Mapa s parcelami 773/25, 773/24, 773/22, 773/16, 773/15, 773/12, 773/14, 773/73, 773/74 a ďalšími, s ručne vyznačenými bodmi 1–24 a mierkou 40 m.]*
+
+---
+
+## Katastrálne územie (mapa 1/2, ďalšia časť)
+
+© Úrad geodézie, kartografie a katastra Slovenskej republiky | Dátum: 24. 11. 2026
+
+**Katastrálne územie**
+Žilinský > Liptovský Mikuláš > Liptovský Mikuláš > k.ú. Okoličné
+
+*[Letecká katastrálna mapa s parcelami 773/42, 773/39, 773/40, 773/41, 773/33, 773/34, 773/35, 773/31, 773/50, 773/299, 773/32, 773/29, 773/64 a ďalšími. Ručne vyznačené body 21, 22, 23, 24 a mierka 40 m.]*
+
+Vytlačené z aplikácie MAPKA. Nepoužiteľné na právne úkony. (1/2)
+
+Meranie a grafické znázornenie je len informatívne a je nepoužiteľné na vytýčenie hraníc pozemkov a osadenie stavieb na pozemky. Vytýčenie hraníc pozemkov a osadenie stavieb na pozemky môže vykonať len odborne spôsobilá osoba.

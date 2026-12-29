@@ -1,0 +1,80 @@
+{
+  "cislo_konania_spisu": "OU-TN-OSZP3-2026/060699",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-18",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Západoslovenská distribučná, a.s. (oznámenie podala spoločnosť Davies s.r.o. na jej základe)",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Trenčín",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Veľká Hradná",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2719",
+              "2723",
+              "2725",
+              "2726",
+              "2761",
+              "2796",
+              "2797",
+              "2901",
+              "2912"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o výrube drevín v ochrannom pásme elektrického vedenia",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "výrub drevín v ochrannom pásme VN a VVN vedenia",
+    "údržba ochranného pásma elektrického vedenia"
+  ],
+  "rozsah_zasahu": "predpokladaná výmera 980 m²",
+  "typ_uzemia": [
+    "ochranné pásmo VN vedenia",
+    "ochranné pásmo VVN vedenia"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 47 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": "251/2012 Z.z.",
+      "paragrafy": [
+        "§ 43 ods. 1",
+        "§ 43 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Západoslovenská distribučná, a.s. oznámila podľa § 47 ods. 7 zákona o ochrane prírody výrub drevín v ochrannom pásme 22 kV a 110 kV elektrického vedenia na parcelách v katastrálnom území Veľká Hradná, v predpokladanej výmere 980 m². Výrub má byť vykonaný z dôvodu údržby ochranného pásma a zabránenia kontaktu vegetácie s vodičmi, najneskôr do 28.02.2028. Dokument nešpecifikuje, či sa dotýka chránených území, a neuvádza druhy dotknutých drevín.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

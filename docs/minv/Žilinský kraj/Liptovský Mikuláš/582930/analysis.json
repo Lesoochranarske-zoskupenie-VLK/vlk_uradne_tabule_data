@@ -1,0 +1,84 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-04",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Liptovské múzeum",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Liptovský Mikuláš",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Pribylina",
+        "parcely": [
+          {
+            "typ": null,
+            "cisla": [
+              "4916/1",
+              "4953/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Poľanské lesné železnice",
+    "nazov_lokality_norm": "Poľanské lesné železnice"
+  },
+  "typ_dokumentu": "Oznámenie o výrube drevín v ochrannom pásme železnice",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub náletových drevín v ochrannom pásme železnice",
+    "výrub schnúcich a poškodených drevín"
+  ],
+  "rozsah_zasahu": "Dĺžka trasy výrubu 500 m; súhrn drevín: 44 ks smrek, 3 ks smrekovec, 1 ks borovica (spolu 48 ks), ďalšie položky s uvedeným prierezom alebo obvodom.",
+  "typ_uzemia": [
+    "ochranné pásmo železnice",
+    "chránené vtáčie územie"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [
+    "smrek",
+    "smrekovec",
+    "borovica"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 47",
+        "§ 47 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o dráhach",
+      "cislo": "513/2009 Z.z.",
+      "paragrafy": [
+        "§ 4 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Liptovské múzeum oznamuje nevyhnutný výrub náletových a schnúcich drevín (súhrnne 48 ks smrekov, smrekovcov a borovíc) na dĺžke 500 m v ochrannom pásme železničnej trate Poľanské lesné železnice v k.ú. Pribylina, plánovaný na január až február. Časť stromov zasahuje do chráneného vtáčieho územia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "CHVU": [
+        {
+          "parcel_label": "4953/2",
+          "NATIONALSI": "SKCHVU030",
+          "SITETITLE_": "Tatry"
+        }
+      ]
+    },
+    "source_type": "PARCELA"
+  }
+}

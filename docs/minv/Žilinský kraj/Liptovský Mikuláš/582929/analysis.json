@@ -1,0 +1,87 @@
+{
+  "cislo_konania_spisu": "LMT-2026-069-PS",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-02",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "LMT, a. s.",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Liptovský Mikuláš",
+    "obec": "Liptovský Mikuláš",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Okoličné",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "773/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o plánovanom výrube drevín",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "výrub drevín",
+    "výrub 24 ks drevín na trasách rozvodov tepla",
+    "výmena existujúcich rozvodov tepla a teplej vody"
+  ],
+  "rozsah_zasahu": "24 drevín (brest obyčajný, smrek pichľavý, smrek obyčajný, borovica douglasova, borovica lesná, tuja, vŕba), obvod kmeňa vo výške 130 cm 35–160 cm",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "brest obyčajný",
+    "smrek pichľavý",
+    "smrek obyčajný",
+    "borovica douglasova",
+    "borovica lesná",
+    "tuja",
+    "vŕba"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 47 ods. 7"
+      ]
+    },
+    {
+      "nazov": "vyhláška MŽP SR, ktorou sa vykonáva zákon o ochrane prírody a krajiny",
+      "cislo": "170/2021 Z.z.",
+      "paragrafy": [
+        "§ 22 ods. 14"
+      ]
+    },
+    {
+      "nazov": "zákon o tepelnej energetike",
+      "cislo": "657/2004 Z.z.",
+      "paragrafy": [
+        "§ 2 písm. b) a d)",
+        "§ 36"
+      ]
+    }
+  ],
+  "zhrnutie": "Spoločnosť LMT, a. s. oznamuje plánovaný výrub 24 drevín na trasách rozvodov tepla v k.ú. Okoličné (parcela C-KN 773/1) v Liptovskom Mikuláši, ktoré sa nachádzajú v priamej línii a ochrannom pásme rozvodov tepla. Výrub súvisí s plánovanou výmenou existujúcich rozvodov tepla a teplej vody v roku 2027. Dokument neuvádza, že by lokalita zasahovala chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}
