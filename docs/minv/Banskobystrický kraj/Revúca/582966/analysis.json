@@ -1,0 +1,79 @@
+{
+  "cislo_konania_spisu": "OU-RA-OSZP-2026/001341",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": "2026-12-29",
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Banskobystrická regionálna správa ciest, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Revúca",
+    "obec": "Ratková",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Ratková",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1916/3",
+              "1916/18",
+              "1916/19",
+              "1919/1",
+              "1920",
+              "1923/2"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "ochranné pásmo cesty II/526",
+    "nazov_lokality_norm": "Ratková"
+  },
+  "typ_dokumentu": "Zverejnenie informácie o začatí konania (oznámenie o plánovanom výrube drevín)",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín a krovitých porastov"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "47 ods. 7"
+      ]
+    }
+  ],
+  "zhrnutie": "Banskobystrická regionálna správa ciest, a.s. oznámila plánovaný výrub drevín a krovitých porastov v ochrannom pásme cesty II/526 v k.ú. Ratková na šiestich parcelách KNC. Rozsah výrubu nie je v dokumente kvantifikovaný. Dokument neuvádza, či sa zásah týka chráneného územia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "UEV": [
+        {
+          "parcel_label": "1923/2",
+          "NATIONALSI": "SKUEV4012",
+          "SITETITLE_": "Alúvium Západného Turca"
+        },
+        {
+          "parcel_label": "1919/1",
+          "NATIONALSI": "SKUEV4012",
+          "SITETITLE_": "Alúvium Západného Turca"
+        }
+      ]
+    },
+    "source_type": "PARCELA"
+  }
+}

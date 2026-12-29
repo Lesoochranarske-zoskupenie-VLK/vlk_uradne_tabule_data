@@ -1,0 +1,161 @@
+{
+  "cislo_konania_spisu": "023/IK/2027",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-23",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Davies s.r.o. (poverená spoločnosťou Západoslovenská distribučná, a.s.)",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Myjava",
+    "obec": null,
+    "katastralne_uzemia": [
+      {
+        "nazov": "Rudník",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "6419",
+              "6424",
+              "6425/1",
+              "6425/2",
+              "6425/3"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "6419",
+              "6426",
+              "6427",
+              "6428"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Hrašné",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "9102",
+              "9178/2",
+              "9187",
+              "11205/1",
+              "11219"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "9163",
+              "9164",
+              "9165",
+              "9180",
+              "9188",
+              "11213",
+              "11214",
+              "11215"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Kostolné",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3092",
+              "3122/2",
+              "3768",
+              "3782",
+              "3784/1",
+              "3824/1",
+              "13323/1",
+              "13323/2",
+              "13418/1",
+              "13418/25"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "3122/5",
+              "3223",
+              "3224",
+              "3225",
+              "3226",
+              "3781",
+              "3782",
+              "3784/1",
+              "3794",
+              "3795",
+              "13345",
+              "13407",
+              "13411/1",
+              "13412/1",
+              "13413/1",
+              "13413/2",
+              "13414/1",
+              "13414/2",
+              "13415/1",
+              "13415/2",
+              "13416/1",
+              "13416/2",
+              "13417/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o výrube drevín v ochrannom pásme elektrického vedenia",
+  "kategorie_vlk": [
+    "LES_VYRUB",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "výrub drevín v ochrannom pásme 22 kV a 110 kV elektrického vedenia",
+    "nevyhnutná údržba ochranného pásma VN a VVN vedenia"
+  ],
+  "rozsah_zasahu": "Polygóny 140, 142, 145, 260 a 261 s predpokladanou výmerou 1513,49 m², 1524,37 m², 215,51 m², 467 m² a 1250,7 m², spolu cca 4971,07 m²; termín realizácie do 28.02.2028.",
+  "typ_uzemia": [
+    "ochranné pásmo VN vedenia",
+    "ochranné pásmo VVN vedenia"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "47 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": "251/2012 Z.z.",
+      "paragrafy": [
+        "43 ods. 1",
+        "43 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Spoločnosť Davies s.r.o. za Západoslovenskú distribučnú, a.s. oznamuje výrub drevín v ochrannom pásme 22 kV a 110 kV elektrického vedenia v katastrálnych územiach Rudník, Hrašné a Kostolné v okrese Myjava, v piatich polygónoch s celkovou predpokladanou výmerou cca 4971 m², s termínom do 28.02.2028. Dôvodom je nevyhnutná údržba vedenia a bezpečnosť prevádzky. Dokument neuvádza, že by zasahoval zvlášť chránené územie, no výrub prebieha v ochrannom pásme elektrického vedenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

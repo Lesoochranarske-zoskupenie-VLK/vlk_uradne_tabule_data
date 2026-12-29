@@ -1,0 +1,167 @@
+{
+  "cislo_konania_spisu": "OU-NM-OSZP-2026/019949-006",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-29",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Združenie obcí ČOV Hrádok, Kočovce 280, 916 31 Kočovce",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Nové Mesto nad Váhom",
+    "obec": "Hrádok",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Hrádok",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "946/115",
+              "946/116",
+              "946/117",
+              "946/118",
+              "946/119",
+              "946/120",
+              "946/121",
+              "946/122",
+              "946/123"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "10026"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Považany",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "1283/10",
+              "186/304"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Hôrka nad Váhom",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "409/1"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Nová Ves nad Váhom",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "721/4"
+            ]
+          }
+        ]
+      },
+      {
+        "nazov": "Beckovská Vieska",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "270/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "ČOV Hrádok",
+    "nazov_lokality_norm": "ČOV Hrádok"
+  },
+  "typ_dokumentu": "Upovedomenie účastníkov konania, dotknutých orgánov a dotknutých právnických osôb o oprave chyby v oznámení o začatí vodoprávneho konania",
+  "kategorie_vlk": [
+    "VYSTAVBA_V_PRIRODE",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rekonštrukcia a intenzifikácia ČOV Hrádok",
+    "rekonštrukcia ČS2 (Nová Ves nad Váhom)",
+    "rekonštrukcia ČS3 (Kočovce)",
+    "fotovoltický zdroj elektrickej energie",
+    "oplotenie",
+    "prístupová komunikácia",
+    "NN prípojka",
+    "osobitné užívanie vôd - odber podzemných vôd zo studne úžitkovej vody",
+    "vypúšťanie prečistených splaškových odpadových vôd do vodného toku rieky Váh",
+    "vypúšťanie vôd z povrchového odtoku do podzemných vôd - vsakovacie bloky"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18",
+        "§ 32 ods. 1",
+        "§ 32 ods. 2",
+        "§ 47 ods. 6"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 21 ods. 1 písm. b)",
+        "§ 21 ods. 1 písm. c)",
+        "§ 21 ods. 1 písm. d)",
+        "§ 26 ods. 1",
+        "§ 26 ods. 3",
+        "§ 61"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 12 písm. d)",
+        "§ 16",
+        "§ 51",
+        "§ 60"
+      ]
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Nové Mesto nad Váhom upovedomuje účastníkov o oprave chýb v oznámení o začatí vodoprávneho konania č. j. OU-NM-OSZP-2026/019949-003 zo 14. 12. 2026 pre stavbu „ČOV Hrádok rozšírenie a intenzifikácia“ (stavebník Združenie obcí ČOV Hrádok). Oprava sa týka označenia stavebných a prevádzkových objektov (doplnenie SO 01.17 Fotovoltický zdroj, SO 02 a SO 03 rekonštrukcie ČS2 a ČS3, PS 02.1–03.2) a parcely č. 185/304 zmenenej na 186/304 v k. ú. Považany. Dokument neuvádza, že by zásah zasahoval chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

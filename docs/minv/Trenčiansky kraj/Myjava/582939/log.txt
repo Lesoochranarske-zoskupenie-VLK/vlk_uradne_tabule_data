@@ -1,0 +1,127 @@
+[2026-12-29 23:00:07] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Myjava/582939'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Myjava/582939/orig.pdf
+Converting document to text...
+Info: Fitz extracted text is too short (0 chars). Falling back to LLM OCR.
+Info: Sending 5 page images to anthropic/claude-haiku-5-5 for OCR.
+LLM_cost: {"cost": 0.0029982999999999998}
+LLM_tokens: {"input": 14308, "output": 3135, "total": 17443, "cached": 0}
+Info: Received OCR text from LLM.
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Myjava/582939/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§43 ods. 1' zákona '251/2012 Z.z. o energetike a o zmene a doplnení niektorých zákonov. Výrub sa bude vykonávať z dôvodu nevyhnutnej údržby ochranného pásma VN a VVN vede'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '2' zákona '251/2012 Z.z. o energetike a o zmene a doplnení niektorých zákonov. Výrub sa bude vykonávať z dôvodu nevyhnutnej údržby ochranného pásma VN a VVN vede'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Myjava/582939/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0028903999999999996}
+LLM_tokens: {"input": 8394, "output": 4102, "total": 12496, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Myjava/582939/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Myjava/582939/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Trenčiansky kraj', 'okres': 'Myjava', 'obec': None, 'katastralne_uzemia': [{'nazov': 'Rudník', 'parcely': [{'typ': 'C', 'cisla': ['6419', '6424', '6425/1', '6425/2', '6425/3']}, {'typ': 'E', 'cisla': ['6419', '6426', '6427', '6428']}]}, {'nazov': 'Hrašné', 'parcely': [{'typ': 'C', 'cisla': ['9102', '9178/2', '9187', '11205/1', '11219']}, {'typ': 'E', 'cisla': ['9163', '9164', '9165', '9180', '9188', '11213', '11214', '11215']}]}, {'nazov': 'Kostolné', 'parcely': [{'typ': 'C', 'cisla': ['3092', '3122/2', '3768', '3782', '3784/1', '3824/1', '13323/1', '13323/2', '13418/1', '13418/25']}, {'typ': 'E', 'cisla': ['3122/5', '3223', '3224', '3225', '3226', '3781', '3782', '3784/1', '3794', '3795', '13345', '13407', '13411/1', '13412/1', '13413/1', '13413/2', '13414/1', '13414/2', '13415/1', '13415/2', '13416/1', '13416/2', '13417/1']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+data: {'kraj': 'Trenčiansky kraj', 'okres': 'Myjava', 'obec': None, 'katastralne_uzemia': [{'nazov': 'Rudník', 'parcely': [{'typ': 'C', 'cisla': ['6419', '6424', '6425/1', '6425/2', '6425/3']}, {'typ': 'E', 'cisla': ['6419', '6426', '6427', '6428']}]}, {'nazov': 'Hrašné', 'parcely': [{'typ': 'C', 'cisla': ['9102', '9178/2', '9187', '11205/1', '11219']}, {'typ': 'E', 'cisla': ['9163', '9164', '9165', '9180', '9188', '11213', '11214', '11215']}]}, {'nazov': 'Kostolné', 'parcely': [{'typ': 'C', 'cisla': ['3092', '3122/2', '3768', '3782', '3784/1', '3824/1', '13323/1', '13323/2', '13418/1', '13418/25']}, {'typ': 'E', 'cisla': ['3122/5', '3223', '3224', '3225', '3226', '3781', '3782', '3784/1', '3794', '3795', '13345', '13407', '13411/1', '13412/1', '13413/1', '13413/2', '13414/1', '13414/2', '13415/1', '13415/2', '13416/1', '13416/2', '13417/1']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': None, 'nazov_lokality_norm': None}
+ku_name:Rudník obec:None okres:Myjava kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: myjava norm_obec: None norm_ku: rudnik
+_get_nationalCadastralZoningReferences() found_ids: {'853461'}
+nationalCadastralZoningReferences: ['853461']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+response: <Response [200]>
+get_geometry_of_cadastral_zone_parcels() request duration: 4.43 s
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp_uo/ogc/features/v1/collections/CP.CadastralParcelUO/items?limit=***&filter-lang=***&filter=*** (via proxy)
+response: <Response [200]>
+get_geometry_of_cadastral_zone_parcels() request duration: 3.28 s
+ku_name:Hrašné obec:None okres:Myjava kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: myjava norm_obec: None norm_ku: hrasne
+_get_nationalCadastralZoningReferences() found_ids: {'819158'}
+nationalCadastralZoningReferences: ['819158']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+response: <Response [200]>
+get_geometry_of_cadastral_zone_parcels() request duration: 4.42 s
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp_uo/ogc/features/v1/collections/CP.CadastralParcelUO/items?limit=***&filter-lang=***&filter=*** (via proxy)
+response: <Response [200]>
+get_geometry_of_cadastral_zone_parcels() request duration: 3.68 s
+ku_name:Kostolné obec:None okres:Myjava kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: myjava norm_obec: None norm_ku: kostolne
+_get_nationalCadastralZoningReferences() found_ids: {'826693'}
+nationalCadastralZoningReferences: ['826693']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+response: <Response [200]>
+get_geometry_of_cadastral_zone_parcels() request duration: 4.30 s
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp_uo/ogc/features/v1/collections/CP.CadastralParcelUO/items?limit=***&filter-lang=***&filter=*** (via proxy)
+response: <Response [200]>
+get_geometry_of_cadastral_zone_parcels() request duration: 3.31 s
+nazov_lokality: None
+gdf_parcelset:        @featureType  ...            administrativeUnit
+0   CadastralParcel  ...  {'@href': '#auAdmUnitS.409'}
+1   CadastralParcel  ...  {'@href': '#auAdmUnitS.409'}
+2   CadastralParcel  ...  {'@href': '#auAdmUnitS.409'}
+3   CadastralParcel  ...  {'@href': '#auAdmUnitS.409'}
+4   CadastralParcel  ...  {'@href': '#auAdmUnitS.409'}
+5   CadastralParcel  ...  {'@href': '#auAdmUnitS.409'}
+6   CadastralParcel  ...  {'@href': '#auAdmUnitS.409'}
+7   CadastralParcel  ...  {'@href': '#auAdmUnitS.409'}
+8   CadastralParcel  ...  {'@href': '#auAdmUnitS.409'}
+9   CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+10  CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+11  CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+12  CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+13  CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+14  CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+15  CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+16  CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+17  CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+18  CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+19  CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+20  CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+21  CadastralParcel  ...  {'@href': '#auAdmUnitS.770'}
+22  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+23  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+24  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+25  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+26  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+27  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+28  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+29  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+30  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+31  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+32  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+33  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+34  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+35  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+36  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+37  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+38  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+39  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+40  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+41  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+42  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+43  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+44  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+45  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+46  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+47  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+48  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+49  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+50  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+51  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+52  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+53  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+54  CadastralParcel  ...  {'@href': '#auAdmUnitS.318'}
+
+[55 rows x 12 columns]
+gdf_geoname: None
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Myjava/582939/gis.geojson...
+Intersections with protected areas...
+intersections: {}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Myjava/582939/analysis.json...
+
+--- Časy spracovania dokumentu 582939 ---
+  download_and_text   :  15.12 s
+  laws_excerpts       :   0.01 s
+  llm_analysis        :  15.31 s
+  gis_processing      :  23.80 s
+  CELKOVÝ ČAS         :  54.23 s
+------------------------------------------
+Dokument 582939 bol úspešne spracovaný.
