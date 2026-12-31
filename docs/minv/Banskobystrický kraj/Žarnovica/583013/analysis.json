@@ -1,0 +1,142 @@
+{
+  "cislo_konania_spisu": null,
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": null,
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "Marek Palaj – Doprapal",
+  "miesto_realizacie": {
+    "kraj": "Banskobystrický kraj",
+    "okres": "Žarnovica",
+    "obec": "Nová Baňa",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Nová Baňa",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "6495/14",
+              "6495/3",
+              "6495/15",
+              "6492/8",
+              "4837/47",
+              "6492/3",
+              "6492/35",
+              "6495/1"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "10229",
+              "5265/3",
+              "5072/102",
+              "5107/2",
+              "4833/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": false,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Informácia pre verejnosť k oznámeniu o zmene navrhovanej činnosti",
+  "kategorie_vlk": [
+    "INE",
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rozšírenie skladovej plochy",
+    "výstavba haly dielne a zázemia",
+    "oplotenie pozemku",
+    "navýšenie terénu násypom",
+    "trvalý záber poľnohospodárskej pôdy",
+    "skrývka ornice",
+    "prívod el. energie podzemným káblom",
+    "vŕtaná studňa",
+    "betónová žumpa",
+    "požiarna nádrž",
+    "sadové úpravy (výsadba zelene)"
+  ],
+  "rozsah_zasahu": "Trvalý záber 3 604 m2 (nová plocha CKN 6492/8); celkový záber areálu po zmene 19 905 m2; navýšenie terénu cca 1 až 1,5 m; hala a zázemie (459 m2 zastavanej plochy).",
+  "typ_uzemia": [
+    "nechránené",
+    "1. stupeň"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "hlavátka podunajská",
+    "hrúz Kesslerov",
+    "lopatka dúhová",
+    "mrena karpatská",
+    "biotop 91E0 Lužné vŕbovo-topoľové a jelšové lesy",
+    "brehové porasty"
+  ],
+  "odkaz_enviroportal": "www.enviroportal.sk",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie",
+      "cislo": "24/2006 Z.z.",
+      "paragrafy": [
+        "§ 3 písm. l)",
+        "§ 3 písm. t)",
+        "§ 18 ods. 2 písm. d)",
+        "§ 24 ods. 1",
+        "§ 29 ods. 1 písm. b)",
+        "§ 29 ods. 3",
+        "§ 29 ods. 6",
+        "§ 29 ods. 16",
+        "§ 30 ods. 1",
+        "§ 30 ods. 2",
+        "§ 30 ods. 7",
+        "§ 38 ods. 1",
+        "§ 38 ods. 4",
+        "§ 40",
+        "§ 56 písm. b)",
+        "§ 64 ods. 1 písm. f)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z.z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z.z.",
+      "paragrafy": [
+        "§ 178 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Zákon o odpadoch",
+      "cislo": "79/2015 Z.z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Marek Palaj – Doprapal navrhuje zmenu zámeru „Hala dielne a zázemia“ v Novej Bani, spočívajúcu v rozšírení skladovej plochy o 3 604 m2 na parcele CKN 6492/8, výstavbe haly, oplotení, navýšení terénu a prívode elektriny, studni a žumpe. Lokalita sa nachádza mimo zastavaného územia, nie je v chránenom území (len všeobecný 1. stupeň ochrany), ale v blízkosti cca 73 m od ÚEV Stredný tok Hrona SKUEV0947. Dokument je v štádiu zisťovacieho konania podľa zákona 24/2006 Z.z.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

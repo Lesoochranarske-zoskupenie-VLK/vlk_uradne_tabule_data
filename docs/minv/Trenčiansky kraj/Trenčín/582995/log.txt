@@ -1,0 +1,61 @@
+[2026-12-31 00:06:38] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Trenčín/582995'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Trenčín/582995/orig.pdf
+Converting document to text...
+Info: Fitz extracted text is too short (0 chars). Falling back to LLM OCR.
+Info: Sending 5 page images to anthropic/claude-haiku-5-5 for OCR.
+LLM_cost: {"cost": 0.005203299999999999}
+LLM_tokens: {"input": 14308, "output": 7545, "total": 21853, "cached": 0}
+Info: Received OCR text from LLM.
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Trenčín/582995/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 48 ods. 4 písm. b)' zákona '364/2004 Z. z. o vodách v platnom znení, n. p., Vám ako správca vodných tokov na území obce Melčice, oznamujeme výrub drevín v koryte vodného toku Mel'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'c)' zákona '364/2004 Z. z. o vodách v platnom znení, n. p., Vám ako správca vodných tokov na území obce Melčice, oznamujeme výrub drevín v koryte vodného toku Mel'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 10 ods. 1' zákona '656/2004 Z.z. o energetike v rozsahu podľa GP.č.36651133-44/2011 na parcely č'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 36' zákona '656/2004 Z.z. o energetike v rozsahu podľa GP.č.36651133-44/2011 na parcely č'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 10 ods. 1' zákona 'v spojení s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '5' zákona 'v spojení s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 69 ods. 10' zákona '656/2004 Z.z. o energetike v rozsahu podľa GP.č.36566497-329/2011 na parcely č'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 22' zákona 'a nasl. zák.č.79/1957 Zb. v spojení s'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 96 ods. 4' zákona '251/2012 Z.z. o energetike v rozsahu podľa GP.č.36566497-105/2014 na parcely č'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 22' zákona 'a nasl. Zákona č. 79/1957 Zb. o výrobe, rozvode a spotrebe elektriny'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 96 ods. 4' zákona '251/2012 Z.z. o energetike a o zmene a doplnení niektorých zákonov v prospech spoločnosti Západoslovenská distribučná, a.s., IČO: 36 361 518, so sídlo'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Trenčín/582995/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0032694}
+LLM_tokens: {"input": 13484, "output": 3842, "total": 17326, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Trenčín/582995/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Trenčín/582995/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Trenčiansky kraj', 'okres': 'Trenčín', 'obec': 'Melčice-Lieskové', 'katastralne_uzemia': [{'nazov': 'Melčice', 'parcely': [{'typ': 'C', 'cisla': ['1573/1', '1573/2', '1573/3']}]}], 'lokalita_zastavane_uzemie': False, 'nazov_lokality': 'koryto vodného toku Melčický potok', 'nazov_lokality_norm': 'Melčický'}
+data: {'kraj': 'Trenčiansky kraj', 'okres': 'Trenčín', 'obec': 'Melčice-Lieskové', 'katastralne_uzemia': [{'nazov': 'Melčice', 'parcely': [{'typ': 'C', 'cisla': ['1573/1', '1573/2', '1573/3']}]}], 'lokalita_zastavane_uzemie': False, 'nazov_lokality': 'koryto vodného toku Melčický potok', 'nazov_lokality_norm': 'Melčický'}
+ku_name:Melčice obec:Melčice-Lieskové okres:Trenčín kraj:Trenčiansky kraj
+_get_nationalCadastralZoningReferences() norm_kraj: trenciansky norm_okres: trencin norm_obec: melcice-lieskove norm_ku: melcice
+_get_nationalCadastralZoningReferences() found_ids: {'836664'}
+nationalCadastralZoningReferences: ['836664']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+response: <Response [200]>
+get_geometry_of_cadastral_zone_parcels() request duration: 3.87 s
+nazov_lokality: Melčický
+gdf_parcelset:       @featureType  ...            administrativeUnit
+0  CadastralParcel  ...  {'@href': '#auAdmUnitS.288'}
+1  CadastralParcel  ...  {'@href': '#auAdmUnitS.288'}
+2  CadastralParcel  ...  {'@href': '#auAdmUnitS.288'}
+
+[3 rows x 12 columns]
+gdf_geoname: None
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Trenčín/582995/gis.geojson...
+Intersections with protected areas...
+intersections: {}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trenčiansky kraj/Trenčín/582995/analysis.json...
+
+--- Časy spracovania dokumentu 582995 ---
+  download_and_text   :  27.10 s
+  laws_excerpts       :   0.12 s
+  llm_analysis        :  14.94 s
+  gis_processing      :   4.05 s
+  CELKOVÝ ČAS         :  46.21 s
+------------------------------------------
+Dokument 582995 bol úspešne spracovaný.

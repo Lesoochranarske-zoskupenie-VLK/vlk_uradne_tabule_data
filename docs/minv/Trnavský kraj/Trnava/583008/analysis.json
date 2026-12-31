@@ -1,0 +1,181 @@
+{
+  "cislo_konania_spisu": "OU-TT-OSZP3-2026/101009-007",
+  "cislo_rozhodnutia": "OU-TT-OSZP3-2026/101009-0212911/2026",
+  "datum_dokumentu": "2026-12-22",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu je možné podať odvolanie do 15 dní od jeho doručenia na správny orgán, ktorý toto rozhodnutie vydal."
+  },
+  "ziadatel_navrhovatel": "Obec Jaslovské Bohunice",
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Trnava",
+    "obec": "Jaslovské Bohunice",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Bohunice",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "80/5",
+              "80/1",
+              "304"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Nám. Sv. Michala",
+    "nazov_lokality_norm": "Sv. Michala"
+  },
+  "typ_dokumentu": "Povolenie na zhotovenie vodnej stavby (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "predĺženie verejnej kanalizácie",
+    "gravitačná stoka DN 300",
+    "revízne šachty DN 1000",
+    "kanalizačné odbočenia pre rodinné domy",
+    "prípadný výrub drevín"
+  ],
+  "rozsah_zasahu": "gravitačná stoka PVC DN 300 dĺžky 105,5 m, 3 revízne šachty DN 1000, 4 kanalizačné odbočenia PVC DN 150 v celkovej dĺžke 15 m",
+  "typ_uzemia": [
+    "1. stupeň ochrany prírody a krajiny",
+    "ochranné pásmo plynovodu",
+    "ochranné pásmo verejnej kanalizácie"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [
+    "dreviny (stromy, krovité porasty)"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 4 ods. 1",
+        "§ 12",
+        "§ 34 až § 38",
+        "§ 47 ods. 1",
+        "§ 47 ods. 2",
+        "§ 47 ods. 3",
+        "§ 48",
+        "§ 65 ods. 1 písm. h)"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26 ods. 1",
+        "§ 39",
+        "§ 61 písm. a)"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 60 ods. 1",
+        "§ 61 ods. 1",
+        "§ 61 ods. 4"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 53",
+        "§ 54 ods. 1",
+        "§ 54 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o verejných vodovodoch a verejných kanalizáciách",
+      "cislo": "442/2002 Z. z.",
+      "paragrafy": [
+        "§ 19 ods. 2",
+        "§ 27 ods. 4"
+      ]
+    },
+    {
+      "nazov": "Zákon o odpadoch",
+      "cislo": "79/2015 Z. z.",
+      "paragrafy": [
+        "§ 12",
+        "§ 14",
+        "§ 14 ods. 1 písm. e)",
+        "§ 77 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Zákon o prevencii a manažmente introdukcie a šírenia inváznych nepôvodných druhov",
+      "cislo": "150/2019 Z. z.",
+      "paragrafy": [
+        "§ 3 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o stavebných výrobkoch",
+      "cislo": "133/2013 Z. z.",
+      "paragrafy": [
+        "§ 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o elektronických komunikáciách",
+      "cislo": "452/2021 Z. z.",
+      "paragrafy": [
+        "§ 21 ods. 11",
+        "§ 23",
+        "§ 24",
+        "§ 108"
+      ]
+    },
+    {
+      "nazov": "Zákon o energetike",
+      "cislo": "251/2012 Z. z.",
+      "paragrafy": [
+        "§ 43",
+        "§ 79",
+        "§ 80"
+      ]
+    },
+    {
+      "nazov": "Trestný zákon",
+      "cislo": "300/2005 Z. z.",
+      "paragrafy": [
+        "§ 284",
+        "§ 285",
+        "§ 286",
+        "§ 288"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": [
+        "§ 4"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Jaslovské Bohunice získala povolenie na zhotovenie vodnej stavby „Predĺženie verejnej kanalizácie“, ktorá zahŕňa gravitačnú stoku DN 300 dĺžky 105,5 m, 3 revízne šachty a 4 kanalizačné odbočenia pre rodinné domy na Nám. Sv. Michala v k. ú. Bohunice (parc. č. 80/5, 80/1, 304). Stavba sa realizuje v zastavanom území obce a dokument uvádza len všeobecný 1. stupeň ochrany prírody (§ 12 zákona o ochrane prírody), prípadný výrub drevín v intraviláne vyžaduje súhlas obce.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

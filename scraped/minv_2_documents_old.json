@@ -3467,11 +3467,6 @@
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=42&odbor=10&sekcia=uradna-tabula&subor=582836"
               },
               {
-                "datum": "2026-12-15",
-                "nazov": "Oznámenie uskutočnenia výrubu č. OÚ-RS-OSZP-2026/019099, zverejnené od 15.12.2026 do 29.12.2026 (765,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=42&odbor=10&sekcia=uradna-tabula&subor=582358"
-              },
-              {
                 "datum": "2026-11-04",
                 "nazov": "Predĺženie lehoty dokončenia stavby Regionálna ČOV a kanalizácia v Hajnáčke – časť kanalizácia Hajnáčka (287,4 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=42&odbor=10&sekcia=uradna-tabula&subor=579345"
@@ -3669,6 +3664,16 @@
         "nazov": "Žarnovica",
         "url": "/?okresne-urady-klientske-centra&urad=51",
         "dokumenty_zivotne_prostredie": [
+          {
+            "kategoria": "Informácia pre verejnosť - Hala dielne a zázemie Doprapal v k.ú. Nová Baňa.",
+            "dokumenty": [
+              {
+                "datum": "2026-12-30",
+                "nazov": "Informácia pre verejnosť - Hala dielne a zázemie Doprapal v k.ú. Nová Baňa. (1,5 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=51&odbor=10&sekcia=uradna-tabula&subor=583013"
+              }
+            ]
+          },
           {
             "kategoria": "ou-zc-oszp-2026/ 001511 výrub v ochrannom pásme dráhy v k.ú Hronský Beňadik.",
             "dokumenty": [
@@ -4479,6 +4484,21 @@
         "nazov": "Bratislava",
         "url": "/?okresne-urady-klientske-centra&urad=1",
         "dokumenty_zivotne_prostredie": [
+          {
+            "kategoria": "Oznámenie odboru životné prostredie:30.12.2026",
+            "dokumenty": [
+              {
+                "datum": "2026-12-30",
+                "nazov": "Informácia pre verejnosť_Dátové Centrum Bojnická (132,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=1&odbor=10&sekcia=uradna-tabula&subor=583012"
+              },
+              {
+                "datum": "2026-12-30",
+                "nazov": "Oboznámenie s podkladmi rozhodnutia v zmysle § 33 ods. 2 správneho poriadku (184,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=1&odbor=10&sekcia=uradna-tabula&subor=582998"
+              }
+            ]
+          },
           {
             "kategoria": "Oznámenie odboru životné prostredie:28.12.2026",
             "dokumenty": [
@@ -11326,6 +11346,11 @@
             "kategoria": "Verejné vyhlášky",
             "dokumenty": [
               {
+                "datum": "2026-12-30",
+                "nazov": "IBV Rožňava - prístupová komunikácia a inžinierske siete (373,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=68&odbor=10&sekcia=uradna-tabula&subor=582992"
+              },
+              {
                 "datum": "2026-12-01",
                 "nazov": "Gočovo – stavebné úpravy zásobného potrubia a rozvodnej siete (344,6 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=68&odbor=10&sekcia=uradna-tabula&subor=581444"
@@ -12176,6 +12201,11 @@
           {
             "kategoria": "Úradné oznámenia",
             "dokumenty": [
+              {
+                "datum": "2026-12-30",
+                "nazov": "Oboznámenie s podkladmi rozhodnutia vodovod Egreš (177,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=70&odbor=10&sekcia=uradna-tabula&subor=583011"
+              },
               {
                 "datum": "2026-12-18",
                 "nazov": "V.stavba – rozvod vody v obci Egreš - Oboznámenie účastníkov konania s podkladmi pre rozhodnutie (177,4 kB)",
@@ -13794,24 +13824,14 @@
             "kategoria": "Vodoprávne konania",
             "dokumenty": [
               {
+                "datum": "2026-12-30",
+                "nazov": "Rozhodnutie - predĺženie platnosti stavebného povolenia na uskutočnenie vodnej stavby \"Zlaté Moravce-Šafranická ulica-vodovod a kanalizácia\" (334,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=27&odbor=10&sekcia=uradna-tabula&subor=583004"
+              },
+              {
                 "datum": "2026-12-28",
                 "nazov": "Oznámenie o začatí stavebného konania na vodné stavby: „SO 02 Rozšírenie verejného vodovodu a vodovodné prípojky“ a „SO 03 Vonkajšia kanalizácia“, ktoré budú uskutočnené v rámci stavby „IBV – Súbor 7 rodinných domov + technická vybavenosť“ (188,3 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=27&odbor=10&sekcia=uradna-tabula&subor=582902"
-              },
-              {
-                "datum": "2026-12-03",
-                "nazov": "Oznámenie o začatí konania vo veci predĺženia platnosti stavebného povolenia na vodnú stavbu „Prílepy - kanalizácia“ – verejná vyhláška (183,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=27&odbor=10&sekcia=uradna-tabula&subor=581655"
-              },
-              {
-                "datum": "2026-11-19",
-                "nazov": "Oznámenie o začatí konania vo veci predĺženia platnosti stavebného povolenia na vodnú stavbu „Zlaté Moravce – Šafranická ulica – vodovod a kanalizácia“ (180,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=27&odbor=10&sekcia=uradna-tabula&subor=580576"
-              },
-              {
-                "datum": "2026-11-09",
-                "nazov": "Rozhodnutie - stavebné povolenie na uskutočnenie vodnej stavby \"Rozšírenie verejného vodovodu a kanalizácie, Nevidzany\" (407,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=27&odbor=10&sekcia=uradna-tabula&subor=579710"
               }
             ]
           },
@@ -14188,6 +14208,11 @@
             "kategoria": "Zverejnené rozhodnutia",
             "dokumenty": [
               {
+                "datum": "2026-12-30",
+                "nazov": "\"BJ-Bardejovská Nová Ves, ul. M.Vileca a Potočná - rekonštrukcia vodovodu\" - začatie konania o stavebnom zámere (9,1 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=53&odbor=10&sekcia=uradna-tabula&subor=583014"
+              },
+              {
                 "datum": "2026-12-18",
                 "nazov": "R O Z H O D N U T I E o prerušení konania vo veci povolenia užívania vodnej stavby „Snakov-rekonštrukcia vodovodu“ (281,3 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=53&odbor=10&sekcia=uradna-tabula&subor=582564"
@@ -14216,11 +14241,6 @@
                 "datum": "2026-12-09",
                 "nazov": "Žiadosť o vydanie súhlasu na výrub dreviny v k.ú. Bardejov (118,2 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=53&odbor=10&sekcia=uradna-tabula&subor=581945"
-              },
-              {
-                "datum": "2026-12-09",
-                "nazov": "\"Snakov-vodný zdroj, verejný vodovod\"- povolenie vodnej stavby a určenie ochranných pásiem vodného zdroja (408,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=53&odbor=10&sekcia=uradna-tabula&subor=581944"
               },
               {
                 "datum": "2026-12-02",
@@ -16483,17 +16503,97 @@
         "url": "/?okresne-urady-klientske-centra&urad=57",
         "dokumenty_zivotne_prostredie": [
           {
+            "kategoria": "Informácia pre verejnosť",
+            "dokumenty": [
+              {
+                "datum": "2026-12-30",
+                "nazov": "OU-SL-OSZP-2026/013642- informácia pre verejnosť - zámer „IBV Šibeničná hora, 2. etapa“ (127,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=583000"
+              },
+              {
+                "datum": "2026-11-25",
+                "nazov": "OU-SL-OSZP-2026/012435 -  informácia pre verejnosť – Investície do ŽV (127,7 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=580976"
+              },
+              {
+                "datum": "2026-10-19",
+                "nazov": "Rozsah hodnotenia strategického dokumentu - územný plán obce Veľká Lesná (2,0 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=578226"
+              },
+              {
+                "datum": "2026-10-19",
+                "nazov": "OU-SL-OSZP-2026/009882/Hk - informácia pre verejnosť podľa § 8 ods. 6 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie o rozsahu hodnotenia strategického dokumentu „Územný plán obce Veľká Lesná“ (123,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=578180"
+              },
+              {
+                "datum": "2026-09-15",
+                "nazov": "OU-SL-OSZP-2026/008417-022 – záväzné stanovisko zo zisťovacieho konania k navrhovanej činnosti „Obchodné centrum Stará Ľubovňa“ (538,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=575437"
+              },
+              {
+                "datum": "2026-09-11",
+                "nazov": "OU-SL-OSZP-2026/0009882 – informácia pre verejnosť podľa § 6 zákona č 24/2006 Z.z. o posudzovaní vplyvov na životné prostredie pre „Územný plán  obce Veľká Lesná“  (99,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=575290"
+              },
+              {
+                "datum": "2026-09-04",
+                "nazov": "OU-SL-OSZP-2026/009699  - informácia pre verejnosť podľa § 6 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie pre zámer „Územný plán obce Plavnica - Zmeny a doplnky č. 2“ (129,1 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=574797"
+              },
+              {
+                "datum": "2026-08-03",
+                "nazov": "OU-SL-OSZP-2026008417 - informácia pre verejnosť podľa § 24 ods. 1 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie pre zámer \"Obchodné centrum Stará Ľubovňa\" (128,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=572868"
+              },
+              {
+                "datum": "2026-02-20",
+                "nazov": "OU-SL-OSZP-2026/001365-029 - územný plán obce Chmeľnica“ - rozsah hodnotenia strategického dokumentu určený podľa § 8 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie (722,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=562142"
+              },
+              {
+                "datum": "2026-02-20",
+                "nazov": "OU-SL-OSZP-2026/001365-029 - Informácia pre verejnosť o rozsahu hodnotenia strategického dokumentu „Územný plán obce Chmeľnica“. (111,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=562143"
+              },
+              {
+                "datum": "2025-12-08",
+                "nazov": "OU-SL-OSZP-2025/012499-022 - rozsah hodnotenia určený podľa § 8 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov pre strategický dokument „Územný plán obce Údol“ (206,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=557587"
+              },
+              {
+                "datum": "2025-11-03",
+                "nazov": "Informácia pre verejnosť- Oznámenie o strategickom dokumente - \"Územný plán obce Ľubotín - Zmeny a doplnky č.01\" (123,7 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=555194"
+              },
+              {
+                "datum": "2025-11-03",
+                "nazov": "Informácia pre verejnosť - Oznámenie o strategickom dokumente \"Územný plán obce Údol\" (117,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=555131"
+              },
+              {
+                "datum": "2022-04-11",
+                "nazov": "Environmentálny fond - zoznam činností, na ktoré možno predložiť žiadosť o podporu v roku 2022 a predpokladaný termín ich zverejnenia (471,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=440459"
+              },
+              {
+                "datum": "2021-12-10",
+                "nazov": "Informácia o vypracovanom návrhu dokumentu \"Regionálny územný systém ekologickej stability okresu Stará Ľubovňa\", časť 2 (49,9 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=429854"
+              },
+              {
+                "datum": "2021-12-10",
+                "nazov": "Informácia o vypracovanom návrhu dokumentu \"Regionálny územný systém ekologickej stability okresu Stará Ľubovňa\", časť 1 (37,2 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=429853"
+              }
+            ]
+          },
+          {
             "kategoria": "Začaté správne konania",
             "dokumenty": [
               {
                 "datum": "2026-12-22",
                 "nazov": "OU-SL-OSZP-2026/013699 - upovedomenie o začatom správnom konaní vo veci žiadosti o vydanie súhlasu na výrub drevín podľa § 47 ods. 3 zákona č. 543/2002 Z.z., žiadateľom je MO SRZ Stará Ľubovňa (150,2 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=582847"
-              },
-              {
-                "datum": "2026-12-15",
-                "nazov": "OU-SL-OSZP-2026/013332 - upovedomenie o začatom správnom konaní vo veci žiadosti o vydanie súhlasu na výrub drevín podľa § 47 ods. 3 zákona č. 543/2002 Z.z., žiadateľom je obec Hniezdne (166,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=582352"
               },
               {
                 "datum": "2026-12-03",
@@ -16899,86 +16999,6 @@
                 "datum": "2024-12-10",
                 "nazov": "OU-SL-OSZP-2024/000437-015 - oznámenie o pokračovaní vo vodoprávnom konaní za účelom vydania povolenia na osobitné užívanie vôd a dodatočného povolenia na stavbu „IBV – Šibeničná hora SO 105 Dažďová kanalizácia“ – verejnou vyhláškou (197,5 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=529754"
-              }
-            ]
-          },
-          {
-            "kategoria": "Informácia pre verejnosť",
-            "dokumenty": [
-              {
-                "datum": "2026-11-25",
-                "nazov": "OU-SL-OSZP-2026/012435 -  informácia pre verejnosť – Investície do ŽV (127,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=580976"
-              },
-              {
-                "datum": "2026-10-19",
-                "nazov": "Rozsah hodnotenia strategického dokumentu - územný plán obce Veľká Lesná (2,0 MB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=578226"
-              },
-              {
-                "datum": "2026-10-19",
-                "nazov": "OU-SL-OSZP-2026/009882/Hk - informácia pre verejnosť podľa § 8 ods. 6 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie o rozsahu hodnotenia strategického dokumentu „Územný plán obce Veľká Lesná“ (123,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=578180"
-              },
-              {
-                "datum": "2026-09-15",
-                "nazov": "OU-SL-OSZP-2026/008417-022 – záväzné stanovisko zo zisťovacieho konania k navrhovanej činnosti „Obchodné centrum Stará Ľubovňa“ (538,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=575437"
-              },
-              {
-                "datum": "2026-09-11",
-                "nazov": "OU-SL-OSZP-2026/0009882 – informácia pre verejnosť podľa § 6 zákona č 24/2006 Z.z. o posudzovaní vplyvov na životné prostredie pre „Územný plán  obce Veľká Lesná“  (99,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=575290"
-              },
-              {
-                "datum": "2026-09-04",
-                "nazov": "OU-SL-OSZP-2026/009699  - informácia pre verejnosť podľa § 6 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie pre zámer „Územný plán obce Plavnica - Zmeny a doplnky č. 2“ (129,1 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=574797"
-              },
-              {
-                "datum": "2026-08-03",
-                "nazov": "OU-SL-OSZP-2026008417 - informácia pre verejnosť podľa § 24 ods. 1 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie pre zámer \"Obchodné centrum Stará Ľubovňa\" (128,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=572868"
-              },
-              {
-                "datum": "2026-02-20",
-                "nazov": "OU-SL-OSZP-2026/001365-029 - územný plán obce Chmeľnica“ - rozsah hodnotenia strategického dokumentu určený podľa § 8 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie (722,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=562142"
-              },
-              {
-                "datum": "2026-02-20",
-                "nazov": "OU-SL-OSZP-2026/001365-029 - Informácia pre verejnosť o rozsahu hodnotenia strategického dokumentu „Územný plán obce Chmeľnica“. (111,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=562143"
-              },
-              {
-                "datum": "2025-12-08",
-                "nazov": "OU-SL-OSZP-2025/012499-022 - rozsah hodnotenia určený podľa § 8 zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov pre strategický dokument „Územný plán obce Údol“ (206,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=557587"
-              },
-              {
-                "datum": "2025-11-03",
-                "nazov": "Informácia pre verejnosť- Oznámenie o strategickom dokumente - \"Územný plán obce Ľubotín - Zmeny a doplnky č.01\" (123,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=555194"
-              },
-              {
-                "datum": "2025-11-03",
-                "nazov": "Informácia pre verejnosť - Oznámenie o strategickom dokumente \"Územný plán obce Údol\" (117,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=555131"
-              },
-              {
-                "datum": "2022-04-11",
-                "nazov": "Environmentálny fond - zoznam činností, na ktoré možno predložiť žiadosť o podporu v roku 2022 a predpokladaný termín ich zverejnenia (471,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=440459"
-              },
-              {
-                "datum": "2021-12-10",
-                "nazov": "Informácia o vypracovanom návrhu dokumentu \"Regionálny územný systém ekologickej stability okresu Stará Ľubovňa\", časť 2 (49,9 MB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=429854"
-              },
-              {
-                "datum": "2021-12-10",
-                "nazov": "Informácia o vypracovanom návrhu dokumentu \"Regionálny územný systém ekologickej stability okresu Stará Ľubovňa\", časť 1 (37,2 MB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57&odbor=10&sekcia=uradna-tabula&subor=429853"
               }
             ]
           }
@@ -22221,6 +22241,16 @@
             "kategoria": "Oznamy, verejné vyhlášky",
             "dokumenty": [
               {
+                "datum": "2026-12-30",
+                "nazov": "061676 oznámenie o výrube podľa osobitných predpisov Davies s.r.o. Západoslovenská distribučná a.s. (35,9 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=583003"
+              },
+              {
+                "datum": "2026-12-30",
+                "nazov": "061678 oznámenie o výrube podľa § 47 ods. 7 SVP, š.p. k. ú. Melčice (2,4 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=582995"
+              },
+              {
                 "datum": "2026-12-28",
                 "nazov": "2026060699 Oznámenie o výrube podľa osobitných predpisov, Davies s. r. o., k. ú. Veľká Hradná (1,4 MB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=582931"
@@ -26718,433 +26748,13 @@
         "url": "/?okresne-urady-klientske-centra&urad=5",
         "dokumenty_zivotne_prostredie": [
           {
-            "kategoria": "Informácia o začatých správnych konaniach v zmysle § 82 ods. 7 zákona č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov, v ktorých môžu byť dotknuté záujmy ochrany prírody a krajiny chránené týmto zákonom",
-            "dokumenty": [
-              {
-                "datum": "2026-12-29",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026 134504-002 (144,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=582969"
-              },
-              {
-                "datum": "2026-12-22",
-                "nazov": "Upovedomenie o začatí správneho konania - vydanie súhlasu na umiestnenie výsadby drevín na pozemku parc. č. 1865/2 v kat území Dobrá Voda  (124,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=582766"
-              },
-              {
-                "datum": "2026-12-15",
-                "nazov": "Upovednomenie o začatí správneho konania OU-TT-OSZP1-2026/132371-002 (124,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=582276"
-              },
-              {
-                "datum": "2026-11-13",
-                "nazov": "Upovedomenie o začatí správneho konania-OU-TT-OSZP1-2026-123719-002 (135,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=580170"
-              },
-              {
-                "datum": "2026-11-03",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026/120516-002 (122,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=579265"
-              },
-              {
-                "datum": "2026-10-30",
-                "nazov": "Upovedomenie o začatí správneho konania-OU-TT-OSZP1-2026-119700-002 (125,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=579115"
-              },
-              {
-                "datum": "2026-10-30",
-                "nazov": "Upovedomenie o začatí správneho konania-OU-TT-OSZP1-2026-119682-002 (127,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=579111"
-              },
-              {
-                "datum": "2026-10-30",
-                "nazov": "Upovedomenie o začatí správneho konania-OU-TT-OSZP1-2026-119678-002 (124,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=579110"
-              },
-              {
-                "datum": "2026-09-08",
-                "nazov": "Upovednomenie o začatí správneho konania OU-TT-OSZP1-2026/105084 -002 (136,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=574923"
-              },
-              {
-                "datum": "2026-08-07",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP1-2026/095988-002 (128,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=573071"
-              },
-              {
-                "datum": "2026-08-07",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026/096828-002 (128,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=573070"
-              },
-              {
-                "datum": "2026-08-05",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026/095961-02 (125,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=572952"
-              },
-              {
-                "datum": "2026-08-05",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026/095620-002 (123,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=572929"
-              },
-              {
-                "datum": "2026-08-03",
-                "nazov": "Upovedomenie o začatí správneho konania-OU-TT-OSZP1-2026-095444 (125,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=572848"
-              },
-              {
-                "datum": "2026-07-20",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP1-2026-093228-002 (125,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=572200"
-              },
-              {
-                "datum": "2026-06-25",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026_087143-002.pdf (121,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=570882"
-              },
-              {
-                "datum": "2026-06-23",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026/087173-002 (126,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=570678"
-              },
-              {
-                "datum": "2026-06-19",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP1-2026/086419-002 (122,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=570555"
-              },
-              {
-                "datum": "2026-06-12",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026_084796-002 (124,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=570138"
-              },
-              {
-                "datum": "2026-06-04",
-                "nazov": "Upovedomenie o začatí konania-OU-TT-OSZP1-2026-082071 (125,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=569433"
-              },
-              {
-                "datum": "2026-06-02",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP1-2026/081680-002 (128,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=569321"
-              },
-              {
-                "datum": "2026-05-14",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026-077425-002 (124,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=567957"
-              },
-              {
-                "datum": "2026-04-27",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026/074073-002 (122,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=565688"
-              },
-              {
-                "datum": "2025-11-11",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2025/082973-001 (123,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=555725"
-              },
-              {
-                "datum": "2025-09-16",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2025/066109-002 (430,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=551059"
-              },
-              {
-                "datum": "2025-09-05",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2025/064489 (372,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=550358"
-              },
-              {
-                "datum": "2025-08-27",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2025/061668-002 (123,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=549659"
-              },
-              {
-                "datum": "2025-06-25",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2025_047020-002 (431,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=545248"
-              },
-              {
-                "datum": "2025-06-06",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP-2025/042424-001 (445,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=543612"
-              },
-              {
-                "datum": "2025-05-29",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP-2025/039744-001  (448,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=542890"
-              },
-              {
-                "datum": "2025-03-17",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2025/024120-002 (446,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=536255"
-              },
-              {
-                "datum": "2025-02-12",
-                "nazov": "Oznámenie o začatí konania OU-TT-OSZP2-2025/004605 (174,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=533729"
-              },
-              {
-                "datum": "2024-12-02",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2024/085110-03 (441,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=529199"
-              },
-              {
-                "datum": "2024-10-21",
-                "nazov": "Upovedomenie o začatí konania č. OU-TT-OSZP3-2024/072990 (135,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=525555"
-              },
-              {
-                "datum": "2024-10-16",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2024/072604-02 (443,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=524940"
-              },
-              {
-                "datum": "2024-07-02",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2024/043156 (442,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=516670"
-              },
-              {
-                "datum": "2024-06-03",
-                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2024/036404 -002 (414,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=514570"
-              },
-              {
-                "datum": "2024-04-23",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2024/26123 -002 (618,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=510995"
-              },
-              {
-                "datum": "2024-04-09",
-                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2024/023424 -002 (151,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=510048"
-              },
-              {
-                "datum": "2024-02-29",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2024/016633 (132,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=506663"
-              },
-              {
-                "datum": "2023-11-22",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2023/075797 (446,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=498032"
-              },
-              {
-                "datum": "2023-08-15",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP1-2023/050652 (166,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=488937"
-              },
-              {
-                "datum": "2023-07-21",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2023/044437 (446,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=486831"
-              },
-              {
-                "datum": "2023-06-15",
-                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2023/036959-002 (442,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=482918"
-              },
-              {
-                "datum": "2023-06-12",
-                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2023/036734-002 (441,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=482536"
-              },
-              {
-                "datum": "2023-05-31",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2023/034430 (168,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=481038"
-              },
-              {
-                "datum": "2023-05-09",
-                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2023/028629-002 (441,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=478766"
-              },
-              {
-                "datum": "2023-05-05",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2023/028076 -  výrub (446,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=478524"
-              },
-              {
-                "datum": "2023-04-12",
-                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2023/023596 (167,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=476185"
-              },
-              {
-                "datum": "2023-03-22",
-                "nazov": "Verejná vyhláška SKYLIT, s.r.o. - Povolenie na uskutočnenie vodnej stavby a povolenie na osobitné užívanie vôd (377,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=474301"
-              },
-              {
-                "datum": "2023-03-13",
-                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2023/016793 (237,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=473217"
-              },
-              {
-                "datum": "2022-11-14",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2022/049406 (242,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=461885"
-              },
-              {
-                "datum": "2022-09-13",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2022/037320 (242,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=455636"
-              },
-              {
-                "datum": "2022-07-22",
-                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP3-2022/029264 (238,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=450950"
-              },
-              {
-                "datum": "2022-03-14",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2022/009163 (167,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=437788"
-              },
-              {
-                "datum": "2022-03-08",
-                "nazov": "Upovedomenie o začatí správneho konania č. OU-TT-OSZP3-2022/011343 (168,1 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=437266"
-              },
-              {
-                "datum": "2022-02-15",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2022/008841 (171,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=435086"
-              },
-              {
-                "datum": "2022-02-14",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2022/008301 (171,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=434979"
-              },
-              {
-                "datum": "2022-02-14",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2022/008371 (172,1 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=434978"
-              },
-              {
-                "datum": "2022-01-04",
-                "nazov": "Upovedomenie o začatí správneho konania č. OU-TT-OSZP3-2022/003463                      (167,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=431337"
-              },
-              {
-                "datum": "2021-09-03",
-                "nazov": "Informácia pre verejnosť -  ENVIRAL (210,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=417573"
-              },
-              {
-                "datum": "2021-09-03",
-                "nazov": "Stanovisko VÚVH Enviral studňa HGL3 (3,6 MB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=417574"
-              },
-              {
-                "datum": "2021-09-03",
-                "nazov": "Technická správa ENVIRAL (205,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=417576"
-              },
-              {
-                "datum": "2021-06-21",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2021/018710                                          (243,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=410524"
-              },
-              {
-                "datum": "2021-03-23",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2021/009863 (172,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=401433"
-              },
-              {
-                "datum": "2021-02-26",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2021/07701 (236,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=399361"
-              },
-              {
-                "datum": "2021-02-23",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2021/007528 (239,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=399116"
-              },
-              {
-                "datum": "2021-02-11",
-                "nazov": "Oznámenie o začatí konania  OU-TT-OSZP3-2021/006571 (233,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=398078"
-              },
-              {
-                "datum": "2020-12-15",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/043941 (235,1 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=393951"
-              },
-              {
-                "datum": "2020-12-10",
-                "nazov": "Príloha k OU-TT-OSZP3-2020/043310 (390,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=393435"
-              },
-              {
-                "datum": "2020-12-10",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2020/043311 (168,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=393429"
-              },
-              {
-                "datum": "2020-12-10",
-                "nazov": "Oznámenie o výrube OU-TT-OSZP3-2020/043310 (164,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=393432"
-              },
-              {
-                "datum": "2020-12-07",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/043065 (244,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=393072"
-              },
-              {
-                "datum": "2020-12-07",
-                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2020/042817 (166,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=393022"
-              },
-              {
-                "datum": "2020-12-01",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/042387 (171,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=392461"
-              },
-              {
-                "datum": "2020-11-30",
-                "nazov": "Príloha 2 k OU-TT-OSZP3-2020/042125 (229,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=392372"
-              },
-              {
-                "datum": "2020-11-30",
-                "nazov": "Príloha 1 k OU-TT-OSZP3-2020/042125 (284,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=392371"
-              },
-              {
-                "datum": "2020-11-30",
-                "nazov": "Zverejnenie oznámenia o výrube OU-TT-OSZP3-2020/042125 (233,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=392369"
-              },
-              {
-                "datum": "2020-11-27",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/042174 (238,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=392298"
-              },
-              {
-                "datum": "2020-11-25",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/041615 (233,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=391894"
-              },
-              {
-                "datum": "2020-11-25",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/041747 (235,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=391893"
-              },
-              {
-                "datum": "2020-11-24",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/041617 (236,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=391767"
-              },
-              {
-                "datum": "2020-11-13",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/040961                  (235,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=391030"
-              },
-              {
-                "datum": "2020-11-12",
-                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/040734                                               (236,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=390966"
-              }
-            ]
-          },
-          {
             "kategoria": "Verejné vyhlášky",
             "dokumenty": [
+              {
+                "datum": "2026-12-30",
+                "nazov": "Verejná vyhláška - Predĺženie verejnej kanalizácie J. Bohunice (396,1 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=583008"
+              },
               {
                 "datum": "2026-12-22",
                 "nazov": "Verejná vyhláška OU-TT-OSZP2-2026/119195-002 (1,0 MB)",
@@ -28039,6 +27649,431 @@
                 "datum": "2020-10-01",
                 "nazov": "TT Trans (168,9 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=385116"
+              }
+            ]
+          },
+          {
+            "kategoria": "Informácia o začatých správnych konaniach v zmysle § 82 ods. 7 zákona č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov, v ktorých môžu byť dotknuté záujmy ochrany prírody a krajiny chránené týmto zákonom",
+            "dokumenty": [
+              {
+                "datum": "2026-12-29",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026 134504-002 (144,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=582969"
+              },
+              {
+                "datum": "2026-12-22",
+                "nazov": "Upovedomenie o začatí správneho konania - vydanie súhlasu na umiestnenie výsadby drevín na pozemku parc. č. 1865/2 v kat území Dobrá Voda  (124,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=582766"
+              },
+              {
+                "datum": "2026-12-15",
+                "nazov": "Upovednomenie o začatí správneho konania OU-TT-OSZP1-2026/132371-002 (124,7 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=582276"
+              },
+              {
+                "datum": "2026-11-13",
+                "nazov": "Upovedomenie o začatí správneho konania-OU-TT-OSZP1-2026-123719-002 (135,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=580170"
+              },
+              {
+                "datum": "2026-11-03",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026/120516-002 (122,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=579265"
+              },
+              {
+                "datum": "2026-10-30",
+                "nazov": "Upovedomenie o začatí správneho konania-OU-TT-OSZP1-2026-119700-002 (125,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=579115"
+              },
+              {
+                "datum": "2026-10-30",
+                "nazov": "Upovedomenie o začatí správneho konania-OU-TT-OSZP1-2026-119682-002 (127,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=579111"
+              },
+              {
+                "datum": "2026-10-30",
+                "nazov": "Upovedomenie o začatí správneho konania-OU-TT-OSZP1-2026-119678-002 (124,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=579110"
+              },
+              {
+                "datum": "2026-09-08",
+                "nazov": "Upovednomenie o začatí správneho konania OU-TT-OSZP1-2026/105084 -002 (136,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=574923"
+              },
+              {
+                "datum": "2026-08-07",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP1-2026/095988-002 (128,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=573071"
+              },
+              {
+                "datum": "2026-08-07",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026/096828-002 (128,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=573070"
+              },
+              {
+                "datum": "2026-08-05",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026/095961-02 (125,7 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=572952"
+              },
+              {
+                "datum": "2026-08-05",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026/095620-002 (123,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=572929"
+              },
+              {
+                "datum": "2026-08-03",
+                "nazov": "Upovedomenie o začatí správneho konania-OU-TT-OSZP1-2026-095444 (125,7 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=572848"
+              },
+              {
+                "datum": "2026-07-20",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP1-2026-093228-002 (125,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=572200"
+              },
+              {
+                "datum": "2026-06-25",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026_087143-002.pdf (121,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=570882"
+              },
+              {
+                "datum": "2026-06-23",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026/087173-002 (126,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=570678"
+              },
+              {
+                "datum": "2026-06-19",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP1-2026/086419-002 (122,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=570555"
+              },
+              {
+                "datum": "2026-06-12",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026_084796-002 (124,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=570138"
+              },
+              {
+                "datum": "2026-06-04",
+                "nazov": "Upovedomenie o začatí konania-OU-TT-OSZP1-2026-082071 (125,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=569433"
+              },
+              {
+                "datum": "2026-06-02",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP1-2026/081680-002 (128,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=569321"
+              },
+              {
+                "datum": "2026-05-14",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026-077425-002 (124,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=567957"
+              },
+              {
+                "datum": "2026-04-27",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2026/074073-002 (122,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=565688"
+              },
+              {
+                "datum": "2025-11-11",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2025/082973-001 (123,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=555725"
+              },
+              {
+                "datum": "2025-09-16",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2025/066109-002 (430,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=551059"
+              },
+              {
+                "datum": "2025-09-05",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2025/064489 (372,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=550358"
+              },
+              {
+                "datum": "2025-08-27",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2025/061668-002 (123,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=549659"
+              },
+              {
+                "datum": "2025-06-25",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2025_047020-002 (431,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=545248"
+              },
+              {
+                "datum": "2025-06-06",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP-2025/042424-001 (445,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=543612"
+              },
+              {
+                "datum": "2025-05-29",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP-2025/039744-001  (448,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=542890"
+              },
+              {
+                "datum": "2025-03-17",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2025/024120-002 (446,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=536255"
+              },
+              {
+                "datum": "2025-02-12",
+                "nazov": "Oznámenie o začatí konania OU-TT-OSZP2-2025/004605 (174,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=533729"
+              },
+              {
+                "datum": "2024-12-02",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2024/085110-03 (441,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=529199"
+              },
+              {
+                "datum": "2024-10-21",
+                "nazov": "Upovedomenie o začatí konania č. OU-TT-OSZP3-2024/072990 (135,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=525555"
+              },
+              {
+                "datum": "2024-10-16",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2024/072604-02 (443,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=524940"
+              },
+              {
+                "datum": "2024-07-02",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2024/043156 (442,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=516670"
+              },
+              {
+                "datum": "2024-06-03",
+                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2024/036404 -002 (414,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=514570"
+              },
+              {
+                "datum": "2024-04-23",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP1-2024/26123 -002 (618,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=510995"
+              },
+              {
+                "datum": "2024-04-09",
+                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2024/023424 -002 (151,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=510048"
+              },
+              {
+                "datum": "2024-02-29",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2024/016633 (132,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=506663"
+              },
+              {
+                "datum": "2023-11-22",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2023/075797 (446,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=498032"
+              },
+              {
+                "datum": "2023-08-15",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP1-2023/050652 (166,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=488937"
+              },
+              {
+                "datum": "2023-07-21",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2023/044437 (446,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=486831"
+              },
+              {
+                "datum": "2023-06-15",
+                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2023/036959-002 (442,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=482918"
+              },
+              {
+                "datum": "2023-06-12",
+                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2023/036734-002 (441,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=482536"
+              },
+              {
+                "datum": "2023-05-31",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2023/034430 (168,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=481038"
+              },
+              {
+                "datum": "2023-05-09",
+                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2023/028629-002 (441,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=478766"
+              },
+              {
+                "datum": "2023-05-05",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2023/028076 -  výrub (446,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=478524"
+              },
+              {
+                "datum": "2023-04-12",
+                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2023/023596 (167,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=476185"
+              },
+              {
+                "datum": "2023-03-22",
+                "nazov": "Verejná vyhláška SKYLIT, s.r.o. - Povolenie na uskutočnenie vodnej stavby a povolenie na osobitné užívanie vôd (377,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=474301"
+              },
+              {
+                "datum": "2023-03-13",
+                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP1-2023/016793 (237,7 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=473217"
+              },
+              {
+                "datum": "2022-11-14",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2022/049406 (242,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=461885"
+              },
+              {
+                "datum": "2022-09-13",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2022/037320 (242,7 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=455636"
+              },
+              {
+                "datum": "2022-07-22",
+                "nazov": "Informácia o začatí správneho konania OU-TT-OSZP3-2022/029264 (238,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=450950"
+              },
+              {
+                "datum": "2022-03-14",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2022/009163 (167,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=437788"
+              },
+              {
+                "datum": "2022-03-08",
+                "nazov": "Upovedomenie o začatí správneho konania č. OU-TT-OSZP3-2022/011343 (168,1 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=437266"
+              },
+              {
+                "datum": "2022-02-15",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2022/008841 (171,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=435086"
+              },
+              {
+                "datum": "2022-02-14",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2022/008301 (171,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=434979"
+              },
+              {
+                "datum": "2022-02-14",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2022/008371 (172,1 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=434978"
+              },
+              {
+                "datum": "2022-01-04",
+                "nazov": "Upovedomenie o začatí správneho konania č. OU-TT-OSZP3-2022/003463                      (167,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=431337"
+              },
+              {
+                "datum": "2021-09-03",
+                "nazov": "Informácia pre verejnosť -  ENVIRAL (210,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=417573"
+              },
+              {
+                "datum": "2021-09-03",
+                "nazov": "Stanovisko VÚVH Enviral studňa HGL3 (3,6 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=417574"
+              },
+              {
+                "datum": "2021-09-03",
+                "nazov": "Technická správa ENVIRAL (205,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=417576"
+              },
+              {
+                "datum": "2021-06-21",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2021/018710                                          (243,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=410524"
+              },
+              {
+                "datum": "2021-03-23",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2021/009863 (172,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=401433"
+              },
+              {
+                "datum": "2021-02-26",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2021/07701 (236,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=399361"
+              },
+              {
+                "datum": "2021-02-23",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2021/007528 (239,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=399116"
+              },
+              {
+                "datum": "2021-02-11",
+                "nazov": "Oznámenie o začatí konania  OU-TT-OSZP3-2021/006571 (233,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=398078"
+              },
+              {
+                "datum": "2020-12-15",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/043941 (235,1 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=393951"
+              },
+              {
+                "datum": "2020-12-10",
+                "nazov": "Príloha k OU-TT-OSZP3-2020/043310 (390,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=393435"
+              },
+              {
+                "datum": "2020-12-10",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2020/043311 (168,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=393429"
+              },
+              {
+                "datum": "2020-12-10",
+                "nazov": "Oznámenie o výrube OU-TT-OSZP3-2020/043310 (164,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=393432"
+              },
+              {
+                "datum": "2020-12-07",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/043065 (244,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=393072"
+              },
+              {
+                "datum": "2020-12-07",
+                "nazov": "Upovedomenie o začatí konania OU-TT-OSZP3-2020/042817 (166,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=393022"
+              },
+              {
+                "datum": "2020-12-01",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/042387 (171,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=392461"
+              },
+              {
+                "datum": "2020-11-30",
+                "nazov": "Príloha 2 k OU-TT-OSZP3-2020/042125 (229,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=392372"
+              },
+              {
+                "datum": "2020-11-30",
+                "nazov": "Príloha 1 k OU-TT-OSZP3-2020/042125 (284,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=392371"
+              },
+              {
+                "datum": "2020-11-30",
+                "nazov": "Zverejnenie oznámenia o výrube OU-TT-OSZP3-2020/042125 (233,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=392369"
+              },
+              {
+                "datum": "2020-11-27",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/042174 (238,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=392298"
+              },
+              {
+                "datum": "2020-11-25",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/041615 (233,7 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=391894"
+              },
+              {
+                "datum": "2020-11-25",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/041747 (235,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=391893"
+              },
+              {
+                "datum": "2020-11-24",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/041617 (236,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=391767"
+              },
+              {
+                "datum": "2020-11-13",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/040961                  (235,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=391030"
+              },
+              {
+                "datum": "2020-11-12",
+                "nazov": "Upovedomenie o začatí správneho konania OU-TT-OSZP3-2020/040734                                               (236,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5&odbor=10&sekcia=uradna-tabula&subor=390966"
               }
             ]
           },
@@ -29086,22 +29121,22 @@
             ]
           },
           {
-            "kategoria": "Rozhodnutie o predĺžení stavebného povolenia na stavbu: „SKV Bytča - Hliník, ul. ČSM – rekonštrukcia vodovodu“",
-            "dokumenty": [
-              {
-                "datum": "2025-12-04",
-                "nazov": "2025_001388_004 (324,1 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=35&odbor=10&sekcia=uradna-tabula&subor=557404"
-              }
-            ]
-          },
-          {
             "kategoria": "Rozhodnutie o predĺžení stavebného povolenia na stavbu: „SKV Bytča – ul. Rázusová a Červeňanského - rekonštrukcia vodovodu“",
             "dokumenty": [
               {
                 "datum": "2025-12-04",
                 "nazov": "2025_001389_004 (323,3 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=35&odbor=10&sekcia=uradna-tabula&subor=557405"
+              }
+            ]
+          },
+          {
+            "kategoria": "Rozhodnutie o predĺžení stavebného povolenia na stavbu: „SKV Bytča - Hliník, ul. ČSM – rekonštrukcia vodovodu“",
+            "dokumenty": [
+              {
+                "datum": "2025-12-04",
+                "nazov": "2025_001388_004 (324,1 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=35&odbor=10&sekcia=uradna-tabula&subor=557404"
               }
             ]
           },
@@ -30881,6 +30916,26 @@
         "url": "/?okresne-urady-klientske-centra&urad=32",
         "dokumenty_zivotne_prostredie": [
           {
+            "kategoria": "Zverejnenie – výrub drevín - začatie konania Číslo spisu: OU-MT-OSZP-2026/025370",
+            "dokumenty": [
+              {
+                "datum": "2026-12-23",
+                "nazov": "025370_2026 (218,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=32&odbor=10&sekcia=uradna-tabula&subor=582883"
+              }
+            ]
+          },
+          {
+            "kategoria": "Zverejnenie – výrub drevín - začatie konania Číslo spisu: OU-MT-OSZP-2026/025390",
+            "dokumenty": [
+              {
+                "datum": "2026-12-23",
+                "nazov": "025390_2026 (218,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=32&odbor=10&sekcia=uradna-tabula&subor=582886"
+              }
+            ]
+          },
+          {
             "kategoria": "Zverejnenie – výrub drevín - začatie konania Číslo spisu: OU-MT-OSZP-2026/025081",
             "dokumenty": [
               {
@@ -30917,26 +30972,6 @@
                 "datum": "2026-12-23",
                 "nazov": "025377_2026 (218,1 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=32&odbor=10&sekcia=uradna-tabula&subor=582884"
-              }
-            ]
-          },
-          {
-            "kategoria": "Zverejnenie – výrub drevín - začatie konania Číslo spisu: OU-MT-OSZP-2026/025370",
-            "dokumenty": [
-              {
-                "datum": "2026-12-23",
-                "nazov": "025370_2026 (218,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=32&odbor=10&sekcia=uradna-tabula&subor=582883"
-              }
-            ]
-          },
-          {
-            "kategoria": "Zverejnenie – výrub drevín - začatie konania Číslo spisu: OU-MT-OSZP-2026/025390",
-            "dokumenty": [
-              {
-                "datum": "2026-12-23",
-                "nazov": "025390_2026 (218,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=32&odbor=10&sekcia=uradna-tabula&subor=582886"
               }
             ]
           },
@@ -31088,6 +31123,26 @@
         "url": "/?okresne-urady-klientske-centra&urad=33",
         "dokumenty_zivotne_prostredie": [
           {
+            "kategoria": "Vodné hospodársvo",
+            "dokumenty": [
+              {
+                "datum": "2026-12-30",
+                "nazov": "OU-NO-OSZP-2026-029894-002 (182,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=33&odbor=10&sekcia=uradna-tabula&subor=583006"
+              },
+              {
+                "datum": "2026-12-16",
+                "nazov": "OU-NO-OSZP-2026-026695-002 (2,0 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=33&odbor=10&sekcia=uradna-tabula&subor=582379"
+              },
+              {
+                "datum": "2026-12-02",
+                "nazov": "OU-NO-OSZP-2026-016108-010 (279,7 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=33&odbor=10&sekcia=uradna-tabula&subor=581474"
+              }
+            ]
+          },
+          {
             "kategoria": "Ochrana prírody",
             "dokumenty": [
               {
@@ -31124,21 +31179,6 @@
                 "datum": "2026-11-30",
                 "nazov": "OU-NO-OSZP-2026-027556 (125,3 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=33&odbor=10&sekcia=uradna-tabula&subor=581241"
-              }
-            ]
-          },
-          {
-            "kategoria": "Vodné hospodársvo",
-            "dokumenty": [
-              {
-                "datum": "2026-12-16",
-                "nazov": "OU-NO-OSZP-2026-026695-002 (2,0 MB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=33&odbor=10&sekcia=uradna-tabula&subor=582379"
-              },
-              {
-                "datum": "2026-12-02",
-                "nazov": "OU-NO-OSZP-2026-016108-010 (279,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=33&odbor=10&sekcia=uradna-tabula&subor=581474"
               }
             ]
           }
@@ -32411,22 +32451,22 @@
             ]
           },
           {
-            "kategoria": "Oznámenie o vykonaní štátneho vodoochranného dozoru – vybudovanie jazera, k. ú. Belá",
-            "dokumenty": [
-              {
-                "datum": "2026-03-30",
-                "nazov": "2026-038202-003 (172,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=564275"
-              }
-            ]
-          },
-          {
             "kategoria": "Dream Life, s. r. o. – Novostavba DSS Dolný Hričov – vodné stavby – predĺženie termínu dokončenia stavby",
             "dokumenty": [
               {
                 "datum": "2026-03-30",
                 "nazov": "2026-041007-003 (173,9 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=564274"
+              }
+            ]
+          },
+          {
+            "kategoria": "Oznámenie o vykonaní štátneho vodoochranného dozoru – vybudovanie jazera, k. ú. Belá",
+            "dokumenty": [
+              {
+                "datum": "2026-03-30",
+                "nazov": "2026-038202-003 (172,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=564275"
               }
             ]
           },
@@ -33931,22 +33971,22 @@
             ]
           },
           {
-            "kategoria": "OU-ZA-OSZP3-2025/014213-006_Ros",
-            "dokumenty": [
-              {
-                "datum": "2025-02-25",
-                "nazov": "2025_014213_006_ros (2,5 MB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=534678"
-              }
-            ]
-          },
-          {
             "kategoria": "OU-ZA-OSZP3-2025/025856_Ros",
             "dokumenty": [
               {
                 "datum": "2025-02-25",
                 "nazov": "2025_025856_ros (477,7 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=534677"
+              }
+            ]
+          },
+          {
+            "kategoria": "OU-ZA-OSZP3-2025/014213-006_Ros",
+            "dokumenty": [
+              {
+                "datum": "2025-02-25",
+                "nazov": "2025_014213_006_ros (2,5 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=534678"
               }
             ]
           },

@@ -1,0 +1,240 @@
+Kraj: Žilinský kraj
+Okres: Námestovo
+
+OCR_accurracy: HIGH
+
+# OKRESNÝ ÚRAD NÁMESTOVO
+
+**ODBOR STAROSTLIVOSTI O ŽIVOTNÉ PROSTREDIE**
+Miestneho priemyslu 571, 029 01 Námestovo
+
+---
+
+Podľa rozdeľovníka
+
+| Váš list číslo/zo dňa | Naše číslo | Vybavuje/linka | Námestovo |
+|---|---|---|---|
+| | OU-NO-OSZP-2026/029894-002 | Ing. Kamila Hadárová/4707 | 30. 12. 2026 |
+
+**Vec**
+
+<u>Oznámenie o začatí konania o stavebnom zámere verejnou vyhláškou a o nenariadení ústneho pojednávania</u>
+
+Stavebník – Obec Bobrov, Námestie sv. Jakuba 173/3, 029 42 Bobrov, IČO: 00314404, podal dňa 30. 12. 2026 na Okresnom úrade Námestovo, odbore starostlivosti o životné prostredie žiadosť o vydanie rozhodnutia o stavebnom zámere vodnej stavby:
+„BOBROV – VYŠNÝ KONIEC II ROZŠÍRENIE KANALIZÁCIE“ a „BOBROV – VYŠNÝ KONIEC II ROZŠÍRENIE VODOVODU“.
+
+**Základné údaje o stavbe:**
+
+- ID stavby: Nebolo pridelené informačným systémom.
+- Stavebník: Obec Bobrov, Námestie sv. Jakuba 173/3, 029 42 Bobrov, IČO: 00314404.
+- Názov stavby: „BOBROV – VYŠNÝ KONIEC II ROZŠÍRENIE KANALIZÁCIE“ a „BOBROV – VYŠNÝ KONIEC II ROZŠÍRENIE VODOVODU“.
+- Miesto stavby: Bobrov
+- Identifikácia všetkých pozemkov stavby:
+  - Okres: Námestovo, Obec: Bobrov, Katastrálne územie: Bobrov.
+
+**Stavba „BOBROV – VYŠNÝ KONIEC II ROZŠÍRENIE KANALIZÁCIE“:**
+
+- Parcela registra „C“ KN č. 3168/43, druh pozemku: zastavaná plocha a nádvorie, vlastníci uvedení na LV č. 1905.
+- Parcela registra „E“ KN č. 4573/2, druh pozemku: vodná plocha, vlastníci uvedení na LV č. 2149.
+- Parcela registra „C“ KN č. 3101/4, druh pozemku: orná pôda, vlastníci uvedení na LV č. 2501.
+- Parcela registra „C“ KN č. 4451/1, druh pozemku: zastavaná plocha a nádvorie, vlastníci uvedení na LV č. 690.
+- Parcela registra „E“ KN č. 4451, druh pozemku: orná pôda, vlastníci uvedení na LV č. 8305.
+- Parcela registra „C“ KN č. 3101/28, druh pozemku: ostatná plocha, vlastníci uvedení na LV č. 2784.
+- Parcela registra „C“ KN č. 3101/27, druh pozemku: ostatná plocha, vlastníci uvedení na LV č. 2745.
+- Parcela registra „C“ KN č. 3160/159, druh pozemku: orná pôda, vlastníci uvedení na LV č. 2602.
+- Parcela registra „C“ KN č. 3160/39, druh pozemku: zastavaná plocha a nádvorie, vlastníci uvedení na LV č. 1633.
+- Parcela registra „C“ KN č. 3160/161, druh pozemku: orná pôda, vlastníci uvedení na LV č. 2257.
+- Parcela registra „C“ KN č. 3160/238, druh pozemku: orná pôda, vlastníci uvedení na LV č. 3415.
+
+**Stavba „BOBROV – VYŠNÝ KONIEC II ROZŠÍRENIE VODOVODU“:**
+
+- Parcela registra „E“ KN č. 4451, druh pozemku: orná pôda, vlastníci uvedení na LV č. 8305.
+- Parcela registra „C“ KN č. 3101/28, druh pozemku: ostatná plocha, vlastníci uvedení na LV č. 2784.
+- Parcela registra „C“ KN č. 3101/27, druh pozemku: ostatná plocha, vlastníci uvedení na LV č. 2745.
+- Parcela registra „C“ KN č. 3160/159, druh pozemku: orná pôda, vlastníci uvedení na LV č. 2602.
+- Parcela registra „C“ KN č. 3160/39, druh pozemku: zastavaná plocha a nádvorie, vlastníci uvedení na LV č. 1633.
+- Parcela registra „C“ KN č. 3160/238, druh pozemku: orná pôda, vlastníci uvedení na LV č. 3415.
+- Parcela registra „C“ KN č. 3160/169, druh pozemku: ostatná plocha, vlastníci uvedení na LV č. 2589.
+
+**Typ stavby:** inžinierska stavba.
+**Trvalá stavba alebo dočasná:** trvalá.
+**Súbor stavieb:** nie.
+**Členenie stavby podľa účelu:**
+**Identifikačný kód stavby:** 2313 – kanalizačné a stokové siete, 2312 – rozvody vody.
+
+Generálnym projektantom stavby je Ing. Tomáš Morawa, Ulica Dolinka 1469/17, 029 56 Zákamenné, autorizovaný stavebný inžinier – 6829*I1. Zodpovedným projektantom pre vodné stavby Ing. Miloslav Remiš, Brodno 10, 010 14, Žilina, autorizovaný stavebný inžinier 4289*I2.
+
+**Identifikačné údaje dokumentácie:** dátum vypracovania – 07/2025.
+
+**Účel stavby:** Účelom stavby je rozšírenie verejnej kanalizácie v obci Bobrov na zabezpečenie odvádzania splaškových odpadových vôd z nových a existujúcich rodinných domov.
+Ďalším účelom stavby je rozšírenie verejného vodovodu v obci Bobrov na zabezpečenie zásobovania nových a existujúcich rodinných domov pitnou vodou a zabezpečenie dodávky vody na hasenie požiarov.
+
+**Stručný popis posudzovanej stavby podľa projektu stavby:**
+
+**BOBROV – VYŠNÝ KONIEC II ROZŠÍRENIE KANALIZÁCIE:**
+
+**SO 01 – Splašková kanalizácia**
+
+Navrhovaná kanalizácia je riešená ako gravitačná, zaústená do existujúcej verejnej kanalizácie. Napojenie na existujúcu verejnú kanalizáciu sa prevedie vložením sútokovej navrhovanej šachty KŠ1.
+
+Dĺžka a materiál rozšírenia verejnej kanalizácie:
+
+- stoka A-1 – PVC DN300, 832,5 m
+- stoka A-1a – PVC DN300, 215,5 m
+- stoka A-1b – PVC DN300, 215,0 m
+- stoka A-1c – PVC DN300, 200,0 m
+
+**DĹŽKA SPOLU – 1463,0 m.**
+
+Počet nových kanalizačných prípojok a materiál: 75 ks - PVC D160(DN150), 375,0 m dĺžky cca 5 m (celkovo 375 m) ktoré budú ukončené na hraniciach pozemkov revíznou šachtou. Napojenie na rozšírenú verejnú kanalizáciu bude riešené cez odbočovací šikmí KUS DN 300/160. Miesto napojenia a osadenie odbočiek budú realizované počas výstavby za spolupráce občanov, investora a dodávateľa stavby. Na vstup, čistenie a revíziu kanalizácie navrhujeme kanalizačné šachty Š1-Š37 v miestach zmien smeru alebo sklonu stoky, v mieste sútoku stôk, resp. v priamych úsekoch do 50 m. Sú navrhnuté na kanalizačnom potrubí DN 300 mm.
+
+**BOBROV – VYŠNÝ KONIEC II ROZŠÍRENIE VODOVODU:**
+
+**SO 02 – Vodovod**
+
+Napojenie na existujúci vodovod: PE DN110 mm a zokruhovanie s vodovodom PE DN 80mm, ktorý je vo vlastníctve a správe Oravskej vodárenskej spoločnosti, a.s.
+
+Dĺžka a materiál rozšírenia verejného vodovodu:
+
+- vetva V1 – HDPE D110x6,6(DN100), 540,0 m
+- vetva V1a – HDPE 110x6,6(DN100), 219,0 m
+- vetva V1b – HDPE D90x5,4(DN80), 48,5 m
+- vetva V2 – HDPE D110x6,6(DN100), 213,0 m
+
+**DĹŽKA SPOLU – 1020,5 m.**
+
+Počet nových vodovodných prípojok a materiál: 75ks - HDPE D32x3,0 (DN25) SDR11, PN16 dĺžky cca 5 m (celkovo 375 m).
+
+**Zabezpečenie vody na hasenie požiarov:**
+
+Vetva „V1“ sa napája na existujúci verejný vodovod a na navrhovanom vodovode sú navrhnuté nadzemné požiarne hydranty, ktoré pokrývajú stred a koniec navrhovanej vetvy. Začiatok vetvy pokrýva vetva “V2“ a existujúci nadzemný požiarny hydrant na existujúcej Vetve B. Na navrhovanom vodovode “V1“ v 0,2445 km bude osadený pomocou T-kusa nadzemný požiarny hydrant DN80 - 2xB. Na navrhovanom vodovode “V1“ v 0,4475 km bude osadený pomocou T-kusa nadzemný požiarny hydrant DN80 - 2xB. Vetva “V1a“ sa napája na navrhovaný vodovod vetva “V1“, na ktorej je navrhnutý nadzemný požiarny hydrant. Pokryje celú navrhovanú vetvu “V1a“ aj časť vetvy “V1“.
+
+Na navrhovanom vodovode v 0,1250 km bude osadený pomocou T-kusa nadzemný požiarny hydrant DN80 - 2xB.
+
+Vetva “V2“ sa napája na existujúci verejný vodovod a na navrhovanom vodovode je navrhnutý nadzemný požiarny hydrant. Pokryje celú navrhovanú vetvu “V2“ aj začiatok navrhovanej časti “V1“.
+
+Na navrhovanom vodovode v 0,0828 km bude osadený pomocou T-kusa nadzemný požiarny hydrant DN80 - 2xB.
+
+Uvedeným dňom podania žiadosti bolo začaté konanie o stavebnom zámere.
+
+Okresný úrad Námestovo, odbor starostlivosti o životné prostredie, ako orgán štátnej správy starostlivosti o životné prostredie podľa § 5 zákona č. 525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ako príslušný orgán štátnej vodnej správy podľa § 61 písm. a) a c) zákona č. 364/2004 Z. z. o vodách a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov (vodný zákon) v znení neskorších predpisov (ďalej len „vodný zákon“) a ako špeciálny stavebný úrad podľa § 16 ods. 1 zákona č. 25/2025 Z. z. Stavebný zákon a o zmene a doplnení niektorých zákonov (Stavebný zákon) (ďalej len „Stavebný zákon“), v súlade s § 18 ods. 3 zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) v znení neskorších predpisov
+
+**oznamuje**
+
+začatie konania o stavebnom zámere podľa 51 ods. 1 až 3 Stavebného zákona vo veci povolenia zhotovenia vodnej stavby podľa § 26 ods. 1 a 4 vodného zákona, ktoré je súčasne rozhodnutím o stavebnom zámere podľa § 60 Stavebného zákona, účastníkom konania verejnou vyhláškou podľa § 51 ods. 3 Stavebného zákona a dotknutým orgánom a dotknutým právnickým osobám do elektronických schránok.
+
+Keďže počet účastníkov konania je väčší ako 20, oznámenie o začatí konania sa účastníkom konania doručuje verejnou vyhláškou podľa § 51 ods. 3 Stavebného zákona.
+
+Vzhľadom na to, že špeciálnemu stavebnému úradu sú pomery staveniska dobre známe a žiadosť poskytuje dostatočný podklad na posúdenie navrhovanej stavby, pričom predmetom konania nie je súbor stavieb, špeciálny stavebný úrad v súlade s § 53 ods. 2 Stavebného zákona nenariaďuje ústne pojednávanie.
+
+Účastníci konania, dotknuté orgány a dotknuté právnické osoby môžu svoje návrhy, pripomienky a námietky uplatniť na tunajšom špeciálnom stavebnom úrade najneskôr do 7 pracovných dní odo dňa doručenia tohto oznámenia. Na neskôr podané návrhy, pripomienky a námietky sa neprihliadne v súlade s § 51 ods. 2 Stavebného zákona.
+
+Podľa § 52 ods. 3 Stavebného zákona je správny orgán povinný zaoberať sa všetkými návrhmi, pripomienkami a námietkami uplatnenými účastníkmi konania.
+
+Podľa § 52 ods. 4 Stavebného zákona návrhy, pripomienky a námietky účastníkov konania musia obsahovať údaj o tom, kto ich podáva, akého konania sa týkajú a v čom vidí účastník konania porušenie alebo nezákonné obmedzenie jeho práv a právom chránených záujmov.
+
+Podľa § 52 ods. 5 Stavebného zákona správny orgán neprihliadne na návrhy, pripomienky a námietky účastníkov konania, ktoré sledujú iný cieľ ako ochranu práv a právom chránených záujmov účastníka konania, najmä poškodiť iného, získať neoprávnený prospech, dosiahnuť prieťahy v konaní a obštrukcie alebo ktorých vyhovením by došlo k porušeniu všeobecne záväzných právnych predpisov, k rozporu so záväznou časťou územnoplánovacej dokumentácie alebo so záverečným stanoviskom orgánu posudzovania vplyvov stavby na životné prostredie.
+
+Podľa § 52 ods. 6 Stavebného zákona správny orgán neprihliadne ani na:
+
+a) opätovne uplatnené návrhy, pripomienky a námietky účastníkov konania a dotknutých orgánov, o ktorých už bolo právoplatne rozhodnuté v inom konaní, ktorého obsah je záväzný pre rozhodnutie; to neplatí, ak sa zásadne zmenili skutkové okolnosti alebo predmet rozhodovania,
+
+b) návrhy, pripomienky a námietky účastníkov konania, ktoré nemajú vplyv na ich práva a právom chránené záujmy alebo na plnenie zákonných alebo uložených povinností,
+
+c) návrhy, pripomienky a námietky účastníkov konania, ktoré sa priamo netýkajú predmetu rozhodovania,
+
+d) návrhy, pripomienky a námietky účastníkov konania podané po lehote,
+
+e) anonymné podania.
+
+Podľa § 52 ods. 7 Stavebného zákona, odvolací orgán v odvolacom konaní neprihliadne na návrhy, pripomienky a námietky účastníkov konania, ktoré účastníci konania neuplatnili k stavebnému zámeru alebo v prvostupňovom konaní v určenej lehote, hoci mali a mohli byť uplatnené; to neplatí, ak sa preukáže, že ide o opomenutého účastníka konania.
+
+Podľa § 33 ods. 2 zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) v znení neskorších predpisov (ďalej len „zákon o správnom konaní“) je správny orgán povinný dať účastníkom konania a zúčastneným osobám možnosť, aby sa pred vydaním rozhodnutia mohli vyjadriť k jeho podkladu a k spôsobu jeho zistenia, prípadne navrhnúť jeho doplnenie.
+
+Účastníci konania môžu do spisu a podkladov pre rozhodnutie nahliadnuť na Okresnom úrade Námestovo, odbore starostlivosti o životné prostredie, č. dverí 505, po predchádzajúcom dohodnutí termínu s príslušným zamestnancom štátnej vodnej správy na telefónnom čísle 043/3124707.
+
+Ak sa niektorý z účastníkov konania nechá v konaní zastupovať, jeho zástupca je povinný preukázať oprávnenie na zastupovanie písomným plnomocenstvom alebo plnomocenstvom vyhláseným do zápisnice podľa § 17 správneho poriadku.
+
+**Doručí sa verejnou vyhláškou:**
+
+**Účastníkom konania podľa § 49 Stavebného zákona:**
+
+1. Obec Bobrov, Námestie sv. Jakuba 173/3, 029 42 Bobrov, IČO: 00314404 – stavebník
+2. Právnickým a fyzickým osobám, ktoré majú vlastnícke alebo iné právo k pozemkom alebo stavbám (okrem nájomcov bytov a nebytových priestorov), v katastrálnom území Bobrov:
+
+**Stavba „BOBROV – VYŠNÝ KONIEC II ROZŠÍRENIE KANALIZÁCIE“:**
+
+- Parcela registra „C“ KN č. 3168/43, druh pozemku: zastavaná plocha a nádvorie, vlastníci uvedení na LV č. 1905.
+- Parcela registra „E“ KN č. 4573/2, druh pozemku: vodná plocha, vlastníci uvedení na LV č. 2149.
+- Parcela registra „C“ KN č. 3101/4, druh pozemku: orná pôda, vlastníci uvedení na LV č. 2501.
+- Parcela registra „C“ KN č. 4451/1, druh pozemku: zastavaná plocha a nádvorie, vlastníci uvedení na LV č. 690.
+- Parcela registra „E“ KN č. 4451, druh pozemku: orná pôda, vlastníci uvedení na LV č. 8305.
+- Parcela registra „C“ KN č. 3101/28, druh pozemku: ostatná plocha, vlastníci uvedení na LV č. 2784.
+- Parcela registra „C“ KN č. 3101/27, druh pozemku: ostatná plocha, vlastníci uvedení na LV č. 2745.
+- Parcela registra „C“ KN č. 3160/159, druh pozemku: orná pôda, vlastníci uvedení na LV č. 2602.
+- Parcela registra „C“ KN č. 3160/39, druh pozemku: zastavaná plocha a nádvorie, vlastníci uvedení na LV č. 1633.
+- Parcela registra „C“ KN č. 3160/161, druh pozemku: orná pôda, vlastníci uvedení na LV č. 2257.
+- Parcela registra „C“ KN č. 3160/238, druh pozemku: orná pôda, vlastníci uvedení na LV č. 3415.
+
+**Stavba „BOBROV – VYŠNÝ KONIEC II ROZŠÍRENIE VODOVODU“:**
+
+- Parcela registra „E“ KN č. 4451, druh pozemku: orná pôda, vlastníci uvedení na LV č. 8305.
+- Parcela registra „C“ KN č. 3101/28, druh pozemku: ostatná plocha, vlastníci uvedení na LV č. 2784.
+- Parcela registra „C“ KN č. 3101/27, druh pozemku: ostatná plocha, vlastníci uvedení na LV č. 2745.
+- Parcela registra „C“ KN č. 3160/159, druh pozemku: orná pôda, vlastníci uvedení na LV č. 2602.
+- Parcela registra „C“ KN č. 3160/39, druh pozemku: zastavaná plocha a nádvorie, vlastníci uvedení na LV č. 1633.
+- Parcela registra „C“ KN č. 3160/238, druh pozemku: orná pôda, vlastníci uvedení na LV č. 3415.
+- Parcela registra „C“ KN č. 3160/169, druh pozemku: ostatná plocha, vlastníci uvedení na LV č. 2589.
+
+3. Právnickým a fyzickým osobám, ktoré majú vlastnícke alebo iné právo k susedným pozemkom alebo stavbám (okrem nájomcov bytov a nebytových priestorov), ak ich vlastnícke práva alebo iné práva k týmto stavbám a pozemkom môžu byť rozhodnutím o stavebnom zámere priamo dotknuté.
+
+4. Generálnym projektantom stavebného zámeru a projektu stavby je Ing. Tomáš Morawa, Ulica Dolinka 1469/17, 029 56 Zákamenné, autorizovaný stavebný inžinier – 6829*I1. Zodpovedným projektantom pre vodné stavby Ing. Miloslav Remiš, Brodno 10, 010 14, Žilina, autorizovaný stavebný inžinier 4289*I2. Projektant je účastníkom konania v časti, ktorá sa týka obsahu a náležitostí stavebného zámeru a správy o prerokovaní stavebného zámeru.
+
+Toto oznámenie sa doručuje účastníkom konania verejnou vyhláškou podľa § 51 ods. 3 Stavebného zákona v spojení s § 26 správneho poriadku. Verejná vyhláška sa vyvesí po dobu 15 dní na úradnej tabuli správneho orgánu. Súčasne sa zverejní na jeho webovom sídle správneho orgánu a spôsobom v mieste obvyklým v obci Bobrov. Posledný deň tejto lehoty je dňom doručenia.
+
+Žiadame Obec Bobrov o vyvesenie tohto oznámenia na úradnej tabuli obce po dobu 15 dní a o jeho zverejnenie spôsobom v mieste obvyklým.
+
+Vyvesené dňa: ............................................. Zvesené dňa: .........................................................
+
+Pečiatka, podpis oprávnenej osoby: .......................................................................................
+
+Po uplynutí určenej lehoty na vyvesenie žiadame túto verejnú vyhlášku zaslať späť na Okresný úrad Námestovo, odbor starostlivosti o životné prostredie s vyznačením uvedených údajov.
+
+**Dotknuté orgány:**
+
+1. Okresný úrad Námestovo, odbor starostlivosti o životné prostredie, úsek ŠSOPaK, úsek OH, Miestneho priemyslu 571, 029 01 Námestovo
+2. Krajský pamiatkový úrad Žilina, Mariánske námestie 19, 010 01 Žilina
+3. Obec Bobrov, Námestie sv. Jakuba 173/3, 029 42 Bobrov – orgán územného plánovania
+4. Okresné riaditeľstvo Hasičského a záchranného zboru v Námestove, Námestovo 1250, 029 01 Námestovo
+5. Okresný úrad Námestovo, pozemkový a lesný úrad, Červeného kríža 62, 029 01 Námestovo
+6. Regionálny úrad verejného zdravotníctva so sídlom v Dolnom Kubíne, Nemocničná 1944/12, 026 01 Dolný Kubín
+7. Slovenský vodohospodársky podnik, štátny podnik, Povodie horného Váhu, OZ, Ružomberok, Jána Jančeka 36, 034 01 Ružomberok
+8. Slovenský pozemkový fond, generálne riaditeľstvo, Búdková 36, 817 15 Bratislava
+
+**Dotknuté právnické osoby:**
+
+9. Oravská vodárenská spoločnosť, a.s., Bysterecká 2180, 026 80 Dolný Kubín
+10. Stredoslovenská distribučná, a.s., Pri Rajčianke 2927/8, 010 47 Žilina
+11. Slovak Telekom, a.s., Bajkalská 28, 821 09 Bratislava
+
+**Na vedomie:**
+
+12. Obec Bobrov, Námestie sv. Jakuba 173/3, 029 42 Bobrov, so žiadosťou o zverejnenie tohto oznámenia vyvesením po dobu 15 dní (doručuje sa na vedomie)
+
+---
+
+**Na vedomie**
+
+Krajský pamiatkový úrad Žilina, Mariánske námestie 162/19, Žilina
+Obec Bobrov, orgán územného plánovania, Námestie sv. Jakuba 3, 029 42 Bobrov
+Regionálny úrad verejného zdravotníctva so sídlom v Dolnom Kubíne, Nemocničná 12, 026 01 Dolný Kubín 1
+SLOVENSKÝ VODOHOSPODÁRSKY PODNIK, štátny podnik, Povodie horného Váhu, odštepný závod, Jána Jančeka 36, Ružomberok
+Slovenský pozemkový fond, Búdková 3555, Bratislava-Staré Mesto, Bratislava I
+Oravská vodárenská spoločnosť, a.s. alebo v skratke OVS, a.s., Bysterecká 2180, 026 80 Dolný Kubín 1
+Stredoslovenská distribučná, a.s., Pri Rajčianke 2927/8, 010 47 Žilina 1
+
+---
+
+*OU-NO-OSZP-2026/029894-0085135/2026*
+
+Originál tohto dokumentu obsahuje ďalších 2 strán, ktoré ale neboli prevedené do textu.

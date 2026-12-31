@@ -1,0 +1,93 @@
+{
+  "cislo_konania_spisu": "OU-SL-OSZP-2026/013642",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-23",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": null
+  },
+  "ziadatel_navrhovatel": "POĽNO-SPIŠ, s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Stará Ľubovňa",
+    "obec": "Stará Ľubovňa",
+    "katastralne_uzemia": [
+      {
+        "nazov": null,
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "6266/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Šibeničná hora",
+    "nazov_lokality_norm": "Šibeničná hora"
+  },
+  "typ_dokumentu": "Informácia pre verejnosť podľa § 24 ods. 1 zákona č. 24/2006 Z. z. o zisťovacom konaní",
+  "kategorie_vlk": [
+    "INE"
+  ],
+  "typ_zasahu": [
+    "výstavba rodinných domov",
+    "nová obytná zóna",
+    "plochy občianskej vybavenosti",
+    "verejná zeleň",
+    "oddychovo-rekreačné priestory"
+  ],
+  "rozsah_zasahu": "výstavba 125 rodinných domov s podlažnosťou 1NP a podkrovím, doplnená o plochy občianskej vybavenosti, verejnú zeleň a oddychovo-rekreačné priestory",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": null,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": "www.enviroportal.sk",
+  "zakony": [
+    {
+      "nazov": "Zákon o posudzovaní vplyvov na životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 24 ods. 1",
+        "§ 18 ods. 2 písm. b)",
+        "§ 3 písm. l)",
+        "§ 56 písm. b)",
+        "§ 64 ods. 1 písm. f)",
+        "§ 29",
+        "§ 30",
+        "§ 38 ods. 4",
+        "§ 3 písm. t)"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1",
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon a o zmene a doplnení niektorých zákonov",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z. z.",
+      "paragrafy": [
+        "§ 178 ods. 3"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Stará Ľubovňa oznamuje začatie zisťovacieho konania k zámeru IBV Šibeničná hora, 2. etapa, na pozemku KN-C 6266/1 v Starej Ľubovni, ktorého navrhovateľom je POĽNO-SPIŠ, s.r.o. Zámer predpokladá výstavbu 125 rodinných domov s občianskou vybavenosťou a verejnou zeleňou. Dokument neuvádza, či územie zasahuje chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

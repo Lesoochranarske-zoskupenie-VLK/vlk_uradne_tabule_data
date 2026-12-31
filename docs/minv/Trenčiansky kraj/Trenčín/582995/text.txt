@@ -1,0 +1,160 @@
+Kraj: Trenčiansky kraj
+Okres: Trenčín
+
+OCR_accuracy: HIGH
+
+# SLOVENSKÝ VODOHOSPODÁRSKY PODNIK, štátny podnik
+
+Povodie dolného Váhu, odštepný závod
+Nábrežie Ivana Krasku 3/834
+921 80 Piešťany
+
+[Razítko: OKRESNÝ ÚRAD TRENČÍN, 28. 12. 2026, ručne písané údaje]
+
+Okresný úrad Trenčín
+Odbor starostlivosti o životné prostredie
+Hviezdoslavova 3
+911 01 Trenčín
+
+| Váš list/zo dňa | Naše číslo | Vybavuje/kontakt | Dátum |
+|---|---|---|---|
+| | SVP 25311/2026/1 | Ing. Bunda Miloš, 0904 518 504 | 21.12.2026 |
+
+**Vec**
+
+**Oznámenie o výrube rizikových drevín v koryte vodného toku Melčický potok - pravostranný prítok Chocholnice v k. ú. Melčice, v správe SVP, š. p.**
+
+V zmysle § 47 ods. 7) a ods. 4 písm c) Zákona č. 543/2002 Z. z. o ochrane prírody a krajiny v znení neskorších predpisov a v súlade s § 48 ods. 4 písm. b) a c) zákona č. 364/2004 Z. z. o vodách v platnom znení, n. p., Vám ako správca vodných tokov na území obce Melčice, oznamujeme výrub drevín v koryte vodného toku Melčický potok VH ID 4-21-09-1865, na parcele CKN č. 1573/1, vedená ako vodná plocha na LV č. 395, vlastník Slovenská republika a parcelách CKN 1573/2 a 1573/3, vedené ako ostatné plochy na LV č. 395, vlastník Slovenská republika.
+
+**Pôjde o výrub drevín v počte 10 ks:**
+
+- Jelša lepkavá o obvode 52 cm – 1 ks
+- Jelša lepkavá o obvode 83 cm – 1 ks
+- Jelša lepkavá o obvode 45 cm – 1 ks
+- Jelša lepkavá o obvode 117 cm – 1 ks
+- Jelša lepkavá o obvode 125 cm – 3 ks
+- Jelša lepkavá o obvode 70 cm – 1 ks – troják
+- Jelša lepkavá o obvode 130 cm – 1 ks
+- Vŕba krehká o obvode 180 cm – 1 ks
+
+Stromy boli merané vo výške 130 cm. Sú označené reflexnou farbou. Dôvodom plánovaného výrubu je zlý stav drevín. Stromy sú v korune už čiastočne vyschnuté, vysoké a naklonené na susediace parcely. V prípade prevrátenia stromu a alebo odlomenia konárov hrozí pád do koryta, na blízke elektrické vedenie, cestnú komunikáciu a na nehnuteľnosti súkromného vlastníka parcely reg. EKN č. 415 a parcely reg. CKN č. 416/1, k čomu v nedávnej dobe aj došlo keď konáre stromu spadli na súkromnú parcelu a poškodili oplotenie. Zároveň je ohrozovaná cestná komunikácia vedená po parcele reg. CKN č. 1553/3, vo vlastníctve Trenčianskeho samosprávneho kraja.
+
+Práce plánujeme realizovať najneskôr do 28.02.2027 v spolupráci s odbornou firmou, vzhľadom na zlý stav drevín ako aj blízkosť cestnej komunikácie.
+
+S pozdravom
+
+**Príloha**
+1 x Situácia
+1 x LV
+1 x Fotodokumentácia
+
+**Na vedomie**
+Obecný úrad, Melčice-Lieskové 119, 913 05 Melčice-Lieskové
+
+[Podpis a pečiatka: SLOVENSKÝ VODOHOSPODÁRSKY PODNIK, štátny podnik, Ing. Jaroslav Madera, riaditeľ]
+
+Strana 2 (celkom 2)
+
+---
+
+# INFORMATÍVNY VÝPIS Z KATASTRA NEHNUTEĽNOSTÍ
+
+| | |
+|---|---|
+| Okres | Trenčín |
+| Obec | Melčice-Lieskové |
+| Katastrálne územie | 836664, Melčice |
+
+**Výpis je nepoužiteľný na právne úkony**
+
+# VÝPIS Z LISTU VLASTNÍCTVA č. 395
+
+## ČASŤ A: MAJETKOVÁ PODSTATA
+
+**Parcely registra „C" evidované na katastrálnej mape**
+
+Počet parciel: 29
+
+| Parcelné číslo | Výmera v m² | Druh pozemku | Spôsob využívania pozemku | Druh chránenej nehnuteľnosti | Spoločná nehnuteľnosť | Umiestnenie pozemku |
+|---|---|---|---|---|---|---|
+| 1480/1 | 562 | Ostatné plochy | 37 | | 1 | 2 |
+| 1480/2 | 860 | Zastavané plochy a nádvoria | 22 | | 1 | 2 |
+| 1480/3 | 138 | Zastavané plochy a nádvoria | 22 | | 1 | 2 |
+| 1572/1 | 1515 | Ostatné plochy | 37 | | 1 | 2 |
+| 1573/1 | 14071 | Vodné plochy | 11 | | 1 | 2 |
+| 1573/10 | 63 | Vodné plochy | 11 | | 1 | 1 |
+| 1573/2 | 25788 | Ostatné plochy | 37 | 101 | 1 | 2 |
+| 1573/3 | 30483 | Ostatné plochy | 37 | 101 | 1 | 2 |
+| 1573/4 | 642 | Vodné plochy | 11 | | 1 | 1 |
+| 1573/9 | 80 | Vodné plochy | 11 | | 1 | 1 |
+| 1574/1 | 33726 | Vodné plochy | 11 | | 1 | 2 |
+| 1574/2 | 13785 | Vodné plochy | 11 | | 1 | 2 |
+| 1575/1 | 36521 | Vodné plochy | 11 | | 1 | 2 |
+| 1575/10 | 350 | Vodné plochy | 1 | | 1 | 2 |
+| 1575/11 | 1 | Vodné plochy | 11 | | 1 | 2 |
+| 1575/2 | 425 | Vodné plochy | 11 | | 1 | 2 |
+| 1575/4 | 73 | Vodné plochy | 11 | | 1 | 2 |
+| 1575/5 | 652 | Vodné plochy | 11 | | 1 | 2 |
+| 1575/6 | 74 | Vodné plochy | 11 | | 1 | 2 |
+| 1575/7 | 372 | Vodné plochy | 11 | | 1 | 2 |
+| 1575/8 | 20 | Vodné plochy | 11 | | 1 | 2 |
+| 1575/9 | 29 | Vodné plochy | 11 | | 1 | 2 |
+| 1576 | 44328 | Vodné plochy | 11 | | 1 | 2 |
+| 1577/1 | 7618 | Ostatné plochy | 37 | | 1 | 2 |
+| 1577/2 | 11341 | Ostatné plochy | 37 | | 1 | 2 |
+| 1577/3 | 49 | Zastavané plochy a nádvoria | 22 | | 1 | 2 |
+| 1578 | 19413 | Ostatné plochy | 37 | | 1 | 2 |
+| 1579 | 21535 | Ostatné plochy | 37 | | 1 | 2 |
+| 1580 | 19863 | Vodné plochy | 11 | | 1 | 2 |
+
+**Legenda**
+
+*Spôsob využívania pozemku*
+- 1: Pozemok využívaný pre rastlinnú výrobu, na ktorom sa pestujú obilniny, okopaniny, krmoviny, technické plodiny, zelenina a iné poľnohospodárske plodiny alebo pozemok dočasne nevyužívaný pre rastlinnú výrobu
+- 11: Vodný tok (prirodzený - rieka, potok; umelý - kanál, náhon a iné)
+- 22: Pozemok, na ktorom je postavená inžinierska stavba - cestná, miestna a účelová komunikácia, lesná cesta, poľná cesta, chodník, nekryté parkovisko a ich súčasti
+- 37: Pozemok, na ktorom sú skaly, svahy, rokliny, výmole, vysoké medze s krovím alebo kamením a iné plochy, ktoré neposkytujú trvalý úžitok
+
+*Spoločná nehnuteľnosť*
+- 1: Pozemok nie je spoločnou nehnuteľnosťou
+
+*Umiestnenie pozemku*
+- 1: Pozemok je umiestnený v zastavanom území obce
+- 2: Pozemok je umiestnený mimo zastavaného územia obce
+
+*Druh chránenej nehnuteľnosti*
+- 101: Chránená krajinná oblasť
+
+## ČASŤ B: VLASTNÍCI A INÉ OPRÁVNENÉ OSOBY Z PRÁVA K NEHNUTEĽNOSTI
+
+### Vlastník
+
+Počet vlastníkov: 1
+
+| Poradové číslo | Titul, priezvisko, meno, rodné meno / Názov; Miesto trvalého pobytu / Sídlo; Dátum narodenia, rodné číslo / IČO / Iný identifikačný údaj | Spoluvlastnícky podiel |
+|---|---|---|
+| 1 | **Slovenská republika**<br>Titul nadobudnutia: PKN.VL.C.903, NEKNIH.-114/85; Z 2842/96-ZMLUVA O PREVODE SPRÁVY PODĽA ZÁK.C.278/1993 Z.Z.<br>Iné údaje: R 195/05-HLÁSENIE O ZMENE KULTÚRY GEOM.PL.2/2005-34/05; Z 5681/15 Žiadosť o zápis gpl.č. 44566727-015-2015 (Diaľnica D1 Nové Mesto nad Váhom - Chocholná, k.ú. Melčice) Vz. 22/16; R 713/2020 - Geometrický plán č. 43114458-498/2019, zm.č. 165/20<br>Poznámky: Bez zápisu | 1/1 |
+
+### Správca
+
+Počet správcov: 1
+
+| Poradové číslo | Titul, priezvisko, meno, rodné meno / Názov; Miesto trvalého pobytu / Sídlo; Dátum narodenia, rodné číslo / IČO / Iný identifikačný údaj | K nehnuteľnosti, K vlastníkovi |
+|---|---|---|
+| 2 | **SLOVENSKÝ VODOHOSPODÁRSKY PODNIK, štátny podnik, Karloveská 2, Bratislava-mestská časť Karlova Ves, PSČ 841 04, SR**<br>Titul nadobudnutia: Bez zápisu<br>Iné údaje: Z 2642/97-ZMENA NÁZVU ORGANIZÁCIE; R 761/08 Zmena sídla štátneho podniku; R 137/11 - Zmena sídla podniku; K vlastníkovi č. 1 je pod por.č. 2 správa ku všetkým nehnuteľnostiam tohto listu vlastníctva; R-174/2024 Zmena sídla štátneho podniku, zm.č. 186/24<br>Poznámky: Bez zápisu | |
+
+Iné údaje - nepriradené
+
+## ČASŤ C: ŤARCHY
+
+| K nehnuteľnosti / K vlastníkovi | Obsah |
+|---|---|
+| **Vlastník poradové číslo 0** | Z 3981/2011 Vecné bremeno v prospech Slovenská elektrizačná prenosová sústava, a.s., Bratislava, IČO:35 829 141 podľa § 10 ods. 1 a § 36 zákona č.656/2004 Z.z. o energetike v rozsahu podľa GP.č.36651133-44/2011 na parcely č. (C 1573/2, C 1573/3, C 1574/2) |
+| **Vlastník poradové číslo 0** | Z 4501/2011 Vecné bremeno v prospech ZSE Distribúcia, a.s., Bratislava, IČO:36 361 518 podľa § 10 ods. 1 a 5 v spojení s § 69 ods. 10 zákona č.656/2004 Z.z. o energetike v rozsahu podľa GP.č.36566497-329/2011 na parcely č. (C 1480, C 1575/1, a CKN p.č. 1575/7) Vz.22/16 |
+| **Vlastník poradové číslo 0** | Z 1724/2014 Vecné bremeno v prospech Západoslovenská distribučná, a.s., Bratislava, IČO:36 361 518 podľa § 22 a nasl. zák.č.79/1957 Zb. v spojení s § 96 ods. 4 zákona č.251/2012 Z.z. o energetike v rozsahu podľa GP.č.36566497-105/2014 na parcely č. (C 1574/2) |
+| **Vlastník poradové číslo 0** | Z 3704/15- Vecné bremeno podľa § 22 a nasl. Zákona č. 79/1957 Zb. o výrobe, rozvode a spotrebe elektriny (elektrizačný zákon) v spojení s § 96 ods. 4 zákona č. 251/2012 Z.z. o energetike a o zmene a doplnení niektorých zákonov v prospech spoločnosti Západoslovenská distribučná, a.s., IČO: 36 361 518, so sídlom Čulenova 6, 816 47 Bratislava, podľa geometrického plánu č. 36 566 497-251/2015 na pozemkoch C KN parc.č. 1575/1,a CKN p.č.1575/7 1577/1, 1577/2 týkajúce sa elektroenergetického zariadenia: 1x22 kV VN linka č. 231 na trase Rz Trenčín Juh - Rz Nové Mesto nad Váhom. V.z.134/15, Vz. 22/16 |
+| **Vlastník poradové číslo 1** | V 6130/15 - Vecné bremeno spočívajúce v povinnosti vlastníka nehnuteľnosti pozemku CKN parc. č. 1574/2 strpiet na nom v rozsahu vyznacenom na geometrickom pláne č. 31041833-029-15: a) umiestnenie, uloženie, užívanie a prevádzkovanie inžinierskych sietí - kanalizačného potrubia a výuste, b) vstup a prechod peši, vjazd, prejazd, výjazd vozidlami, mechanizmami v súvislosti s projektovaním, rekonštrukciou, modernizáciou resp. inými stavebnými úpravami, terénnymi úpravami, prevádzkovaním stavby alebo na účely opráv, údržby a kontroly stavby v prospech vlastníka nehnuteľností pozemkov CKN parc. č. 585/6, 609/4 na základe zmluvy o zriadení vecného bremena zo dňa 16.10.2015 - vz.210/15 |
+| **Vlastník poradové číslo 1** | V-6475/2017 Vecné bremeno spočívajúce v povinnosti povinného z vecného bremena strpiet na pozemku CKN parc. č. 1574/2 v rozsahu vyznačenom na geometrickom pláne č. 43869238-1/2017: - právo uloženia, prevádzkovania, údržby a opráv inžinierskych sietí - kanalizačného potrubia a výuste, v prospech každodobého vlastníka nehnuteľností pozemkov CKN parc. č. 745/6, 745/7, 745/9 na základe zmluvy o zriadení vecného bremena zo dňa 07.06.2017, zmc.240/17 |
+| **Vlastník poradové číslo 1** | Vecné bremeno: spočívajúce v povinnosti povinného z vecného bremena k nehnuteľnosti pozemku C KN parc.č. 1574/2 a) strpiet na zaťaženej nehnuteľnosti uloženie vodovodnej prípojky, NN prípojky, výustného objektu cisticky odpadových vôd a premostenia Ivanovského potoka, ich užívanie a prevádzkovanie b) strpiet v nevyhnutnej miere vstup a prechod peši, vjazd, prejazd, výjazd vozidlami, mechanizmami oprávneného z vecného bremena osôb na zaťaženú nehnuteľnosť, v súvislosti s projektovaním, rekonštrukciou, modernizáciou, resp. inými stavebnými úpravami, terénnymi úpravami, prevádzkovaním stavby alebo na účely opráv, údržby, kontroly stavby c) vstup a prechod peši, vjazd, prejazd, výjazd vozidlami k oprávneným nehnuteľnostiam, a to v rozsahu geometrického plánu č. 36339377-4/16 v prospech každodobého vlastníka nehnuteľností pozemkov C KN parc.č. 585/22, 585/36,585/30, 585/31 - V-7573/2017, zm.č. 23/18, zm.č. 188/20 |
+
+Originál tohto dokumentu obsahuje ďalších 5 strán, ktoré ale neboli prevedené do textu.

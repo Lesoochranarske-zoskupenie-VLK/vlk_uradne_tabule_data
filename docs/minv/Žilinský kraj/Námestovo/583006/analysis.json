@@ -1,0 +1,136 @@
+{
+  "cislo_konania_spisu": "OU-NO-OSZP-2026/029894-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-30",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "najneskôr do 7 pracovných dní odo dňa doručenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "Obec Bobrov",
+  "miesto_realizacie": {
+    "kraj": "Žilinský kraj",
+    "okres": "Námestovo",
+    "obec": "Bobrov",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Bobrov",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "3168/43",
+              "3101/4",
+              "4451/1",
+              "3101/28",
+              "3101/27",
+              "3160/159",
+              "3160/39",
+              "3160/161",
+              "3160/238",
+              "3160/169"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "4573/2",
+              "4451"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "BOBROV – VYŠNÝ KONIEC II",
+    "nazov_lokality_norm": "Vyšný Koniec, Bobrov"
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania o stavebnom zámere verejnou vyhláškou a o nenariadení ústneho pojednávania",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "stavba verejnej kanalizácie",
+    "stavba verejného vodovodu",
+    "vodná stavba",
+    "kanalizačné prípojky",
+    "vodovodné prípojky",
+    "nadzemné požiarne hydranty",
+    "kanalizačné šachty"
+  ],
+  "rozsah_zasahu": "dĺžka kanalizácie spolu 1463,0 m, dĺžka vodovodu spolu 1020,5 m, 75 kanalizačných prípojok (cca 375 m) a 75 vodovodných prípojok (cca 375 m)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 49",
+        "§ 51 ods. 1 až 3",
+        "§ 51 ods. 2",
+        "§ 52 ods. 3",
+        "§ 52 ods. 4",
+        "§ 52 ods. 5",
+        "§ 52 ods. 6",
+        "§ 52 ods. 7",
+        "§ 53 ods. 2",
+        "§ 60"
+      ]
+    },
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26 ods. 1 a 4",
+        "§ 61 písm. a) a c)"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 17",
+        "§ 18 ods. 3",
+        "§ 26",
+        "§ 33 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    }
+  ],
+  "zhrnutie": "Obec Bobrov žiada o vydanie rozhodnutia o stavebnom zámere vodnej stavby na rozšírenie verejnej kanalizácie (1463,0 m, 75 prípojok) a vodovodu (1020,5 m, 75 prípojok) v katastrálnom území Bobrov. Dokument nespomína žiadne chránené územie a ústne pojednávanie sa nenariaďuje. Pripomienky a námietky je možné uplatniť najneskôr do 7 pracovných dní odo dňa doručenia oznámenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {
+      "CHVU": [
+        {
+          "parcel_label": "3101/27",
+          "NATIONALSI": "SKCHVU008",
+          "SITETITLE_": "Horná Orava"
+        },
+        {
+          "parcel_label": "3101/28",
+          "NATIONALSI": "SKCHVU008",
+          "SITETITLE_": "Horná Orava"
+        },
+        {
+          "parcel_label": "4451",
+          "NATIONALSI": "SKCHVU008",
+          "SITETITLE_": "Horná Orava"
+        }
+      ]
+    },
+    "source_type": "PARCELA"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "cislo_konania_spisu": "OU-ZM-OSZP-2026/001800-005",
+  "cislo_rozhodnutia": "OU-ZM-OSZP-2026/001800-0010546/2026",
+  "datum_dokumentu": "2026-12-28",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu možno podať odvolanie do 15 dní od jeho doručenia na Okresný úrad Zlaté Moravce, odbor starostlivosti o životné prostredie."
+  },
+  "ziadatel_navrhovatel": "Západoslovenská vodárenská spoločnosť, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Nitriansky kraj",
+    "okres": "Zlaté Moravce",
+    "obec": "Zlaté Moravce",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Zlaté Moravce",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2605",
+              "2613/1",
+              "2613/2",
+              "2613/3",
+              "2718/1"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "5650/2",
+              "5652"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "Šafranická ulica",
+    "nazov_lokality_norm": "Šafranická, Zlaté Moravce"
+  },
+  "typ_dokumentu": "Rozhodnutie – predĺženie platnosti stavebného povolenia (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "líniová vodná stavba",
+    "gravitačná kanalizácia",
+    "verejný vodovod",
+    "predĺženie platnosti stavebného povolenia"
+  ],
+  "rozsah_zasahu": "kanalizácia: stoka AC1 DN 300 – 228,5 m, stoka AC2 DN 300 – 95,0 m; vodovod: RAD 1-1 – 223,0 m, RAD 1-2 – 95,0 m; spolu cca 641,5 m",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. c)",
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26 ods. 1",
+        "§ 61 písm. a)",
+        "§ 61 písm. c)",
+        "§ 73"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 61 ods. 4",
+        "§ 66",
+        "§ 69 ods. 1 a 2",
+        "§ 70",
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 46",
+        "§ 47",
+        "§ 53",
+        "§ 54"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": [
+        "položka 60a písm. a) bod 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Zlaté Moravce predĺžil platnosť vodoprávneho stavebného povolenia pre Západoslovenskú vodárenskú spoločnosť, a.s., na líniovú vodnú stavbu „Zlaté Moravce – Šafranická ulica – vodovod a kanalizácia“ v rozsahu cca 641,5 m vodovodu a kanalizácie. Platnosť sa predlžuje do 31.01.2029. Stavba je v katastrálnom území Zlaté Moravce, dokument nespomína žiadne chránené územie.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

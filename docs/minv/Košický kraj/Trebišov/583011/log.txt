@@ -1,0 +1,52 @@
+[2026-12-31 00:00:18] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/583011'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/583011/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/583011/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5' zákona '525/2003 Z.z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov, ako príslušný orgán štátnej vodnej správy'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61 písm. c)' zákona 'zák. NR SR č.364/2004 Z.z. o vodách a o zmene zákona SNR č.372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 84 ods.5' zákona '25/2025 Z.z., stavebný zákon, ako špeciálny stavebný úrad podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 120' zákona 'zák.č.50/1976 Zb. o územnom plánovaní a stavebnom poriadku'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26 ods.3' zákona 'vodného zákona a v súlade'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '4' zákona 'vodného zákona a v súlade'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 73 ods.6' zákona 'vodného zákona listom č. OU-TV-OSZP-2026/017956-002 zo dňa 15.10.2026 oznámil verejnou vyhláškou začatie vodoprávneho konania vo veci vydania povoleni'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 9 ods. 2 písm. a)' zákona '272/2016 Z. z. Zastúpená osoba: Ministerstvo vnútra Slovenskej republiky SK IČO 00151866 Spôsob autorizácie: kvalifikovaný elektronický podpis vyhotov'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/583011/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0023295}
+LLM_tokens: {"input": 8945, "output": 2870, "total": 11815, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/583011/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/583011/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Košický kraj', 'okres': 'Trebišov', 'obec': 'Egreš', 'katastralne_uzemia': [{'nazov': 'Egreš', 'parcely': [{'typ': 'C', 'cisla': ['841/1']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Rozvod vody v obci Egreš', 'nazov_lokality_norm': 'Egreš'}
+data: {'kraj': 'Košický kraj', 'okres': 'Trebišov', 'obec': 'Egreš', 'katastralne_uzemia': [{'nazov': 'Egreš', 'parcely': [{'typ': 'C', 'cisla': ['841/1']}]}], 'lokalita_zastavane_uzemie': None, 'nazov_lokality': 'Rozvod vody v obci Egreš', 'nazov_lokality_norm': 'Egreš'}
+ku_name:Egreš obec:Egreš okres:Trebišov kraj:Košický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: trebisov norm_obec: egres norm_ku: egres
+_get_nationalCadastralZoningReferences() found_ids: {'814172'}
+nationalCadastralZoningReferences: ['814172']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+response: <Response [200]>
+get_geometry_of_cadastral_zone_parcels() request duration: 3.37 s
+nazov_lokality: Egreš
+gdf_parcelset:       @featureType  ...             administrativeUnit
+0  CadastralParcel  ...  {'@href': '#auAdmUnitS.1808'}
+
+[1 rows x 12 columns]
+gdf_geoname: None
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/583011/gis.geojson...
+Intersections with protected areas...
+intersections: {}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Trebišov/583011/analysis.json...
+
+--- Časy spracovania dokumentu 583011 ---
+  download_and_text   :   1.21 s
+  laws_excerpts       :   0.00 s
+  llm_analysis        :  10.83 s
+  gis_processing      :   3.55 s
+  CELKOVÝ ČAS         :  15.59 s
+------------------------------------------
+Dokument 583011 bol úspešne spracovaný.

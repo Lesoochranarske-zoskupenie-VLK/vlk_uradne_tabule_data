@@ -1,0 +1,98 @@
+{
+  "cislo_konania_spisu": "OU-TV-OSZP-2026/017956-005",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-17",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "v lehote 7 pracovných dní od doručenia tohto oboznámenia"
+  },
+  "ziadatel_navrhovatel": "Východoslovenská vodárenská spoločnosť, a.s., Košice",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Trebišov",
+    "obec": "Egreš",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Egreš",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "841/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Rozvod vody v obci Egreš",
+    "nazov_lokality_norm": "Egreš"
+  },
+  "typ_dokumentu": "Verejná vyhláška – oboznámenie účastníkov konania s podkladmi pre rozhodnutie (povolenie užívania vodnej stavby)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "povolenie na užívanie vodnej stavby",
+    "rozvodná vodovodná sieť DN 110"
+  ],
+  "rozsah_zasahu": "dĺžka 270,71 m (SO 18 Rozvodná vodovodná sieť DN 110, s príslušenstvom)",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z.z.",
+      "paragrafy": [
+        "§ 61 písm. c)",
+        "§ 26 ods. 3",
+        "§ 26 ods. 4",
+        "§ 73 ods. 6"
+      ]
+    },
+    {
+      "nazov": "zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "stavebný zákon",
+      "cislo": "25/2025 Z.z.",
+      "paragrafy": [
+        "§ 84 ods. 5"
+      ]
+    },
+    {
+      "nazov": "zákon o územnom plánovaní a stavebnom poriadku (stavebný zákon)",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 120"
+      ]
+    },
+    {
+      "nazov": "zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 33 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Trebišov oznamuje verejnou vyhláškou začatie vodoprávneho konania o povolení užívania vodnej stavby „V. stavba – Rozvod vody v obci Egreš“, ktorý predložila Východoslovenská vodárenská spoločnosť, a.s., Košice. Ide o rozvodnú vodovodnú sieť DN 110 v dĺžke 270,71 m na parcele KNC 841/1 v k.ú. Egreš. Dokument neuvádza, či sa stavba nachádza v chránenom území.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

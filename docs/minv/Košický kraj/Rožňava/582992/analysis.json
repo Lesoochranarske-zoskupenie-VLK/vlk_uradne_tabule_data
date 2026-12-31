@@ -1,0 +1,179 @@
+{
+  "cislo_konania_spisu": "OU-RV-OSZP-2026/005957-026",
+  "cislo_rozhodnutia": "OU-RV-OSZP-2026/005957-0047824/2026",
+  "datum_dokumentu": "2026-12-29",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Proti tomuto rozhodnutiu možno podať odvolanie podľa § 53 a § 54 zákona č. 71/1967 Zb. do 15 dní od jeho doručenia na Okresnom úrade Rožňava, odbor starostlivosti o životné prostredie. Včas podané odvolanie má odkladný účinok. Účastníci konania sa v lehote na vyjadrenie k podkladom rozhodnutia (do 3 pracovných dní od doručenia oznámenia zo dňa 02.12.2026) nevyjadrili."
+  },
+  "ziadatel_navrhovatel": "Imrich Kulcsár, Vedúci člen združenia vlastníkov pozemkov IBV NOVA Rožňava (zastúpený Ing. Pavol Berinšter, Bpex Košice s.r.o.)",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Rožňava",
+    "obec": "Rožňava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Rožňava",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "2288/5",
+              "5016/52",
+              "5016/25",
+              "7335",
+              "7340/5",
+              "7336/5",
+              "7347/2",
+              "7339/5",
+              "7339/9",
+              "7339/6"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "2397/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "IBV Rožňava",
+    "nazov_lokality_norm": "IBV Rožňava"
+  },
+  "typ_dokumentu": "Rozhodnutie o vydaní stavebného vodoprávneho povolenia na uskutočnenie vodnej stavby (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE",
+    "INE"
+  ],
+  "typ_zasahu": [
+    "výstavba prístupovej komunikácie",
+    "výstavba vodovodu",
+    "výstavba gravitačnej kanalizácie",
+    "uličné vpusty a prípojky kanalizácie",
+    "výkopové práce v paženej ryhe",
+    "výstavba hydrantov, vodomerných šácht a AT stanice",
+    "výrub stromov alebo krov (podmienka v rozhodnutí)"
+  ],
+  "rozsah_zasahu": "vodovod 392,00 m, kanalizácia 350,00 m, prípojky kanalizácie 45,50 m, 9 revíznych šachiet, 1 spádisková šachta, 13 uličných vpustov, 4 hydranty, 2 vodomerné šachty; predpokladaný rozpočet 255 504,00 €",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "ambrózia palinolistá",
+    "glejovka americká",
+    "pohánkovec (krídlatka)",
+    "boľševník obrovský",
+    "netýkavka žliazkatá",
+    "zlatobyľ kanadská",
+    "zlatobyľ obrovská"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách (vodný zákon)",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26",
+        "§ 26 ods. 4",
+        "§ 61"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 9"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "50/1976 Zb.",
+      "paragrafy": [
+        "§ 66",
+        "§ 120",
+        "§ 120 ods. 2",
+        "§ 127",
+        "§ 140b"
+      ]
+    },
+    {
+      "nazov": "Zákon o správnom konaní (správny poriadok)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 26",
+        "§ 33 ods. 2",
+        "§ 46",
+        "§ 47",
+        "§ 53",
+        "§ 54"
+      ]
+    },
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 4 ods. 1",
+        "§ 47 ods. 3",
+        "§ 47 ods. 4"
+      ]
+    },
+    {
+      "nazov": "Zákon o odpadoch",
+      "cislo": "79/2015 Z. z.",
+      "paragrafy": [
+        "§ 14 ods. 1",
+        "§ 77"
+      ]
+    },
+    {
+      "nazov": "Zákon o prevencii a manažmente introdukcie a šírenia nepôvodných druhov",
+      "cislo": "150/2019 Z. z.",
+      "paragrafy": [
+        "§ 3 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Zákon o verejných vodovodoch a kanalizáciách",
+      "cislo": "442/2002 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o stavebných výrobkoch",
+      "cislo": "133/2013 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Zákon o správnych poplatkoch",
+      "cislo": "145/1995 Z. z.",
+      "paragrafy": [
+        "položka 60 písm. g)"
+      ]
+    },
+    {
+      "nazov": "Cestný zákon",
+      "cislo": null,
+      "paragrafy": [
+        "§ 3 ods. 2",
+        "§ 8 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Vodoprávne stavebné povolenie pre IBV Rožňava na výstavbu prístupovej komunikácie, vodovodu (392 m), kanalizácie (350 m) a súvisiacich inžinierskych sietí v k.ú. mesta Rožňava, v mestskom prostredí. Dokument neuvádza, že by stavba zasahovala chránené územie; spomína len podmienky pre výrub stromov a reguláciu inváznych rastlín.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "cislo_konania_spisu": "OU-BA-OSZP3-2026/534786",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-16",
+  "datum_zverejnenia": null,
+  "faza_konania": "INE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "do 3 pracovných dní odo dňa doručenia tohto oznámenia"
+  },
+  "ziadatel_navrhovatel": "Bratislavská vodárenská spoločnosť, a. s. (stavebník; žiadosť podala v zastúpení Ing. Romana Gavalierová, MBA)",
+  "miesto_realizacie": {
+    "kraj": "Bratislavský kraj",
+    "okres": "Bratislava",
+    "obec": "Bratislava",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Podunajské Biskupice",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "5932/10",
+              "5972/3",
+              "5972/10",
+              "5972/31"
+            ]
+          },
+          {
+            "typ": "E",
+            "cisla": [
+              "1729/2",
+              "1730",
+              "1731/1",
+              "1731/2",
+              "1732",
+              "1733/1",
+              "1733/2",
+              "1734/2",
+              "1734/3",
+              "1734/4",
+              "1734/5",
+              "1734/6",
+              "1734/7"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "Lieskovská cesta",
+    "nazov_lokality_norm": "Lieskovská, Bratislava"
+  },
+  "typ_dokumentu": "Oboznámenie s podkladmi rozhodnutia",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "sanácia vodovodu",
+    "vodovodné potrubie DN100",
+    "výstavba chráničiek pri križovaní produktovodov a ropovodu",
+    "podzemné hydranty",
+    "kontrolná šachta",
+    "sonda do existujúcej oceľovej chráničky"
+  ],
+  "rozsah_zasahu": "sanácia vodovodného potrubia v celkovej dĺžke 228,35 m",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Správny poriadok (o správnom konaní)",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 18 ods. 3",
+        "§ 23 ods. 1",
+        "§ 33 ods. 2"
+      ]
+    },
+    {
+      "nazov": "Vodný zákon",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 73 ods. 5",
+        "§ 26 ods. 1"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": null,
+      "paragrafy": [
+        "§ 53 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Oboznámenie účastníkov konania s podkladmi pre vydanie vodoprávneho povolenia na stavbu SO 01 – Sanácia vodovodu v Podunajských Biskupiciach na Lieskovskej ceste v dĺžke 228,35 m, vrátane križovania produktovodov a ropovodu chráničkami. Dokument neuvádza zásah do chráneného územia ani dotknuté chránené živočíchy či rastliny. Účastníci sa môžu k podkladom vyjadriť do 3 pracovných dní od doručenia.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "PARCELA"
+  }
+}

@@ -1,0 +1,82 @@
+[2026-12-30 23:59:46] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Rožňava/582992'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Rožňava/582992/orig.pdf
+Converting document to text...
+text extracted via fitz
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Rožňava/582992/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 9' zákona 'NR SR č. 180/2013 Z.z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov a'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 5' zákona 'NR SR č. 525/2003 Z. z. o štátnej správe starostlivosti o životné prostredie a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 61' zákona 'NR SR č. 364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 120' zákona '50/1976 Zb. o územnom plánovaní a stavebnom poriadku'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 66' zákona '50/1976 Zb. o územnom plánovaní a stavebnom poriadku'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26' zákona 'NR SR č. 364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 26 ods. 4' zákona 'NR SR č. 364/2004 Z. z. o vodách a o zmene zákona SNR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 66' zákona 'OU-RV-OSZP-2026/005957-0047824/2026 1 č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 77' zákona 'zákon č. 79/2015 Z. z. okrem povinností podľa'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 14 ods. 1' zákona 'je povinný: - zabezpečiť zhodnotenie a recykláciu stavebného odpadu a odpadu z demolácie vrátane spätného zasypávania ako náhrady za iné materiály naj'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 14 ods. 1 písm. e)' zákona 'preukázateľný zmluvný vzťah o fyzickom nakladaní s nimi, uzatvorený minimálne v rozsahu určenom vykonávacím predpisom'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 4 ods.1' zákona 'zo zákona o OPaK vyplýva, že každý je pri vykonávaní činnosti, ktorou môže ohroziť, poškodiť alebo zničiť rastliny alebo živočíchy, alebo ich biotopy'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods.2' zákona '150/2019 Z.z. o prevencii a manažmente introdukcie a šírenia nepôvodných druhov a o zmene a doplnení niektorých zákonov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 8 ods. 1' zákona 'cestného zákona požiadať tunajší cestný správny orgán'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 3 ods. 2' zákona 'cestného zákona požiadať cestný správny orgán Mesto Rožňava o vydanie určenia ich použitia. 32./ Dodržať podmienky vyjadrenia Východoslovenskej distri'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 127' zákona 'stavebného zákona, nález ihneď ohlásiť a urobiť nevyhnutné opatrenia na jeho ochranu, pokiaľ o ňom nerozhodne stavebný úrad po dohode s orgánom štátne'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 829' zákona 'a následných Občianskeho zákonníka zo dňa 06.10.2020 a Dodatku č. 1 k Zmluve o združení uzatvorenú v zmysle ust'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 829' zákona 'a následných Občianskeho zákonníka zo dňa 06.10.2020. Doklady, ktorými sa preukazujú práva k pozemkom, tvoria súčasť spisového materiálu. Rozhodnutie'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 829' zákona 'a následných Občianskeho zákonníka zo dňa 06.10.2020 a Dodatku č. 1 k Zmluve o združení uzatvorenú v zmysle ust'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 829' zákona 'a následných Občianskeho zákonníka zo dňa 06.10.2020, - Zmluva o uzavretí budúcej zmluvy o zriadení vecného bremena č. 33/2021 zo dňa 01.02.2021, Doda'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 120 ods. 2' zákona 'stavebného zákona pod č. MsÚ- RV-3738/2022-33119-VYST zo dňa 13.06.2022, - Plnomocenstvo na zastupovanie v konaní zo dňa 12.11.2020, - vyjadrenie mest'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 140b' zákona 'stavebného zákona pod č. MsÚ- RV-3738/2022-33119-VYST zo dňa 13.06.2022, - Plnomocenstvo na zastupovanie v konaní zo dňa 12.11.2020, - vyjadrenie mest'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 829' zákona 'a následných občianskeho zákonníka zo dňa 06.10.2020, - Dodatok č. 1 k Zmluve o združení a následných občianskeho zákonníka zo dňa 21.02.2024, - Plná'.
+Warning: Nebol nájdený kľúč zákona pre referenciu 'písm. g)' zákona 'Sadzobníka správnych poplatkov k zákonu NR SR č. 145/1995 Z.z. o správnych poplatkoch v znení neskorších predpisov v hodnote 1500,00 EUR. Toto rozhodn'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 9 ods. 2 písm. a)' zákona '272/2016 Z. z. Zastúpená osoba: Ministerstvo vnútra Slovenskej republiky SK IČO 00151866 Spôsob autorizácie: kvalifikovaný elektronický podpis vyhotov'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Rožňava/582992/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0061084}
+LLM_tokens: {"input": 28784, "output": 6460, "total": 35244, "cached": 0}
+LLM analýza úspešná, získaný platný JSON.
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Rožňava/582992/analysis.txt...
+Saving analysis to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Rožňava/582992/analysis.json...
+Getting geometry of parcel set...
+place_info:{'kraj': 'Košický kraj', 'okres': 'Rožňava', 'obec': 'Rožňava', 'katastralne_uzemia': [{'nazov': 'Rožňava', 'parcely': [{'typ': 'C', 'cisla': ['2288/5', '5016/52', '5016/25', '7335', '7340/5', '7336/5', '7347/2', '7339/5', '7339/9', '7339/6']}, {'typ': 'E', 'cisla': ['2397/1']}]}], 'lokalita_zastavane_uzemie': True, 'nazov_lokality': 'IBV Rožňava', 'nazov_lokality_norm': 'IBV Rožňava'}
+data: {'kraj': 'Košický kraj', 'okres': 'Rožňava', 'obec': 'Rožňava', 'katastralne_uzemia': [{'nazov': 'Rožňava', 'parcely': [{'typ': 'C', 'cisla': ['2288/5', '5016/52', '5016/25', '7335', '7340/5', '7336/5', '7347/2', '7339/5', '7339/9', '7339/6']}, {'typ': 'E', 'cisla': ['2397/1']}]}], 'lokalita_zastavane_uzemie': True, 'nazov_lokality': 'IBV Rožňava', 'nazov_lokality_norm': 'IBV Rožňava'}
+ku_name:Rožňava obec:Rožňava okres:Rožňava kraj:Košický kraj
+_get_nationalCadastralZoningReferences() norm_kraj: kosicky norm_okres: roznava norm_obec: roznava norm_ku: roznava
+_get_nationalCadastralZoningReferences() found_ids: {'852945'}
+nationalCadastralZoningReferences: ['852945']
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp/ogc/features/v1/collections/CP.CadastralParcel/items?limit=***&filter-lang=***&filter=*** (via proxy)
+response: <Response [200]>
+get_geometry_of_cadastral_zone_parcels() request duration: 3.75 s
+get_geometry_of_cadastral_zone_parcels() request GET url: https://inspirews.skgeodesy.sk/geoserver/cp_uo/ogc/features/v1/collections/CP.CadastralParcelUO/items?limit=***&filter-lang=***&filter=*** (via proxy)
+response: <Response [200]>
+get_geometry_of_cadastral_zone_parcels() request duration: 2.65 s
+nazov_lokality: IBV Rožňava
+gdf_parcelset:        @featureType  ...             administrativeUnit
+0   CadastralParcel  ...  {'@href': '#auAdmUnitS.2534'}
+1   CadastralParcel  ...  {'@href': '#auAdmUnitS.2534'}
+2   CadastralParcel  ...  {'@href': '#auAdmUnitS.2534'}
+3   CadastralParcel  ...  {'@href': '#auAdmUnitS.2534'}
+4   CadastralParcel  ...  {'@href': '#auAdmUnitS.2534'}
+5   CadastralParcel  ...  {'@href': '#auAdmUnitS.2534'}
+6   CadastralParcel  ...  {'@href': '#auAdmUnitS.2534'}
+7   CadastralParcel  ...  {'@href': '#auAdmUnitS.2534'}
+8   CadastralParcel  ...  {'@href': '#auAdmUnitS.2534'}
+9   CadastralParcel  ...  {'@href': '#auAdmUnitS.2534'}
+10  CadastralParcel  ...  {'@href': '#auAdmUnitS.2534'}
+
+[11 rows x 12 columns]
+gdf_geoname: None
+Saving geometry to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Rožňava/582992/gis.geojson...
+Intersections with protected areas...
+intersections: {}
+Updating analysis JSON at /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Košický kraj/Rožňava/582992/analysis.json...
+
+--- Časy spracovania dokumentu 582992 ---
+  download_and_text   :   1.51 s
+  laws_excerpts       :   0.01 s
+  llm_analysis        :  24.70 s
+  gis_processing      :   6.59 s
+  CELKOVÝ ČAS         :  32.81 s
+------------------------------------------
+Dokument 582992 bol úspešne spracovaný.
