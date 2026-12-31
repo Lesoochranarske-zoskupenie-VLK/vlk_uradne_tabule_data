@@ -1608,26 +1608,6 @@
                 "datum": "2026-12-23",
                 "nazov": "AT06_BRE_2026_LESY SR_zverejnenie (95,8 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=40&odbor=10&sekcia=uradna-tabula&subor=582858"
-              },
-              {
-                "datum": "2026-12-21",
-                "nazov": "SK25_BRE_2026_Švecová v k.ú. Horná Lehota (92,1 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=40&odbor=10&sekcia=uradna-tabula&subor=582657"
-              },
-              {
-                "datum": "2026-12-21",
-                "nazov": "SK24_BRE_2026_CHATY Krpáčovo v k.ú. Horná Lehota (92,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=40&odbor=10&sekcia=uradna-tabula&subor=582658"
-              },
-              {
-                "datum": "2026-12-16",
-                "nazov": "VV01-Med-2026-Upovedomenie o začatí konania - výrub drevín v k.ú. Valaská (412,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=40&odbor=10&sekcia=uradna-tabula&subor=582394"
-              },
-              {
-                "datum": "2026-12-16",
-                "nazov": "AT05_BRE_2026_Správa NP MP_zverejnenie (95,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=40&odbor=10&sekcia=uradna-tabula&subor=582393"
               }
             ]
           },
@@ -10939,6 +10919,41 @@
         "url": "/?okresne-urady-klientske-centra&urad=66",
         "dokumenty_zivotne_prostredie": [
           {
+            "kategoria": "Rozhodnutia",
+            "dokumenty": [
+              {
+                "datum": "2026-12-31",
+                "nazov": "Stajňa Nová Bodva (právoplatné ZS) (410,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=583017"
+              },
+              {
+                "datum": "2026-12-21",
+                "nazov": "Odkrytie hladiny podzemných vôd v dôsledku ťažby štrkopieskov v k.ú. Peder  -  Rozhodnutie o povolení v zmysle ustan. § 38 ods. 2 zákona č. 24/2006 Z. z.  (3,4 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=582705"
+              },
+              {
+                "datum": "2026-12-21",
+                "nazov": "Odkrytie hladiny podzemných vôd v dôsledku ťažby štrkopieskov v k. ú. Peder - grafická časť (3,0 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=582706"
+              },
+              {
+                "datum": "2026-12-21",
+                "nazov": "IBV Ždaňa, Na Kamennom poli – rozšírenie verejnej kanalizácie a prípojky - Rozhodnutie (398,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=582669"
+              },
+              {
+                "datum": "2026-12-16",
+                "nazov": "Ťažba a spracovanie výhradného ložiska vápenca na parcele C-KN č. 701/3 k. ú. Hosťovce v dobývacom priestore Hosťovce (479,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=582432"
+              },
+              {
+                "datum": "2026-09-22",
+                "nazov": "Novostavba haly – PP Kechnec (právoplatné ZS) (490,1 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=576046"
+              }
+            ]
+          },
+          {
             "kategoria": "Oznámenia o začatí konania a súhlas na výrub dreviny",
             "dokumenty": [
               {
@@ -11129,41 +11144,6 @@
             ]
           },
           {
-            "kategoria": "Rozhodnutia",
-            "dokumenty": [
-              {
-                "datum": "2026-12-21",
-                "nazov": "Odkrytie hladiny podzemných vôd v dôsledku ťažby štrkopieskov v k.ú. Peder  -  Rozhodnutie o povolení v zmysle ustan. § 38 ods. 2 zákona č. 24/2006 Z. z.  (3,4 MB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=582705"
-              },
-              {
-                "datum": "2026-12-21",
-                "nazov": "Odkrytie hladiny podzemných vôd v dôsledku ťažby štrkopieskov v k. ú. Peder - grafická časť (3,0 MB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=582706"
-              },
-              {
-                "datum": "2026-12-21",
-                "nazov": "IBV Ždaňa, Na Kamennom poli – rozšírenie verejnej kanalizácie a prípojky - Rozhodnutie (398,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=582669"
-              },
-              {
-                "datum": "2026-12-16",
-                "nazov": "Ťažba a spracovanie výhradného ložiska vápenca na parcele C-KN č. 701/3 k. ú. Hosťovce v dobývacom priestore Hosťovce (479,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=582432"
-              },
-              {
-                "datum": "2026-12-09",
-                "nazov": "Stajňa Nová Bodva (385,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=581925"
-              },
-              {
-                "datum": "2026-09-22",
-                "nazov": "Novostavba haly – PP Kechnec (právoplatné ZS) (490,1 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=66&odbor=10&sekcia=uradna-tabula&subor=576046"
-              }
-            ]
-          },
-          {
             "kategoria": "Oznámenia",
             "dokumenty": [
               {
@@ -11349,16 +11329,6 @@
                 "datum": "2026-12-30",
                 "nazov": "IBV Rožňava - prístupová komunikácia a inžinierske siete (373,5 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=68&odbor=10&sekcia=uradna-tabula&subor=582992"
-              },
-              {
-                "datum": "2026-12-01",
-                "nazov": "Gočovo – stavebné úpravy zásobného potrubia a rozvodnej siete (344,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=68&odbor=10&sekcia=uradna-tabula&subor=581444"
-              },
-              {
-                "datum": "2026-12-01",
-                "nazov": "Gemerská Poloma – rekonštrukcia vodovodnej siete – 2. etapa (323,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=68&odbor=10&sekcia=uradna-tabula&subor=581445"
               }
             ]
           },
@@ -12545,26 +12515,6 @@
                 "datum": "2026-12-16",
                 "nazov": "Informácia o začatí správneho konania vo veci  žiadosti  o vydanie súhlasu na výrub drevín v k.ú. Tlmače (140,5 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=23&odbor=10&sekcia=uradna-tabula&subor=582401"
-              },
-              {
-                "datum": "2026-12-10",
-                "nazov": "Verejná vyhláška - Rozhodnutie o stavebnom zámere - Želiezovce- ul. Nová- dobudovanie verejnej kanalizácie (404,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=23&odbor=10&sekcia=uradna-tabula&subor=582008"
-              },
-              {
-                "datum": "2026-12-09",
-                "nazov": "Verejná vyhláška - Rozhodnitie o stavebnom zámere - Santovka ul. Lipová - dobudovanie verejného vodovodu (406,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=23&odbor=10&sekcia=uradna-tabula&subor=581908"
-              },
-              {
-                "datum": "2026-12-09",
-                "nazov": "Verejná vyhláška - Rozhodnutie o stavebnom zámere – Domadice-dobudovanie vodovodu (359,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=23&odbor=10&sekcia=uradna-tabula&subor=581905"
-              },
-              {
-                "datum": "2026-12-09",
-                "nazov": "Verejná vyhláška - oznámenie o pokračovaní v konaní vo veci vydanie súhlasu na výrub drevín pre stavbu \"Zaústenie vedenia V492 Veľký Ďur - Horná Ždaňa do R400kV v EST Levice\" a nariadenie nového ústneho pojednávania spojeného s miestnou ohliadkou (182,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=23&odbor=10&sekcia=uradna-tabula&subor=581904"
               }
             ]
           }
@@ -14207,6 +14157,11 @@
           {
             "kategoria": "Zverejnené rozhodnutia",
             "dokumenty": [
+              {
+                "datum": "2026-12-31",
+                "nazov": "Oznámenie o začatí konania vo veci povolenia zhotoviť vodnú stavbu ,,Lenartov – rekonštrukcia vodovodu“, ID nepridelené a nariadenie ústneho pojednávania spojeného s miestnou obhliadkou- VEREJNÁ VYHLÁŠKA (7,5 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=53&odbor=10&sekcia=uradna-tabula&subor=583030"
+              },
               {
                 "datum": "2026-12-30",
                 "nazov": "\"BJ-Bardejovská Nová Ves, ul. M.Vileca a Potočná - rekonštrukcia vodovodu\" - začatie konania o stavebnom zámere (9,1 MB)",
@@ -22238,6 +22193,166 @@
         "url": "/?okresne-urady-klientske-centra&urad=12",
         "dokumenty_zivotne_prostredie": [
           {
+            "kategoria": "Správne konania",
+            "dokumenty": [
+              {
+                "datum": "2026-12-31",
+                "nazov": "Oznámenie o začatí správneho konania OU-TN-OSZP1-2026/062055-002 z 31.12.2026 na zmenu stavu mokrade – ľavostranného prítoku Rieky Myjava v k. ú.  Poriadie (229,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=583031"
+              },
+              {
+                "datum": "2026-12-18",
+                "nazov": "060345 Upovedomenie o začatí správneho konania vo veci výrubu drevín, k. ú. Trenčín, žiadateľ FO (128,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=582577"
+              },
+              {
+                "datum": "2026-12-15",
+                "nazov": "Zakabelizovanie vzdušného vedenia vo Vrbovciach - Kopánkach (236,8 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=582374"
+              },
+              {
+                "datum": "2026-12-08",
+                "nazov": "058274 upovedomenie o začatí správneho konania – zmena a predĺženie platnosti vydaného rozhodnutia (288,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=581818"
+              },
+              {
+                "datum": "2026-12-08",
+                "nazov": "058549 Upovedomenie o začatí správneho konania vo veci výrubu drevín, k. ú. Ľuborča, žiadateľ FO (193,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=581817"
+              },
+              {
+                "datum": "2026-12-02",
+                "nazov": "Stavanie mája na Červenokamenskom bradle - predĺženie platnosti rozhodnutia II. (243,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=581543"
+              },
+              {
+                "datum": "2026-12-01",
+                "nazov": "Oznámenie o začatí správneho konania k žiadosti obce Cigeľ o výnimku zo zákazu organizovať verejné športovo-turistické podujatie „51. Pochod Vďaky SNP Cigeľ - Handlová“ v prírodnej rezervácii Biely kameň a jej ochrannom pásme (174,1 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=581466"
+              },
+              {
+                "datum": "2026-12-01",
+                "nazov": "057575 upovedomenie o začatí správneho konania vo veci výrubu drevín, žiadateľ CHKO Biele Karpaty, k. u. Kľúčové (373,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=581429"
+              },
+              {
+                "datum": "2026-11-24",
+                "nazov": "Upovedomenie o začatí správneho konania vo veci výrubu drevín, žiadateľ Mesto Nemšová, k. u. Kľúčové (371,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580947"
+              },
+              {
+                "datum": "2026-11-24",
+                "nazov": "055788 upovedomenie o začatí správneho konania k. ú. Horná Súča, žiadateľ FO, súhlas na oplotenie pozemku (371,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580870"
+              },
+              {
+                "datum": "2026-11-24",
+                "nazov": "Oznámenie o začatí konania k žiadosti LESY SR, š.p. OZ Považie o súhlas orgánu ochrany prírody na výstavbu lesných ciest a zvážnic v lesnom celku Ľuborča v CHKO Biele Karpaty (172,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580867"
+              },
+              {
+                "datum": "2026-11-24",
+                "nazov": "Oznámenie o začatí správneho konania k žiadosti o vydanie súhlasu orgánu ochrany prírody na zmenu stavu mokrade – „Účelová komunikácia a premostenie“ v katastrálnom území Domaniža (172,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580865"
+              },
+              {
+                "datum": "2026-11-24",
+                "nazov": "Oznámenie o začatí správneho konania k žiadosti spoločnosti Nová Sihoť s.r.o. o vydanie súhlasu orgánu ochrany prírody na zmenu stavu mokrade – „Zasypávanie odkrytých povrchových vôd“ (172,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580864"
+              },
+              {
+                "datum": "2026-11-18",
+                "nazov": "054471 upovedomenie o začatí správneho konania, žiadateľ FO, k. ú. Horná Súča (370,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580558"
+              },
+              {
+                "datum": "2026-11-17",
+                "nazov": "054479 Upovedomenie o začatí správneho konania vo veci výrubu drevín, k. ú. Trenčín, žiadateľ FO (192,7 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580449"
+              },
+              {
+                "datum": "2026-11-12",
+                "nazov": "Oznámenie o začatí správneho konania OU-TN-OSZP1-2026/053575-002 vo veci realizácie geologickej úlohy „Horné Srnie – hydrogeologický prieskum pri prameni Čakanov“ v k. ú. Horné Srnie (234,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580123"
+              },
+              {
+                "datum": "2026-11-05",
+                "nazov": "052483 upovedomenie o začatí správneho konania, žiadateľ FO, k. u. Chocholná Velčice (370,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=579543"
+              },
+              {
+                "datum": "2026-11-03",
+                "nazov": "Oznámenie o začatí správneho konania k žiadosti o vydanie súhlasu na činnosť vykonávanú banským spôsobom v k. ú. Kamenec pod Vtáčnikom (172,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=579257"
+              },
+              {
+                "datum": "2026-11-02",
+                "nazov": "Upovedomenie o začatí správneho konania vo veci výrubu drevín, žiadateľ CEMMAC a.s., k. u. Horné Srnie (372,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=579187"
+              },
+              {
+                "datum": "2026-10-29",
+                "nazov": "Zakabelizovanie vzdušného vedenia vo Vrbovciach - Žalostinej (235,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=579083"
+              },
+              {
+                "datum": "2026-10-29",
+                "nazov": "Zakabelizovanie vzdušného vedenia vo Vrbovciach - Štefanovej (244,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=579082"
+              },
+              {
+                "datum": "2026-10-28",
+                "nazov": "051253 upovedomenie o začatí správneho konania, žiadateľ FO, k. u. Horné Srnie (369,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=579016"
+              },
+              {
+                "datum": "2026-10-23",
+                "nazov": "050514 Upovedomenie o začatí správneho konania vo veci výrubu drevín, k. ú. Trenčianske Biskupice, žiadateľ SIAG Fachmarktzentren (195,7 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=578626"
+              },
+              {
+                "datum": "2026-10-23",
+                "nazov": "050515 Upovedomenie o začatí správneho konania vo veci výrubu drevín, k. ú. Trenčianske Biskupice, žiadateľ SUN BUS s. r. o. (194,1 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=578625"
+              },
+              {
+                "datum": "2026-10-15",
+                "nazov": "Oznámenie o začatí správneho konania k žiadosti PROENERGS s.r.o. o povolenie výnimky zo zákazu jazdenia a státia vozidlom v CHKO Biele Karpaty pri rekonštrukcii elektrického vedenia „TN – Horná Súča, Dúbrava NNV“ a oboznámenie s podkladmi rozhodnutia (179,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=577937"
+              },
+              {
+                "datum": "2026-10-14",
+                "nazov": "Rádioamatérske vysielanie Veľká Javorina - predĺženie platnosti rozhodnutia VI. (238,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=577889"
+              },
+              {
+                "datum": "2026-10-12",
+                "nazov": "„Rekonštrukcia mosta na ulici Farská v Bánovciach nad Bebravou“ - oznámenie o začatí správneho konania (148,2 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=577637"
+              },
+              {
+                "datum": "2026-10-02",
+                "nazov": "Oznámenie o začatí správneho konania OU-TN-OSZP1-2026/046474-002 z 2. 10. 2026 vo veci výsadby nepôvodných druhov rastlín v priestore nového cintorína, ul. Východná, Trenčín (236,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=576902"
+              },
+              {
+                "datum": "2026-10-02",
+                "nazov": "Komunitný výstup na Považský Inovec - oznámenie o začatí správneho konania (146,6 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=576900"
+              },
+              {
+                "datum": "2026-10-01",
+                "nazov": "047196 upovedomenie o začatí správneho konania, žiadateľ FO, k. u. Drietoma (369,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=576835"
+              },
+              {
+                "datum": "2026-10-01",
+                "nazov": "047271 upovedomenie o začatí správneho konania, žiadateľ FO, k. u. Trenčín (370,3 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=576836"
+              }
+            ]
+          },
+          {
             "kategoria": "Oznamy, verejné vyhlášky",
             "dokumenty": [
               {
@@ -24218,161 +24333,6 @@
             ]
           },
           {
-            "kategoria": "Správne konania",
-            "dokumenty": [
-              {
-                "datum": "2026-12-18",
-                "nazov": "060345 Upovedomenie o začatí správneho konania vo veci výrubu drevín, k. ú. Trenčín, žiadateľ FO (128,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=582577"
-              },
-              {
-                "datum": "2026-12-15",
-                "nazov": "Zakabelizovanie vzdušného vedenia vo Vrbovciach - Kopánkach (236,8 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=582374"
-              },
-              {
-                "datum": "2026-12-08",
-                "nazov": "058274 upovedomenie o začatí správneho konania – zmena a predĺženie platnosti vydaného rozhodnutia (288,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=581818"
-              },
-              {
-                "datum": "2026-12-08",
-                "nazov": "058549 Upovedomenie o začatí správneho konania vo veci výrubu drevín, k. ú. Ľuborča, žiadateľ FO (193,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=581817"
-              },
-              {
-                "datum": "2026-12-02",
-                "nazov": "Stavanie mája na Červenokamenskom bradle - predĺženie platnosti rozhodnutia II. (243,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=581543"
-              },
-              {
-                "datum": "2026-12-01",
-                "nazov": "Oznámenie o začatí správneho konania k žiadosti obce Cigeľ o výnimku zo zákazu organizovať verejné športovo-turistické podujatie „51. Pochod Vďaky SNP Cigeľ - Handlová“ v prírodnej rezervácii Biely kameň a jej ochrannom pásme (174,1 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=581466"
-              },
-              {
-                "datum": "2026-12-01",
-                "nazov": "057575 upovedomenie o začatí správneho konania vo veci výrubu drevín, žiadateľ CHKO Biele Karpaty, k. u. Kľúčové (373,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=581429"
-              },
-              {
-                "datum": "2026-11-24",
-                "nazov": "Upovedomenie o začatí správneho konania vo veci výrubu drevín, žiadateľ Mesto Nemšová, k. u. Kľúčové (371,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580947"
-              },
-              {
-                "datum": "2026-11-24",
-                "nazov": "055788 upovedomenie o začatí správneho konania k. ú. Horná Súča, žiadateľ FO, súhlas na oplotenie pozemku (371,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580870"
-              },
-              {
-                "datum": "2026-11-24",
-                "nazov": "Oznámenie o začatí konania k žiadosti LESY SR, š.p. OZ Považie o súhlas orgánu ochrany prírody na výstavbu lesných ciest a zvážnic v lesnom celku Ľuborča v CHKO Biele Karpaty (172,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580867"
-              },
-              {
-                "datum": "2026-11-24",
-                "nazov": "Oznámenie o začatí správneho konania k žiadosti o vydanie súhlasu orgánu ochrany prírody na zmenu stavu mokrade – „Účelová komunikácia a premostenie“ v katastrálnom území Domaniža (172,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580865"
-              },
-              {
-                "datum": "2026-11-24",
-                "nazov": "Oznámenie o začatí správneho konania k žiadosti spoločnosti Nová Sihoť s.r.o. o vydanie súhlasu orgánu ochrany prírody na zmenu stavu mokrade – „Zasypávanie odkrytých povrchových vôd“ (172,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580864"
-              },
-              {
-                "datum": "2026-11-18",
-                "nazov": "054471 upovedomenie o začatí správneho konania, žiadateľ FO, k. ú. Horná Súča (370,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580558"
-              },
-              {
-                "datum": "2026-11-17",
-                "nazov": "054479 Upovedomenie o začatí správneho konania vo veci výrubu drevín, k. ú. Trenčín, žiadateľ FO (192,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580449"
-              },
-              {
-                "datum": "2026-11-12",
-                "nazov": "Oznámenie o začatí správneho konania OU-TN-OSZP1-2026/053575-002 vo veci realizácie geologickej úlohy „Horné Srnie – hydrogeologický prieskum pri prameni Čakanov“ v k. ú. Horné Srnie (234,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=580123"
-              },
-              {
-                "datum": "2026-11-05",
-                "nazov": "052483 upovedomenie o začatí správneho konania, žiadateľ FO, k. u. Chocholná Velčice (370,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=579543"
-              },
-              {
-                "datum": "2026-11-03",
-                "nazov": "Oznámenie o začatí správneho konania k žiadosti o vydanie súhlasu na činnosť vykonávanú banským spôsobom v k. ú. Kamenec pod Vtáčnikom (172,0 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=579257"
-              },
-              {
-                "datum": "2026-11-02",
-                "nazov": "Upovedomenie o začatí správneho konania vo veci výrubu drevín, žiadateľ CEMMAC a.s., k. u. Horné Srnie (372,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=579187"
-              },
-              {
-                "datum": "2026-10-29",
-                "nazov": "Zakabelizovanie vzdušného vedenia vo Vrbovciach - Žalostinej (235,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=579083"
-              },
-              {
-                "datum": "2026-10-29",
-                "nazov": "Zakabelizovanie vzdušného vedenia vo Vrbovciach - Štefanovej (244,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=579082"
-              },
-              {
-                "datum": "2026-10-28",
-                "nazov": "051253 upovedomenie o začatí správneho konania, žiadateľ FO, k. u. Horné Srnie (369,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=579016"
-              },
-              {
-                "datum": "2026-10-23",
-                "nazov": "050514 Upovedomenie o začatí správneho konania vo veci výrubu drevín, k. ú. Trenčianske Biskupice, žiadateľ SIAG Fachmarktzentren (195,7 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=578626"
-              },
-              {
-                "datum": "2026-10-23",
-                "nazov": "050515 Upovedomenie o začatí správneho konania vo veci výrubu drevín, k. ú. Trenčianske Biskupice, žiadateľ SUN BUS s. r. o. (194,1 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=578625"
-              },
-              {
-                "datum": "2026-10-15",
-                "nazov": "Oznámenie o začatí správneho konania k žiadosti PROENERGS s.r.o. o povolenie výnimky zo zákazu jazdenia a státia vozidlom v CHKO Biele Karpaty pri rekonštrukcii elektrického vedenia „TN – Horná Súča, Dúbrava NNV“ a oboznámenie s podkladmi rozhodnutia (179,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=577937"
-              },
-              {
-                "datum": "2026-10-14",
-                "nazov": "Rádioamatérske vysielanie Veľká Javorina - predĺženie platnosti rozhodnutia VI. (238,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=577889"
-              },
-              {
-                "datum": "2026-10-12",
-                "nazov": "„Rekonštrukcia mosta na ulici Farská v Bánovciach nad Bebravou“ - oznámenie o začatí správneho konania (148,2 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=577637"
-              },
-              {
-                "datum": "2026-10-02",
-                "nazov": "Oznámenie o začatí správneho konania OU-TN-OSZP1-2026/046474-002 z 2. 10. 2026 vo veci výsadby nepôvodných druhov rastlín v priestore nového cintorína, ul. Východná, Trenčín (236,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=576902"
-              },
-              {
-                "datum": "2026-10-02",
-                "nazov": "Komunitný výstup na Považský Inovec - oznámenie o začatí správneho konania (146,6 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=576900"
-              },
-              {
-                "datum": "2026-10-01",
-                "nazov": "047196 upovedomenie o začatí správneho konania, žiadateľ FO, k. u. Drietoma (369,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=576835"
-              },
-              {
-                "datum": "2026-10-01",
-                "nazov": "047271 upovedomenie o začatí správneho konania, žiadateľ FO, k. u. Trenčín (370,3 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=12&odbor=10&sekcia=uradna-tabula&subor=576836"
-              }
-            ]
-          },
-          {
             "kategoria": "Záväzné stanoviská podľa § 16a vodného zákona",
             "dokumenty": [
               {
@@ -24499,6 +24459,16 @@
             "kategoria": "Rozhodnutia",
             "dokumenty": [
               {
+                "datum": "2026-12-31",
+                "nazov": "OU-DS-OSZP-2026-042939 Ser (232,0 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=6&odbor=10&sekcia=uradna-tabula&subor=583027"
+              },
+              {
+                "datum": "2026-12-31",
+                "nazov": "OU-DS-OSZP-0084405-2026 Ser (1,6 MB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=6&odbor=10&sekcia=uradna-tabula&subor=583028"
+              },
+              {
                 "datum": "2026-12-11",
                 "nazov": "OU-DS-OSZP-2026-041176 Ser (231,5 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=6&odbor=10&sekcia=uradna-tabula&subor=582039"
@@ -24590,13 +24560,8 @@
               },
               {
                 "datum": "2026-10-13",
-                "nazov": "OU-DS-OSZP-2026-031427-002 Cser (179,5 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=6&odbor=10&sekcia=uradna-tabula&subor=577707"
-              },
-              {
-                "datum": "2026-10-13",
-                "nazov": "OU-DS-OSZP-2026-033329 Bitt (765,4 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=6&odbor=10&sekcia=uradna-tabula&subor=577708"
+                "nazov": "OU-DS-OSZP-2026-034355 Ser (210,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=6&odbor=10&sekcia=uradna-tabula&subor=577710"
               },
               {
                 "datum": "2026-10-13",
@@ -24605,8 +24570,13 @@
               },
               {
                 "datum": "2026-10-13",
-                "nazov": "OU-DS-OSZP-2026-034355 Ser (210,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=6&odbor=10&sekcia=uradna-tabula&subor=577710"
+                "nazov": "OU-DS-OSZP-2026-033329 Bitt (765,4 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=6&odbor=10&sekcia=uradna-tabula&subor=577708"
+              },
+              {
+                "datum": "2026-10-13",
+                "nazov": "OU-DS-OSZP-2026-031427-002 Cser (179,5 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=6&odbor=10&sekcia=uradna-tabula&subor=577707"
               },
               {
                 "datum": "2026-09-25",
@@ -32451,22 +32421,22 @@
             ]
           },
           {
-            "kategoria": "Dream Life, s. r. o. – Novostavba DSS Dolný Hričov – vodné stavby – predĺženie termínu dokončenia stavby",
-            "dokumenty": [
-              {
-                "datum": "2026-03-30",
-                "nazov": "2026-041007-003 (173,9 kB)",
-                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=564274"
-              }
-            ]
-          },
-          {
             "kategoria": "Oznámenie o vykonaní štátneho vodoochranného dozoru – vybudovanie jazera, k. ú. Belá",
             "dokumenty": [
               {
                 "datum": "2026-03-30",
                 "nazov": "2026-038202-003 (172,0 kB)",
                 "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=564275"
+              }
+            ]
+          },
+          {
+            "kategoria": "Dream Life, s. r. o. – Novostavba DSS Dolný Hričov – vodné stavby – predĺženie termínu dokončenia stavby",
+            "dokumenty": [
+              {
+                "datum": "2026-03-30",
+                "nazov": "2026-041007-003 (173,9 kB)",
+                "url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28&odbor=10&sekcia=uradna-tabula&subor=564274"
               }
             ]
           },

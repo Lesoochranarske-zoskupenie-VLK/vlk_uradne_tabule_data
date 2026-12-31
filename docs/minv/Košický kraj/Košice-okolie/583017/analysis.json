@@ -1,0 +1,164 @@
+{
+  "cislo_konania_spisu": "OU-KS-OSZP-2026/022307",
+  "cislo_rozhodnutia": "OU-KS-OSZP-2026/022307-013",
+  "datum_dokumentu": "2026-12-09",
+  "datum_zverejnenia": null,
+  "faza_konania": "ROZHODNUTIE",
+  "ucast_v_konani": {
+    "povolena": false,
+    "lehota_na_vyjadrenie": "Proti tomuto záväznému stanovisku zo zisťovacieho konania môže podať odvolanie navrhovateľ, dotknutá obec a dotknutá verejnosť podľa § 3 písm. t) zákona EIA v lehote do 15 dní odo dňa doručenia tohto záväzného stanoviska; pre dotknutú verejnosť sa za deň doručenia považuje prvý deň zverejnenia v centrálnom informačnom systéme podľa § 29 ods. 14 zákona EIA."
+  },
+  "ziadatel_navrhovatel": "Nová Bodva, družstvo, Turnianska Nová Ves 140, 044 02 Turnianska Nová Ves, IČO: 36 861 413",
+  "miesto_realizacie": {
+    "kraj": "Košický kraj",
+    "okres": "Košice-okolie",
+    "obec": "Turnianska Nová Ves",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Turnianska Nová Ves",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "316/53",
+              "316/54",
+              "316/55",
+              "316/60",
+              "367/14",
+              "367/28",
+              "367/29"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": true,
+    "nazov_lokality": "areál družstva Nová Bodva",
+    "nazov_lokality_norm": "Nová Bodva"
+  },
+  "typ_dokumentu": "Záväzné stanovisko zo zisťovacieho konania",
+  "kategorie_vlk": [
+    "POLNOHOSPODARSTVO",
+    "INE"
+  ],
+  "typ_zasahu": [
+    "výstavba novej stajne pre dojnice",
+    "odstránenie existujúceho skladového objektu",
+    "prečerpávacia nádrž na odpadové vody",
+    "fotovoltické zariadenie 100 kWp",
+    "batériové úložisko 257,22 kWh",
+    "manipulácia s maštaľným hnojom a odpadovými vodami",
+    "stavebné a búracie práce"
+  ],
+  "rozsah_zasahu": "Jednopodlažná stajňa s celkovou zastavanou plochou 3 300 m² a kapacitou 309 dojníc, bez navýšenia počtu zvierat; bez výrubu drevín a bez záberu lesnej alebo poľnohospodárskej pôdy.",
+  "typ_uzemia": [
+    "1. stupeň",
+    "Národný park Slovenský kras (cca 3,5 km, nedotknuté)",
+    "Národná prírodná rezervácia Turniansky hradný vrch (cca 3,5 km, nedotknuté)",
+    "CHVÚ Slovenský kras (SKCHVU027) (cca 3,5 km, nedotknuté)",
+    "SKUEV0954 Stredný tok Bodvy (cca 900 m, nedotknuté)"
+  ],
+  "je_v_chranenom_uzemi": true,
+  "dotknute_zivocichy_rastliny": [
+    "zajac poľný",
+    "bažant poľovný",
+    "srnec lesný",
+    "líška hrdzavá",
+    "škovránok poľný",
+    "brehová vegetácia vodných tokov"
+  ],
+  "odkaz_enviroportal": "https://www.enviroportal.sk/eia/detail/stajna-nova-bodva",
+  "zakony": [
+    {
+      "nazov": "zákon o posudzovaní vplyvov na životné prostredie (zákon EIA)",
+      "cislo": "24/2006 Z. z.",
+      "paragrafy": [
+        "§ 56 písm. b)",
+        "§ 2 písm. d)",
+        "§ 18 ods. 2 písm. d)",
+        "§ 24 ods. 1",
+        "§ 29 ods. 1 písm. b)",
+        "§ 29 ods. 3",
+        "§ 29 ods. 4",
+        "§ 29 ods. 5",
+        "§ 29 ods. 6",
+        "§ 29 ods. 7",
+        "§ 29 ods. 8",
+        "§ 29 ods. 11",
+        "§ 29 ods. 14",
+        "§ 29 ods. 15",
+        "§ 29 ods. 17",
+        "§ 30 ods. 1",
+        "§ 30 ods. 2",
+        "§ 38 ods. 6",
+        "§ 3 písm. t)"
+      ]
+    },
+    {
+      "nazov": "zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5 ods. 1"
+      ]
+    },
+    {
+      "nazov": "zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "zákon o ochrane ovzdušia",
+      "cislo": "146/2023 Z. z.",
+      "paragrafy": [
+        "§ 26 ods. 1"
+      ]
+    },
+    {
+      "nazov": "vyhláška MŽP SR o zdrojoch znečisťovania ovzdušia",
+      "cislo": "248/2023 Z. z.",
+      "paragrafy": [
+        "príloha č. 1"
+      ]
+    },
+    {
+      "nazov": "zákon o veterinárnej starostlivosti",
+      "cislo": "39/2007 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "nariadenie vlády o ochrane zvierat chovaných na farmárske účely",
+      "cislo": "322/2003 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "vyhláška MZ SR o ochrane zdravia pred hlukom a vibráciami",
+      "cislo": "549/2007 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "zákon o odpadoch",
+      "cislo": "79/2015 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "zákon o hnojivách",
+      "cislo": "136/2000 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Správny súdny poriadok",
+      "cislo": "162/2015 Z. z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Košice-okolie vydal záväzné stanovisko, podľa ktorého sa zmena navrhovanej činnosti „Stajňa Nová Bodva“ (výstavba novej stajne pre 309 dojníc v existujúcom areáli družstva v obci Turnianska Nová Ves, bez navýšenia počtu zvierat) nebude posudzovať podľa zákona EIA, s piatimi opatreniami na ochranu vôd a podzemných vôd. Stavba sa realizuje v zastavanom území na pozemkoch bez výrubu drevín a záberu pôdy. Územie spadá do 1. stupňa ochrany prírody a krajiny, chránené územia sa podľa dokumentu nedotknú, ale najbližšie NP Slovenský kras, NPR Turniansky hradný vrch, CHVÚ a územie európskeho významu SKUEV0954 sú v okolí.",
+  "gis": {
+    "zasiahnute_chranene_uzemia": {},
+    "source_type": "GEONAME"
+  }
+}

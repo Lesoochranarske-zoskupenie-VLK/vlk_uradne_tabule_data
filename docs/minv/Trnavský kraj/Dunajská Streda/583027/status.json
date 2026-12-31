@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-12-31 23:00:06",
+    "type": "warning",
+    "text": "Pre parcelu '{'typ': 'C', 'cisla': ['157/7']}' v KU 'Dunajský Klátov' sa nenašli dáta."
+  },
+  {
+    "date": "2026-12-31 23:00:06",
+    "type": "warning",
+    "text": "Nepodarilo sa získať geometriu parcel set alebo geoname"
+  }
+]

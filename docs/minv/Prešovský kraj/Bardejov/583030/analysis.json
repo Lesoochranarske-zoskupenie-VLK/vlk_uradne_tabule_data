@@ -1,0 +1,105 @@
+{
+  "cislo_konania_spisu": "OU-BJ-OSZP-2026/016957-003",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-30",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": null,
+    "lehota_na_vyjadrenie": "najneskôr pri ústnom pojednávaní dňa 18.2.2027 (štvrtok) o 09:30 hod."
+  },
+  "ziadatel_navrhovatel": "Východoslovenská vodárenská spoločnosť, a.s.",
+  "miesto_realizacie": {
+    "kraj": "Prešovský kraj",
+    "okres": "Bardejov",
+    "obec": "Lenartov",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Lenartov",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "865/1"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Oznámenie o začatí konania vo veci povolenia zhotoviť vodnú stavbu a nariadenie ústneho pojednávania spojeného s miestnou obhliadkou (verejná vyhláška)",
+  "kategorie_vlk": [
+    "INZINIERSKE_SIETE"
+  ],
+  "typ_zasahu": [
+    "rekonštrukcia vodovodu",
+    "vodovodné potrubie",
+    "vodovodné prípojky"
+  ],
+  "rozsah_zasahu": null,
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o vodách",
+      "cislo": "364/2004 Z. z.",
+      "paragrafy": [
+        "§ 26 ods. 4",
+        "§ 26 ods. 3",
+        "§ 58 písm. c)",
+        "§ 61 písm. a)",
+        "§ 61 písm. c)",
+        "§ 71",
+        "§ 73 ods. 1, 4, 5, 6"
+      ]
+    },
+    {
+      "nazov": "Stavebný zákon",
+      "cislo": "25/2025 Z. z.",
+      "paragrafy": [
+        "§ 16 ods. 1",
+        "§ 50",
+        "§ 51",
+        "§ 51 ods. 3"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z. z.",
+      "paragrafy": [
+        "§ 5"
+      ]
+    },
+    {
+      "nazov": "Zákon o organizácii miestnej štátnej správy",
+      "cislo": "180/2013 Z. z.",
+      "paragrafy": [
+        "§ 2 ods. 3",
+        "§ 3 ods. 1 písm. e)"
+      ]
+    },
+    {
+      "nazov": "Zákon o priestupkoch",
+      "cislo": "372/1990 Zb.",
+      "paragrafy": []
+    },
+    {
+      "nazov": "Správny poriadok",
+      "cislo": "71/1967 Zb.",
+      "paragrafy": [
+        "§ 17",
+        "§ 18",
+        "§ 26 ods. 1",
+        "§ 33 ods. 2"
+      ]
+    }
+  ],
+  "zhrnutie": "Okresný úrad Bardejov oznamuje začatie konania o povolení zhotoviť vodnú stavbu „Lenartov – rekonštrukcia vodovodu“ (vodovodné potrubie a prípojky) žiadateľa Východoslovenská vodárenská spoločnosť, a.s., na pozemku CKN parc. č. 865/1 v k.ú. Lenartov. Ústne pojednávanie s miestnou obhliadkou je nariadené na 18.2.2027 v Obecnom úrade Lenartov. Dokument nespomína žiadne chránené územie ani zásah do lesa."
+}

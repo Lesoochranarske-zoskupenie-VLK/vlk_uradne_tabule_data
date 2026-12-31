@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "gis",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "place_id": 187954966, "osm_type": "way", "osm_id": 591900240, "place_rank": 24, "category": "landuse", "type": "farmyard", "importance": 0.080056956588082678, "addresstype": "farmyard", "name": "Družstvo Turnianska Nová Ves", "display_name": "Družstvo Turnianska Nová Ves, Turnianska Nová Ves, okres Košice-okolie, Košický kraj, Slovensko" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 20.8794563, 48.5745459 ], [ 20.8837683, 48.5727123 ], [ 20.8853427, 48.5754134 ], [ 20.885318, 48.5756234 ], [ 20.8848572, 48.5763182 ], [ 20.8845304, 48.5767733 ], [ 20.8845285, 48.5772048 ], [ 20.8840191, 48.5778531 ], [ 20.8831728, 48.5771339 ], [ 20.8819058, 48.5764642 ], [ 20.8802848, 48.5749469 ], [ 20.8794563, 48.5745459 ] ] ] } }
+]
+}

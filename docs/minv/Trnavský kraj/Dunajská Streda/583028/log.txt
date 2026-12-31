@@ -1,0 +1,63 @@
+[2026-12-31 23:00:06] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Dunajská Streda/583028'
+Sťahujem dokument z: https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=***
+Úspešne stiahnuté a uložené ako: /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Dunajská Streda/583028/orig.pdf
+Converting document to text...
+Info: Fitz extracted text is too short (0 chars). Falling back to LLM OCR.
+Info: Sending 5 page images to anthropic/claude-haiku-5-5 for OCR.
+LLM_cost: {"cost": 0.0047967999999999995}
+LLM_tokens: {"input": 14308, "output": 6732, "total": 21040, "cached": 0}
+Info: Received OCR text from LLM.
+Saving text doc to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Dunajská Streda/583028/text.txt...
+Getting law excerpts...
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23' zákona '364/2004 Z. z. o vodách mieni'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 48' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '49' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '53' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '55' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 36' zákona '7/2010 Z. z. o ochrane pred povodňami musí naša organizácia pravidelné údržbárske a opravárske práce vykonávať povinne v rámci svojej pracovnej náplne'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23' zákona '364/2004 Z. z. o vodách mieni'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 48' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '49' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '53' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '55' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 36' zákona '7/2010 Z. z. o ochrane pred povodňami musí naša organizácia pravidelné údržbárske a opravárske práce vykonávať povinne v rámci svojej pracovnej náplne'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23' zákona '364/2004 Z. z. o vodách mieni'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 48' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '49' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '53' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '55' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 36' zákona '7/2010 Z. z. o ochrane pred povodňami musí naša organizácia pravidelné údržbárske a opravárske práce vykonávať povinne v rámci svojej pracovnej náplne'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23' zákona '364/2004 Z. z. o vodách mieni'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 48' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '49' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '53' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '55' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 36' zákona '7/2010 Z. z. o ochrane pred povodňami musí naša organizácia pravidelné údržbárske a opravárske práce vykonávať povinne v rámci svojej pracovnej náplne'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 23' zákona '364/2004 Z. z. o vodách mieni'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 48' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '49' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '53' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '55' zákona '364/2004 Z. z. o vodách a o zmene zákona NR SR č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov'.
+Warning: Nebol nájdený kľúč zákona pre referenciu '§ 36' zákona '7/2010 Z. z. o ochrane pred povodňami musí naša organizácia pravidelné údržbárske a opravárske práce vykonávať povinne v rámci svojej pracovnej náplne'.
+Saving laws to /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Dunajská Streda/583028/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0077776}
+LLM_tokens: {"input": 12116, "output": 13132, "total": 25248, "cached": 0}
+Pokus 1 zlyhal: LLM nevrátil platný JSON. Chyba: Extra data: line 57 column 4 (char 2254)
+Pokus o LLM analýzu 2/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0070536}
+LLM_tokens: {"input": 12116, "output": 11684, "total": 23800, "cached": 0}
+Pokus 2 zlyhal: LLM nevrátil platný JSON. Chyba: Extra data: line 52 column 4 (char 2171)
+Pokus o LLM analýzu 3/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0078546}
+LLM_tokens: {"input": 12116, "output": 13286, "total": 25402, "cached": 0}
+Pokus 3 zlyhal: LLM nevrátil platný JSON. Chyba: Extra data: line 61 column 4 (char 2347)
+Zlyhalo spracovanie dokumentu 583028 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** LLM analýza zlyhala po 3 pokusoch alebo nevrátila platný JSON.
+Traceback (most recent call last):
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/document_processor.py", line 452, in process_document
+    raise RuntimeError("LLM analýza zlyhala po 3 pokusoch alebo nevrátila platný JSON.")
+RuntimeError: LLM analýza zlyhala po 3 pokusoch alebo nevrátila platný JSON.
+[ERROR]: Zlyhalo spracovanie dokumentu 583028 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** LLM analýza zlyhala po 3 pokusoch alebo nevrátila platný JSON.

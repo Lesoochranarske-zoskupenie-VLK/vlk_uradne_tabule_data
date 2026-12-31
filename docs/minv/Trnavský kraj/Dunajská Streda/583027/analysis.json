@@ -1,0 +1,64 @@
+{
+  "cislo_konania_spisu": "OU-DS-OSZP-2026/042939",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-31",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "5 pracovných dní t.j. do: 11.01.2026. Lehota začína plynúť dňom nasledujúcim po dni, kedy bola informácia o konkrétnom začatom konaní zverejnená."
+  },
+  "ziadatel_navrhovatel": "Sill Michael, Letišná 1654/53, 929 01 Dunajská Streda",
+  "miesto_realizacie": {
+    "kraj": "Trnavský kraj",
+    "okres": "Dunajská Streda",
+    "obec": "Dunajský Klátov",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Dunajský Klátov",
+        "parcely": [
+          {
+            "typ": "C",
+            "cisla": [
+              "157/7"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": null,
+    "nazov_lokality_norm": null
+  },
+  "typ_dokumentu": "Upovedomenie o začatí konania",
+  "kategorie_vlk": [
+    "LES_VYRUB"
+  ],
+  "typ_zasahu": [
+    "výrub drevín"
+  ],
+  "rozsah_zasahu": "výrub 49 ks drevín",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z.z.",
+      "paragrafy": [
+        "§ 47 ods. 3",
+        "§ 82 ods. 3",
+        "§ 82 ods. 7"
+      ]
+    },
+    {
+      "nazov": "Zákon, ktorým sa mení a dopĺňa zákon o ochrane prírody a krajiny (novela)",
+      "cislo": "408/2011 Z.z.",
+      "paragrafy": []
+    }
+  ],
+  "zhrnutie": "Okresný úrad Dunajská Streda oznámil začatie správneho konania o udelenie súhlasu na výrub 49 ks drevín na parcele reg. C č. 157/7 v katastrálnom území Dunajský Klátov pre žiadateľa Sill Michael. Dokument neuvádza, či ide o chránené územie, a potvrdenie záujmu byť účastníkom konania je možné doručiť do 11.01.2026."
+}

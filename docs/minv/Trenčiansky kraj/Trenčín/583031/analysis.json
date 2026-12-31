@@ -1,0 +1,85 @@
+{
+  "cislo_konania_spisu": "OU-TN-OSZP1-2026/062055-002",
+  "cislo_rozhodnutia": null,
+  "datum_dokumentu": "2026-12-31",
+  "datum_zverejnenia": null,
+  "faza_konania": "ZACIATOK",
+  "ucast_v_konani": {
+    "povolena": true,
+    "lehota_na_vyjadrenie": "do 5 pracovných dní od zverejnenia tohto oznámenia na internetovej stránke orgánu ochrany prírody"
+  },
+  "ziadatel_navrhovatel": "THERMOPLASTIK s.r.o.",
+  "miesto_realizacie": {
+    "kraj": "Trenčiansky kraj",
+    "okres": "Myjava",
+    "obec": "Poriadie",
+    "katastralne_uzemia": [
+      {
+        "nazov": "Poriadie",
+        "parcely": [
+          {
+            "typ": "E",
+            "cisla": [
+              "28260",
+              "28261",
+              "28262",
+              "28263/1",
+              "28263/3",
+              "28264/2"
+            ]
+          },
+          {
+            "typ": "C",
+            "cisla": [
+              "28322/7"
+            ]
+          }
+        ]
+      }
+    ],
+    "lokalita_zastavane_uzemie": null,
+    "nazov_lokality": "bezmenný vodný tok – ľavostranný prítok rieky Myjavy",
+    "nazov_lokality_norm": "bezmenný ľavostranný prítok Myjavy"
+  },
+  "typ_dokumentu": "Oznámenie o začatí správneho konania",
+  "kategorie_vlk": [
+    "INE",
+    "VYSTAVBA_V_PRIRODE"
+  ],
+  "typ_zasahu": [
+    "zmena stavu mokrade",
+    "výstavba ČOV 195 EO",
+    "výustný objekt do vodného toku",
+    "úprava okolia výustného objektu dlažbou z lomového kameňa"
+  ],
+  "rozsah_zasahu": "ČOV 195 EO; okolie výustného objektu upravené v šírke 3,0 m na obe strany dlažbou z lomového kameňa",
+  "typ_uzemia": [
+    "neviem"
+  ],
+  "je_v_chranenom_uzemi": false,
+  "dotknute_zivocichy_rastliny": [
+    "mokraď"
+  ],
+  "odkaz_enviroportal": null,
+  "zakony": [
+    {
+      "nazov": "Zákon o ochrane prírody a krajiny",
+      "cislo": "543/2002 Z. z.",
+      "paragrafy": [
+        "§ 6 ods. 5",
+        "§ 82 ods. 3",
+        "§ 82 ods. 5",
+        "§ 82 ods. 6"
+      ]
+    },
+    {
+      "nazov": "Zákon o štátnej správe starostlivosti o životné prostredie",
+      "cislo": "525/2003 Z.z.",
+      "paragrafy": [
+        "§ 1 ods. 1 písm. b)",
+        "§ 4 ods. 1"
+      ]
+    }
+  ],
+  "zhrnutie": "Spoločnosť THERMOPLASTIK s.r.o. žiada o súhlas na zmenu stavu mokrade – bezmenného ľavostranného prítoku rieky Myjavy v k. ú. Poriadie (cca rkm 75,0) v súvislosti s výstavbou ČOV 195 EO a výustného objektu. Zásah zahŕňa vypúšťanie vyčistených odpadových vôd do toku a úpravu jeho brehu dlažbou v šírke 3,0 m na obe strany. Dokument neuvádza, či ide o chránené územie."
+}
