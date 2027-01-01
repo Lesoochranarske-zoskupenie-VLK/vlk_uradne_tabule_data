@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-31 23:02:41",
+    "date": "2027-01-01 23:04:57",
     "type": "error",
     "text": "Zlyhalo spracovanie dokumentu 583028 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=6&odbor=10&sekcia=uradna-tabula&subor=583028): LLM analýza zlyhala po 3 pokusoch alebo nevrátila platný JSON."
   }

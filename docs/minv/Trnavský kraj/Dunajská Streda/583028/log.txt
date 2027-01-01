@@ -61,3 +61,27 @@ Traceback (most recent call last):
     raise RuntimeError("LLM analýza zlyhala po 3 pokusoch alebo nevrátila platný JSON.")
 RuntimeError: LLM analýza zlyhala po 3 pokusoch alebo nevrátila platný JSON.
 [ERROR]: Zlyhalo spracovanie dokumentu 583028 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** LLM analýza zlyhala po 3 pokusoch alebo nevrátila platný JSON.
+[2027-01-01 23:02:44] processing document '/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Dunajská Streda/583028'
+Loading text doc from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Dunajská Streda/583028/text.txt...
+Loading laws from /home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/data/docs/minv/Trnavský kraj/Dunajská Streda/583028/laws.txt...
+Pokus o LLM analýzu 1/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0076571}
+LLM_tokens: {"input": 12116, "output": 12891, "total": 25007, "cached": 0}
+Pokus 1 zlyhal: LLM nevrátil platný JSON. Chyba: Extra data: line 61 column 4 (char 2390)
+Pokus o LLM analýzu 2/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.007817099999999999}
+LLM_tokens: {"input": 12116, "output": 13211, "total": 25327, "cached": 0}
+Pokus 2 zlyhal: LLM nevrátil platný JSON. Chyba: Extra data: line 61 column 4 (char 2430)
+Pokus o LLM analýzu 3/3...
+Spúšťam analýzu textu cez LLM
+LLM_cost: {"cost": 0.0074776}
+LLM_tokens: {"input": 12116, "output": 12532, "total": 24648, "cached": 0}
+Pokus 3 zlyhal: LLM nevrátil platný JSON. Chyba: Extra data: line 61 column 4 (char 2436)
+Zlyhalo spracovanie dokumentu 583028 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** LLM analýza zlyhala po 3 pokusoch alebo nevrátila platný JSON.
+Traceback (most recent call last):
+  File "/home/runner/work/vlk_uradne_tabule/vlk_uradne_tabule/analyzer/shared/document_processor.py", line 452, in process_document
+    raise RuntimeError("LLM analýza zlyhala po 3 pokusoch alebo nevrátila platný JSON.")
+RuntimeError: LLM analýza zlyhala po 3 pokusoch alebo nevrátila platný JSON.
+[ERROR]: Zlyhalo spracovanie dokumentu 583028 (https://www.minv.sk/?okresne-urady-klientske-centra&urad=***&odbor=***&sekcia=***&subor=*** LLM analýza zlyhala po 3 pokusoch alebo nevrátila platný JSON.
